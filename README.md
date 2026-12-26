@@ -5,7 +5,7 @@
 > [!IMPORTANT]
 > **AI use and verification status of the long paper**
 >
-> **Curated by Shuo Tan** · Supplemental material for [arXiv:2612.33640](https://arxiv.org/abs/2612.33640)
+> **Curated by Shuo Tan and Syed A. Jafar** · Supplemental material for [arXiv:2612.33640](https://arxiv.org/abs/2612.33640)
 >
 > Under the authors’ guidance, GPT-6.2 and GPT-6.3 Astra generated the exploratory extensions in the [long paper](papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf). **The authors have not completed a full manual review of the paper.**
 >
