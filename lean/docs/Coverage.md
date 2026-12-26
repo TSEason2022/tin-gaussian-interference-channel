@@ -2,13 +2,14 @@
 
 The [reference fingerprints](../reference/SHA256SUMS) identify the original PDF, single-file LaTeX source and Overleaf archive used for the [manuscript mapping](Paper.md). To verify the three originals, use the filenames listed in the manifest and run `shasum -a 256 -c /path/to/reference/SHA256SUMS` from the directory containing them.
 
-The [public paper on Zenodo](https://doi.org/10.5281/zenodo.25643817) differs from the manuscript used for the proof mapping on pages 1 and 26 only. The first page identifies the curators. The last page includes a revised acknowledgment and a disclaimer after the references. The theorem statements and proofs are unchanged.
+The [public paper on Zenodo](https://doi.org/10.5281/zenodo.25643817) differs from the manuscript used for the proof mapping on pages 1 and 26 only. The first page displays the paper DOI and identifies the curators. The last page includes a revised acknowledgment and a disclaimer after the references. The theorem statements and proofs are unchanged.
 
 To check the PDF, run `shasum -a 256 /path/to/downloaded.pdf` and compare the result with the appropriate digest.
 
 | Zenodo PDF | SHA-256 |
 |---|---|
-| Current download, with curator credit and disclaimer | `70203d1c29cbd8e75be464b5fbd32a29f7a8683d420ac21b35f06080caa42da5` |
+| Current download, with the DOI beneath the title | `8fb827de637fbcfa22e23d22030cf0ae46230c9715354b354af2ac74193a3265` |
+| Curator credit and disclaimer, before the title-page DOI | `70203d1c29cbd8e75be464b5fbd32a29f7a8683d420ac21b35f06080caa42da5` |
 | Disclaimer before curator credit | `d71ea4d25c208108de0c3918d95ed3c1a91cbffd130ff5468bff3f892089da54` |
 | Revised acknowledgment only | `be01232f43d786391e30e8b699ea980f15fb371416b68df7a22e3ca40174333b` |
 | Initial deposit, before the acknowledgment correction | `20c900f0e5ea851be7bf94f9a14a8c38624df7f140f7d13b03a10a7fd9ac7a34` |
