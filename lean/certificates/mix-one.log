@@ -1,0 +1,17 @@
+python3 -B mix-one.py | 2 users | deterministic | no seed, solver or floating tolerance
+Integer abscissa unit 10^-12, slope unit 10^-36 per tick. All comparisons are exact.
+20 weighted entries, 15 distinct paths after exact aggregation.
+Sum of integer weights: 999999999999
+Number of knots: 2524
+Constant levels with positive abscissa: 0
+Zero-level atoms with nonzero weight: 396
+q 33790969/100000000 P 1 paths 15 edges each 66 knots incl. 0 and 1 2524
+Lower bound on the mixed tail on [0+,1] in units 10^-15: 38299203474
+Pure ordered pairs ruled out by an upper bound < 0: 225 out of 225
+Largest over pure pairs of an upper bound on the worst tail in units 10^-15: -151111175537252
+All pure negative witnesses confirmed directly by rational summation.
+Best pure upper bound, one-based pair and failing abscissa: (4, 4) 979823697/250000000000
+Smallest mixed lower bound at abscissa 491649385479/500000000000
+PASS. Only the specified paths and their fixed diagonal estimates are compared.
+Corner check, lower bound in units of 10^-15: 38299203474
+PASS for both users subject to q_i P_i <= 33790969/100000000 and q_i B_i/B_j <= 33790969/100000000

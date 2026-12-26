@@ -1,0 +1,32 @@
+python3 -B fixedgain.py > fixedgain.log
+Eight scalar probes. Deterministic exact fractions, no seed, solver or tolerance.
+Using uniqueness and monotonicity from the manuscript.
+20 log terms, omitted tail at most 2*y^k/(k*(1-y^2)), k=41.
+m=1.14394, t=0.374133
+  Psi in [-16758096864, -16630475015] x 10^-18
+  N in [-195121967618, -195121967617] x 10^-18
+m=1.14395, t=0.374132
+  Psi in [393193294556, 393320941447] x 10^-18
+  N in [978174429452, 978174429453] x 10^-18
+1.14394 < m_c < 1.14395
+m=1.14395, g=0.417739, t=q(1+m)
+  Psi in [617663033492, 617790681142] x 10^-18
+m=1.14394, g=0.417741, t=q(1+m)
+  Psi in [-1179819588422, -1179691970504] x 10^-18
+0.417739 < g_c < 0.417741
+35 log terms, omitted tail at most 2*y^k/(k*(1-y^2)), k=71.
+m=1.14394143989, t=0.3741328815957
+  Psi in [-98194, -98172] x 10^-18
+  N in [-275017, -275016] x 10^-18
+m=1.14394143990, t=0.3741328815947
+  Psi in [311750, 311772] x 10^-18
+  N in [898267, 898268] x 10^-18
+1.14394143989 < m_c < 1.14394143990
+m=1.14394143990, q=0.174507043257, t=q(1+m)
+  Psi in [2956038, 2956059] x 10^-18
+m=1.14394143989, q=0.174507043260, t=q(1+m)
+  Psi in [-3562834, -3562813] x 10^-18
+0.174507043257 < q_c < 0.174507043260
+0.41774040175 < g_c < 0.41774040176
+6.55527375 < m_c/q_c < 6.55527376
+PASS. All strict sign and endpoint comparisons hold.

@@ -1,0 +1,16 @@
+python3 -B separation.py
+Two symmetric channels. Exact fractions, no seed, solver or tolerance.
+24 log terms on [1,2] with a rational geometric remainder.
+P=1, g=0.5813, s_*=1
+  inflection point in [1056951783930, 1056951783931] x 10^-12
+  Gamma(s_*) in [-105142170, -105142169] x 10^-12
+  Gamma'(s_*) in [-9814392058, -9814392057] x 10^-12
+  Tangent at s_* evaluated at 1 in [-105142170, -105142169] x 10^-12
+P=10, g=0.3821, s_*=3/2
+  inflection point in [2501793239705, 2501793239706] x 10^-12
+  Gamma(s_*) in [-23567103096, -23567103095] x 10^-12
+  Gamma'(s_*) in [-30893856560, -30893856559] x 10^-12
+  Tangent at s_* evaluated at 1 in [-8120174816, -8120174815] x 10^-12
+  Gamma(1) in [-17462144049, -17462144048] x 10^-12
+  Gamma'(1) in [16786299319, 16786299320] x 10^-12
+PASS. Both channels fail the two-level test for every admissible s and L_2.

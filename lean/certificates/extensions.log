@@ -1,0 +1,41 @@
+python3 -B extensions.py > extensions.log
+Python standard library, deterministic Fraction arithmetic. No seed, solver or tolerance.
+24 odd log terms after binary reduction. Remainder <= 2y^49/[49(1-y^2)].
+Two users, two weight pairs, two transition probes, two path examples and 6 x 4 thresholds.
+Asymmetric channel, powers (3,1), both cross-gain magnitudes 1/2.
+  weights (1,1), row 1, slack (rounded 0.162165) in [162165001062, 162165001063] x 10^-12
+  weights (1,1), row 2, slack (rounded -0.002670) in [-2669618727, -2669618726] x 10^-12
+  weights (1,12/13), row 1, slack (rounded 0.130344) in [130343562226, 130343562227] x 10^-12
+  weights (1,12/13), row 2, slack (rounded 0.006232) in [6231747163, 6231747164] x 10^-12
+Transition bracket via N=BR Gamma'(1)-t Psi, including the correction off boundary.
+  m=114394143989/100000000000, t=3741328815957/10000000000000
+  Psi in [-98174, -98173] x 10^-18
+  N in [-275017, -275016] x 10^-18
+  m=11439414399/10000000000, t=3741328815947/10000000000000
+  Psi in [311770, 311771] x 10^-18
+  N in [898267, 898268] x 10^-18
+  Using the transition proof, 1.14394143989 < m_c < 1.14394143990.
+P=1, g=0.5813, m=33790969/100000000 < m_c, t=4520926485958961/10000000000000000
+  Inflection point in [1056951783930, 1056951783931] x 10^-12
+  Psi = Gamma(1) in [-105142170, -105142169] x 10^-12
+  Gamma'(1) in [-9814392058, -9814392057] x 10^-12
+P=10, g=0.3821, m=14600041/10000000 > m_c, t=359161607201681/1000000000000000
+  Inflection point in [2501793239705, 2501793239706] x 10^-12
+  Psi = Gamma(1) in [-17462144049, -17462144048] x 10^-12
+  Gamma'(1) in [16786299319, 16786299320] x 10^-12
+  Gamma(6/5) in [-17030634014, -17030634013] x 10^-12
+  Gamma'(6/5) in [-10000037472, -10000037471] x 10^-12
+  Tangent at 6/5 evaluated at 1 in [-15030626520, -15030626519] x 10^-12
+  Tangent at 1 evaluated at 6/5 in [-14104884185, -14104884184] x 10^-12
+  Gamma(3/2) in [-23567103096, -23567103095] x 10^-12
+  Gamma'(3/2) in [-30893856560, -30893856559] x 10^-12
+  Tangent at 3/2 evaluated at 1 in [-8120174816, -8120174815] x 10^-12
+Gain thresholds. Signs at the rounded gain plus or minus 1/2000000.
+  P   disk   prior   logarithmic   Gaussian bound  signs (left,right)
+    0.1   0.676189 0.683232 0.685733 0.690723   (+,-) for all four
+      1   0.545121 0.569840 0.581035 0.601799   (+,-) for all four
+     10   0.334117 0.361788 0.380067 0.404201   (+,-) for all four
+    100   0.174623 0.192702 0.209350 0.222176   (+,-) for all four
+   1000   0.085351 0.095044 0.106329 0.111100   (+,-) for all four
+  10000   0.040546 0.045343 0.051829 0.053315   (+,-) for all four
+PASS. Exact enclosures for four slacks, both exclusions and 24 rounded thresholds.

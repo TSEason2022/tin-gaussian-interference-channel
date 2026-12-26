@@ -1,0 +1,27 @@
+python3 -B indices.py > indices.log
+Exact Fraction arithmetic. Deterministic. No seed, solver or tolerance.
+Two users, 2x2 matrices, 7 cases, four sign pairs, both receiver orders.
+P=(3,1) |h21|=1/2 |h12|=1/2
+  Rx-1 p=12/17 z=17/28 t=5/16 chord excess=-20/153
+  Rx-2 p=4/11 z=11/20 t=7/16 chord excess=4/11
+P=(7/3,2/5) |h21|=1/4 |h12|=2/7
+  Rx-1 p=1715/2474 z=2474/13475 t=253/3920 chord excess=5727463/1318642
+  Rx-2 p=96/371 z=371/3036 t=55/588 chord excess=9678692/1360457
+P=(1/2,9/2) |h21|=3/8 |h12|=1/5
+  Rx-1 p=25/84 z=756/3425 t=531/3200 chord excess=2690525/771876
+  Rx-2 p=576/713 z=713/3776 t=137/3200 chord excess=7796544/1902997
+P=(48,54) |h21|=1/4 |h12|=1/3
+  Rx-1 p=48/55 z=55/64 t=7/16 chord excess=-7/11
+  Rx-2 p=27/29 z=58/63 t=4/9 chord excess=-361/522
+P=(4,32) |h21|=1/2 |h12|=1/4
+  Rx-1 p=4/7 z=7/8 t=3/4 chord excess=0
+  Rx-2 p=16/17 z=17/24 t=1/8 chord excess=-44/17
+P=(3,48) |h21|=1/2 |h12|=1/4
+  Rx-1 p=3/7 z=1 t=1 chord excess=outside domain
+  Rx-2 p=192/199 z=199/256 t=7/64 chord excess=outside domain
+P=(13/5,19) |h21|=3/5 |h12|=2/5
+  Rx-1 p=65/166 z=747/605 t=909/625 chord excess=outside domain
+  Rx-2 p=2375/2617 z=10468/12625 t=968/3125 chord excess=outside domain
+Deliberate swap of q detected in 24 signed channels.
+Deliberate swap of B detected in 28 signed channels.
+PASS for 56 ordered signed channel probes.

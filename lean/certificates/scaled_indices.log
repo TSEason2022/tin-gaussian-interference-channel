@@ -1,0 +1,26 @@
+python3 -B scaled_indices.py > scaled_indices.log
+Exact fractions. Two users, both receiver orders, four gain sign pairs per corner.
+15 paths x 66 edges per corner. Deterministic. No seed, solver or tolerance.
+P0=1, g0=5813/10000, powers=1/2,1, outgoing magnitudes=5813/20000,5813/30000
+  Rx-1: a_N/x_i=33661588115628902/159490471570330059, kappa=1867581938/7504118721, pi=33790969/833790969
+  Rx-2: a_N/x_i=218586476885958961/1746495163887671688, kappa=833790969/7470327752, pi=33790969/933790969
+  Tx-1: xi=1/16, floor(10^12 T_i(pi_i xi)/pi_i)=646272626264
+  Tx-1: xi=1/6, floor(10^12 T_i(pi_i xi)/pi_i)=600901555610
+  Tx-1: xi=1/2, floor(10^12 T_i(pi_i xi)/pi_i)=343123066109
+  Tx-1: xi=1, floor(10^12 T_i(pi_i xi)/pi_i)=36737169192
+  Tx-2: xi=1/16, floor(10^12 T_i(pi_i xi)/pi_i)=539007941408
+  Tx-2: xi=1/6, floor(10^12 T_i(pi_i xi)/pi_i)=546537578852
+  Tx-2: xi=1/2, floor(10^12 T_i(pi_i xi)/pi_i)=343123066109
+  Tx-2: xi=1, floor(10^12 T_i(pi_i xi)/pi_i)=36737169192
+P0=10, g0=3821/10000, powers=5,10, outgoing magnitudes=3821/20000,3821/30000
+  Rx-1: a_N/x_i=27286367494403362/106084520884815129, kappa=209200082/851400369, pi=14600041/94600041
+  Rx-2: a_N/x_i=22007197687201681/104265355177613448, kappa=94600041/836800328, pi=14600041/104600041
+  Tx-1: xi=1/16, floor(10^12 T_i(pi_i xi)/pi_i)=323652605082
+  Tx-1: xi=1/6, floor(10^12 T_i(pi_i xi)/pi_i)=318129065256
+  Tx-1: xi=1/2, floor(10^12 T_i(pi_i xi)/pi_i)=206616231249
+  Tx-1: xi=1, floor(10^12 T_i(pi_i xi)/pi_i)=5772053301
+  Tx-2: xi=1/16, floor(10^12 T_i(pi_i xi)/pi_i)=266858622947
+  Tx-2: xi=1/6, floor(10^12 T_i(pi_i xi)/pi_i)=296390441410
+  Tx-2: xi=1/2, floor(10^12 T_i(pi_i xi)/pi_i)=206616231249
+  Tx-2: xi=1, floor(10^12 T_i(pi_i xi)/pi_i)=5772053301
+PASS. Sampled index and scaling identities only. Full-domain checks are separate.

@@ -1,0 +1,20 @@
+python3 -B independent.py > independent.log
+Two users. Standard library. Deterministic. No solver, seed or numerical tolerance.
+Exact local LCM sums and interpolation. Outward rounding of tails at 10^-40.
+p.5813.json SHA-256 verified d67c6ce005f4fe8a25144538d4ef47198f571d260ab588759779ddcdcab231e7
+P=1 g=0.5813 | 20 records, 15 paths, 67 nodes, 66 edges per path
+Integer weight sum 999999999999 | knots including 0+ and 1 2524
+Symmetric mixed minimum in [38299203474449, 38299203474450] x 10^-18
+Scaled box minimum in [38299203474449, 38299203474450] x 10^-18
+Best pure-pair minimum in [-151111175537252045, -151111175537252044] x 10^-18
+Best pure pair (one-based) (4, 4)
+PASS. Scaled minimum > 38/10^6. All 225 pure minima < -151/1000.
+p.3821.json SHA-256 verified 89e731d4cf9b47f5365d8aba020f426545485fc6dfecd0cdf4e8fc3cd68088a6
+P=10 g=0.3821 | 20 records, 15 paths, 67 nodes, 66 edges per path
+Integer weight sum 999999999998 | knots including 0+ and 1 2497
+Symmetric mixed minimum in [26346072604629, 26346072604630] x 10^-18
+Scaled box minimum in [26346072604629, 26346072604630] x 10^-18
+Best pure-pair minimum in [-167034394411920666, -167034394411920665] x 10^-18
+Best pure pair (one-based) (8, 8)
+PASS. Scaled minimum > 26/10^6. All 225 pure minima < -167/1000.
+PASS for both mixtures on the full scaled domains and all 450 ordered pure pairs.
