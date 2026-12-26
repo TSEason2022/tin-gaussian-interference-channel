@@ -1,4 +1,4 @@
-# What is in release v1.0?
+# Papers and release v1.0
 
 Shuo Tan and Syed A. Jafar · [Project on GitHub](https://github.com/TSEason2022/tin-gaussian-interference-channel) · [BibTeX](../CITATION.bib)
 
@@ -12,17 +12,22 @@ The version label **v1.0** belongs to the GitHub research record. The two Zenodo
 
 ## Reading copies and original files
 
-The [earlier PDF](../papers/arxiv-2612.33640v1.pdf) is the unmodified arXiv download. The [long paper](../papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf) adds its DOI beneath the title and links to the proof archive and this project in the acknowledgment. The original PDFs are available through the records above. The following digests identify those original downloads.
+The [earlier PDF](../papers/arxiv-2612.33640v1.pdf) is the unmodified arXiv download. The [GitHub copy of the long paper](../papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf) adds its DOI beneath the title and links to the proof archive and this project in the acknowledgment.
 
-| Archival file | SHA-256 of the unmodified download |
+The current GitHub and Zenodo copies revise the final sentence of the acknowledgment on page 26. The mathematical content and references are unchanged. The PDF attached to the immutable GitHub release v1.0 predates this correction. The Zenodo DOI remains the same.
+
+| File | SHA-256 |
 |---|---|
 | arXiv PDF, v1 | `28ca8d05c4930cd642da7a25a0f8226d7d7e63213f40faceb981ec76e154a44f` |
-| Zenodo PDF | `20c900f0e5ea851be7bf94f9a14a8c38624df7f140f7d13b03a10a7fd9ac7a34` |
+| Zenodo PDF, current | `be01232f43d786391e30e8b699ea980f15fb371416b68df7a22e3ca40174333b` |
+| GitHub PDF, current | `5be26ca141fc8bea217c57b86b56774ed1ef4bd0d5e0d36f98d6a3b8c9566d08` |
+| Zenodo PDF, initial deposit | `20c900f0e5ea851be7bf94f9a14a8c38624df7f140f7d13b03a10a7fd9ac7a34` |
+| GitHub PDF, release v1.0 | `d17275d36e404660ee19faa82710a63cbfd41112c3d04c214ce8b47a72db2d30` |
 | Zenodo Lean ZIP | `2f6480a467bae54cfdf38db16e4f65d9154dfca47673e5400d9002acfc5f0c0c` |
 
 ## Checking a copy
 
-The [repository manifest](../SHA256SUMS) lists every tracked file except itself. In a checkout of v1.0, run the following from the project root.
+The [repository manifest](../SHA256SUMS) lists every tracked file except itself. Run the following from the project root using the manifests in the same checkout.
 
 ```sh
 shasum -a 256 -c SHA256SUMS
