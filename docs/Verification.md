@@ -1,6 +1,18 @@
 # Verification record for v1.0
 
-**All four main theorems of the [long paper](https://doi.org/10.5281/zenodo.25643817) have Lean-checked counterparts.** The [Zenodo software archive](https://doi.org/10.5281/zenodo.25643783) passed all 21 verification steps on replay. The GitHub project tag `v1.0` identifies the research record. This project uses [`TIN.Theorems`](../lean/TIN/Theorems.lean) as the main module and preserves the mathematical statements of the deposited formalization. The verification reports below refer to the project sources.
+## Scope of verification for the long paper
+
+Under the authors’ guidance, GPT-6.2 and GPT-6.3 Astra generated the exploratory extensions in [*Treating Interference as Noise Beyond the Quarter Disk in the Two-User Gaussian Interference Channel*](../papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf). The authors have not completed a full manual review of the long paper. This disclosure concerns the extensions beyond the [earlier arXiv paper](https://arxiv.org/abs/2612.33640v1).
+
+**What Lean checked.** Lean 4 checked the proofs of the [formal statements corresponding to Theorems 1–4](../lean/TIN/Theorems.lean#L24-L85) under the definitions and hypotheses encoded in the formalization. Some formal proofs use different intermediate arguments from those in the manuscript.
+
+**What requires human review.** Readers should compare the formal hypotheses and conclusions with the intended mathematical claims. AI-generated arguments can contain subtle logical gaps, unstated assumptions, errors in boundary cases, or invalid algebraic steps. A successful Lean check does not validate each step of the written derivations.
+
+**References and citations.** References and citations in the original AI output have not been independently verified. Before relying on a citation, consult the primary source and check that it supports the specific claim under the stated assumptions.
+
+## Software and evidence
+
+The [Zenodo software archive](https://doi.org/10.5281/zenodo.25643783) passed all 21 verification steps on replay. The GitHub project tag `v1.0` identifies the research record. This project uses [`TIN.Theorems`](../lean/TIN/Theorems.lean) as the main module and preserves the mathematical statements of the deposited formalization. The verification reports below refer to the project sources.
 
 ## Which claims were proved?
 

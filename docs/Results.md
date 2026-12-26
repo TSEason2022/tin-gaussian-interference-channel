@@ -2,6 +2,8 @@
 
 Shuo Tan and Syed A. Jafar · [Earlier paper](https://arxiv.org/abs/2612.33640v1) · [Long paper](https://doi.org/10.5281/zenodo.25643817) · [Lean archive](https://doi.org/10.5281/zenodo.25643783)
 
+[AI use and verification status of the long paper](Verification.md#scope-of-verification-for-the-long-paper)
+
 **What can two numbers tell us about an entire family of channels?** Theorem 1 determines whether treating interference as noise (TIN) achieves sum capacity on all, some or none of the channels with a given pair of reduced parameters. For a specified channel, Theorem 2 gives a single logarithmic test under symmetry, Theorem 3 characterizes the weighted entropy comparisons for general powers and gains, and Theorem 4 extends the converse by mixing comparisons.
 
 [Worked derivations](Derivations.md) · [Verification record](Verification.md) · [Formal statements](../lean/TIN/Theorems.lean)
