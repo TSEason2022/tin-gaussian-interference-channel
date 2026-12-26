@@ -2,7 +2,7 @@
 
 ## Scope of verification for the long paper
 
-**Curated by Shuo Tan** · The [long paper](../papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf) includes the full disclaimer after the references on page 26.
+**Curated by Shuo Tan and Syed A. Jafar** · The [long paper](../papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf) includes the full disclaimer after the references on page 26.
 
 Under the authors’ guidance, GPT-6.2 and GPT-6.3 Astra generated the exploratory extensions in [*Treating Interference as Noise Beyond the Quarter Disk in the Two-User Gaussian Interference Channel*](../papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf). The authors have not completed a full manual review of the long paper. This disclosure concerns the extensions beyond the [earlier arXiv paper](https://arxiv.org/abs/2612.33640v1).
 
