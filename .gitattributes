@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.pdf binary
+*.lean linguist-language=Lean
+lean/evidence/** linguist-generated
+lean/certificates/** -text
+lean/reference/SHA256SUMS -text
