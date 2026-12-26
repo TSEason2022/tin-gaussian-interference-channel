@@ -2,7 +2,14 @@
 
 The [reference fingerprints](../reference/SHA256SUMS) identify the original PDF, single-file LaTeX source and Overleaf archive used for the [manuscript mapping](Paper.md). To verify the three originals, use the filenames listed in the manifest and run `shasum -a 256 -c /path/to/reference/SHA256SUMS` from the directory containing them.
 
-The [public paper on Zenodo](https://doi.org/10.5281/zenodo.25643817) differs from the original PDF only on page 26, which adds a Lean acknowledgment. To check the PDF downloaded from Zenodo, run `shasum -a 256 /path/to/downloaded.pdf` and compare the result with `20c900f0e5ea851be7bf94f9a14a8c38624df7f140f7d13b03a10a7fd9ac7a34`.
+The [public paper on Zenodo](https://doi.org/10.5281/zenodo.25643817) differs from the manuscript used for the proof mapping only in the acknowledgment on page 26. The authors revised the final sentence of that acknowledgment after the initial deposit. The theorem statements and proofs are unchanged.
+
+To check the PDF, run `shasum -a 256 /path/to/downloaded.pdf` and compare the result with the appropriate digest.
+
+| Zenodo PDF | SHA-256 |
+|---|---|
+| Current download | `be01232f43d786391e30e8b699ea980f15fb371416b68df7a22e3ca40174333b` |
+| Initial deposit, before the acknowledgment correction | `20c900f0e5ea851be7bf94f9a14a8c38624df7f140f7d13b03a10a7fd9ac7a34` |
 
 All names below omit the prefix `TIN.` unless they belong to the cited project. The [searchable index](../evidence/Index.html) shows the elaborated types, defining files, lines and transitive axioms. [Inspect.lean](../evidence/Inspect.lean) contains reproducible statement and axiom probes.
 
