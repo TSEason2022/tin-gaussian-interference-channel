@@ -1,6 +1,16 @@
 # When is treating interference as noise optimal?
 
-**Shuo Tan and Syed A. Jafar** · University of California, Irvine  
+**Shuo Tan and Syed A. Jafar** · University of California, Irvine
+
+> [!IMPORTANT]
+> **AI use and verification status of the long paper**
+>
+> Under the authors’ guidance, GPT-6.2 and GPT-6.3 Astra generated the exploratory extensions in the [long paper](papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf). **The authors have not completed a full manual review of the paper.**
+>
+> Lean 4 checked the proofs of the [formal statements corresponding to Theorems 1–4](lean/TIN/Theorems.lean#L24-L85). This check does not establish that the formal statements capture every intended assumption or that every step in the written proofs is valid.
+>
+> AI-generated arguments can contain subtle logical gaps, unstated assumptions, errors in boundary cases, or invalid algebraic steps. References and citations in the original AI output have not been independently verified. Please check them against the primary sources before relying on them.
+
 [Theorem statements](docs/Results.md) · [Derivations](docs/Derivations.md) · [Lean proofs](lean/TIN/Theorems.lean) · [Verification record](docs/Verification.md) · [BibTeX](CITATION.bib)
 
 In the real two-user Gaussian interference channel, treating interference as noise (TIN) is optimal when independent full-power Gaussian codebooks and single-user decoding achieve **sum capacity**.
@@ -10,7 +20,7 @@ Two channels can have **the same reduced parameters and opposite answers**. We c
 | Work | Read or reproduce | Persistent identifier |
 |---|---|---|
 | The universal quarter disk | [Original arXiv PDF · 13 pages](papers/arxiv-2612.33640v1.pdf) | [arXiv:2612.33640v1](https://arxiv.org/abs/2612.33640v1) |
-| Beyond the quarter disk | [Long paper · 26 pages](papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf) | [10.5281/zenodo.25643817](https://doi.org/10.5281/zenodo.25643817) |
+| Beyond the quarter disk | [Long paper · 26 pages](papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf) · [Review status](docs/Verification.md) | [10.5281/zenodo.25643817](https://doi.org/10.5281/zenodo.25643817) |
 | Lean 4 formalization | [Browse](lean/) · [Download ZIP](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/download/v1.0/TIN-Lean.zip) | [10.5281/zenodo.25643783](https://doi.org/10.5281/zenodo.25643783) |
 
 ## 1. What do two reduced parameters determine?
@@ -73,7 +83,7 @@ The [derivations](docs/Derivations.md) explain how nonnegative tails replace exa
 
 ## What has been verified?
 
-**All four main theorems have Lean proofs.** The [recorded run](lean/evidence/summary.json) passed 21 of 21 steps. It indexed 2,421 named results in 239 TIN modules and inspected 331 selected statements. [Kernel replay](lean/evidence/kernel.log) matched 36,681 logical declarations across 1,408 modules. The [verification guide](docs/Verification.md) separates Lean proofs, finite arithmetic checks and the mathematical review needed to match the formal statements to the manuscript.
+**Lean 4 verified the formal proofs corresponding to Theorems 1–4.** The [recorded run](lean/evidence/summary.json) passed 21 of 21 steps. It indexed 2,421 named results in 239 TIN modules and inspected 331 selected statements. [Kernel replay](lean/evidence/kernel.log) matched 36,681 logical declarations across 1,408 modules. The [verification guide](docs/Verification.md) separates Lean proofs, finite arithmetic checks and the mathematical review needed to match the formal statements to the manuscript.
 
 The four main theorems do not invoke [Wydaeghe’s sum-capacity theorem](https://doi.org/10.5281/zenodo.25436840). A [separate refinement](lean/TIN/Wydaeghe.lean#L66-L89) uses it to identify the true TIN threshold with the Gaussian benchmark for sufficiently small positive symmetric gains.
 
