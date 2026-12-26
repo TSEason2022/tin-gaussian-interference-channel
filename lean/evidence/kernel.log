@@ -1,0 +1,1833 @@
+REPLAY_ROOT TIN
+REPLAY_IMPORT Init meta=false all=false exported=true
+REPLAY_IMPORT Init meta=true all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Convex.Function meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.SpecialFunctions.Log.Deriv meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Tactic.FieldSimp meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Tactic.Linarith meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Tactic.Positivity meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Tactic.Ring meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Function.ConvergenceInDistribution meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.InformationTheory.KullbackLeibler.DataProcessing meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Measure.ProbabilityMeasure meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Topology.Semicontinuity.Basic meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Integral.DominatedConvergence meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Function.ContinuousMapDense meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Calculus.InverseFunctionTheorem.ContDiff meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Integral.IntegralEqImproper meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Calculus.Deriv.MeanValue meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.SpecialFunctions.Log.Basic meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Real.Sqrt meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Tactic.NormNum meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Function.FactorsThrough meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Function.SimpleFuncDenseLp meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Function.ConditionalExpectation.Real meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.Distributions.Gaussian.Multivariate meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.SpecialFunctions.Gaussian.FourierTransform meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.Kernel.CondDistrib meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.Kernel.Composition.RadonNikodym meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.Kernel.Composition.AbsolutelyContinuous meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.Kernel.Disintegration.StandardBorel meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.Kernel.Composition.Prod meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Measure.Haar.InnerProductSpace meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Integral.Bochner.Basic meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.SpecialFunctions.Pow.Real meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Convex.SpecificFunctions.Pow meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Convex.Jensen meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.SpecialFunctions.Pow.Deriv meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.InnerProductSpace.Basic meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Normed.Module.FiniteDimension meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Calculus.ParametricIntegral meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Calculus.LocalExtr.Basic meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Calculus.LineDeriv.IntegrationByParts meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.InnerProductSpace.GramMatrix meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Matrix.Order meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Function.ConditionalExpectation.CondexpL2 meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Tactic.Abel meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Matrix.Normed meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Calculus.FDeriv.Mul meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.LinearAlgebra.Matrix.Trace meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Tactic.NoncommRing meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.Independence.CharacteristicFunction meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Calculus.FDeriv.Measurable meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Calculus.Deriv.Mul meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.ConditionalExpectation meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.Independence.Conditional meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.InnerProductSpace.Projection.Basic meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Calculus.FDeriv.Symmetric meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Calculus.ContDiff.FiniteDimension meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Calculus.BumpFunction.Convolution meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Function.L2Space meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Calculus.ContDiff.Convolution meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.InnerProductSpace.Projection.Submodule meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Normed.Lp.SmoothApprox meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.Moments.Tilted meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.InnerProductSpace.Calculus meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Tactic.Finiteness meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Calculus.LineDeriv.Basic meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Group.Prod meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Calculus.Deriv.Slope meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Complex.ExponentialBounds meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Algebra.Order.Round meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.SpecificLimits.Basic meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Algebra.Order.Floor.Semiring meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.Independence.Basic meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Integral.Prod meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Algebra.Order.Chebyshev meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.StrongLaw meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.Independence.InfinitePi meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Integral.Bochner.SumMeasure meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Integral.Pi meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Algebra.Order.Archimedean.Real.Basic meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Algebra.Order.BigOperators.Group.Finset meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Algebra.BigOperators.Ring.Finset meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Algebra.BigOperators.Fin meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Data.List.Pairwise meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Basic.Real.Basic meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Data.Finset.Max meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Topology.Algebra.Ring.Real meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Calculus.FDeriv.Extend meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Measure.Stieltjes meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Measure.Lebesgue.Basic meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Tactic.LinearCombination meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Order.Filter.AtTopBot.Archimedean meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Topology.Algebra.Order.Field meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Calculus.Gradient.Basic meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Convex.SpecificFunctions.Basic meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Group.Integral meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.InformationTheory.KullbackLeibler.Basic meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.IdentDistrib meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Convex.Topology meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Normed.Module.Normalize meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Function.ConvergenceInMeasure meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Function.SimpleFuncDense meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.ConditionalProbability meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.Distributions.Gaussian.Fernique meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.Kernel.Composition.IntegralCompProd meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.Kernel.Composition.MapComap meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Measure.Prod meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Measure.Count meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Algebra.Order.Star.Real meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.InnerProductSpace.JointEigenspace meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Matrix.Hermitian meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Normed.Algebra.MatrixExponential meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.SpecialFunctions.Exponential meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Topology.Instances.Matrix meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.LinearAlgebra.Matrix.PosDef meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.LinearAlgebra.Matrix.NonsingularInverse meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.LinearAlgebra.Matrix.Charpoly.Basic meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Algebra.Polynomial.Roots meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Data.Fin.Tuple.Sort meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Data.List.FinRange meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.LinearAlgebra.SesquilinearForm.Star meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Measure.Lebesgue.EqHaar meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.SpecialFunctions.ContinuousFunctionalCalculus.Rpow.Isometric meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.SpecialFunctions.Sqrt meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Convex.Deriv meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Calculus.Darboux meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Tactic.Module meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Tactic.FinCases meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Measure.FiniteMeasureProd meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Normed.Ring.InfiniteSum meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.InformationTheory.KullbackLeibler.ChainRule meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Convex.Integral meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.Distributions.Gaussian.Real meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.HasLaw meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.Independence.Integration meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Integral.Indicator meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Data.Fintype.BigOperators meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.InnerProductSpace.Adjoint meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Measure.Haar.NormedSpace meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Convex.Mul meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.SpecialFunctions.Exp meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.SpecialFunctions.ExpDeriv meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Calculus.Deriv.Pow meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Asymptotics.Lemmas meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Asymptotics.Ring meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Data.Nat.Choose.Basic meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Data.Nat.Choose.Sum meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.Moments.MGFAnalytic meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Calculus.Deriv.Prod meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Integral.IntervalIntegral.DerivIntegrable meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.InnerProductSpace.PiL2 meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Integral.Bochner.ContinuousLinearMap meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Integral.Average meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Topology.Order.IntermediateValue meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.InnerProductSpace.Positive meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.InnerProductSpace.Rayleigh meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.SpecificCodomains.Pi meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Function.ConditionalExpectation.PullOut meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.InnerProductSpace.ProdL2 meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Integral.IntervalIntegral.Basic meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Calculus.Deriv.Inv meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.Moments.CovarianceBilin meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.InnerProductSpace.Trace meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.Moments.Variance meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.InnerProductSpace.Spectrum meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.Kernel.Condexp meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.Kernel.MeasurableIntegral meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Function.SpecialFunctions.Basic meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.SpecialFunctions.Log.NegMulLog meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Function.ConditionalExpectation.CondJensen meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Function.SpecialFunctions.Inner meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Group.LIntegral meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.Kernel.Disintegration.Integral meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Calculus.Monotone meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.CDF meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.Kernel.Composition.Lemmas meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Calculus.ImplicitContDiff meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Topology.MetricSpace.Thickening meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Algebra.QuadraticDiscriminant meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Convex.Caratheodory meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.LinearAlgebra.AffineSpace.FiniteDimensional meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Real.Pi.Bounds meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.SpecialFunctions.Trigonometric.DerivHyp meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.Kernel.Representation meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Calculus.Deriv.Inverse meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Calculus.ContDiff.Deriv meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Order.Monotone.Union meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Topology.Order.MonotoneContinuity meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Calculus.BumpFunction.Normed meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Calculus.BumpFunction.InnerProduct meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Measure.Prokhorov meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Probability.Kernel.CompProdEqIff meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.MeasureTheory.Group.Convolution meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Topology.UniformSpace.LocallyUniformConvergence meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Analysis.Calculus.MeanValue meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Algebra.BigOperators.Group.Finset.Piecewise meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Algebra.Order.BigOperators.GroupWithZero.Finset meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Topology.MetricSpace.Equicontinuity meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Topology.MetricSpace.Pseudo.Pi meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Topology.Order.Compact meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Topology.UniformSpace.HeineCantor meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Algebra.BigOperators.Field meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Data.Finset.Lattice.Fold meta=false all=false exported=true
+REPLAY_IMPORT Mathlib.Topology.Algebra.Monoid meta=false all=false exported=true
+REPLAY_BASE modules=5186 targets=0 trustLevel=0
+REPLAY_MODULE TIN.Sharp raw=76 unique=76 theorems=65 shared=0 codegen=0
+REPLAY_MODULE TIN.Endpoint raw=12 unique=12 theorems=9 shared=0 codegen=0
+REPLAY_MODULE TIN.LowerSC raw=28 unique=28 theorems=23 shared=0 codegen=0
+REPLAY_MODULE TIN.Smooth raw=10 unique=10 theorems=8 shared=0 codegen=0
+REPLAY_MODULE TIN.Heat raw=24 unique=24 theorems=16 shared=0 codegen=0
+REPLAY_MODULE TIN.Pinsker raw=7 unique=7 theorems=7 shared=0 codegen=0
+REPLAY_MODULE TIN.TimeDivision raw=27 unique=27 theorems=18 shared=0 codegen=0
+REPLAY_MODULE TIN.Deficits raw=118 unique=118 theorems=48 shared=0 codegen=0
+REPLAY_MODULE TIN.Chord raw=51 unique=51 theorems=31 shared=0 codegen=0
+REPLAY_MODULE TIN.Comparison raw=53 unique=53 theorems=22 shared=0 codegen=0
+REPLAY_MODULE TIN.Quantize raw=34 unique=34 theorems=29 shared=0 codegen=0
+REPLAY_MODULE TIN.KernelDPI raw=28 unique=28 theorems=24 shared=0 codegen=0
+REPLAY_MODULE TIN.EntropyKL raw=89 unique=89 theorems=69 shared=0 codegen=0
+REPLAY_MODULE TIN.Competitor raw=9 unique=9 theorems=9 shared=0 codegen=0
+REPLAY_MODULE TIN.PartitionKL raw=37 unique=37 theorems=33 shared=0 codegen=0
+REPLAY_MODULE TIN.Padding raw=36 unique=36 theorems=28 shared=0 codegen=0
+REPLAY_MODULE TIN.HeatLimit raw=16 unique=16 theorems=14 shared=0 codegen=0
+REPLAY_MODULE TIN.Variational raw=48 unique=48 theorems=27 shared=0 codegen=0
+REPLAY_MODULE TIN.Dual raw=50 unique=50 theorems=42 shared=0 codegen=0
+REPLAY_MODULE TIN.Coercive raw=35 unique=35 theorems=26 shared=0 codegen=0
+REPLAY_MODULE TIN.Stationary raw=37 unique=37 theorems=30 shared=0 codegen=0
+REPLAY_MODULE TIN.FiniteCost raw=55 unique=55 theorems=48 shared=0 codegen=0
+REPLAY_MODULE TIN.HeatFlow raw=139 unique=139 theorems=82 shared=0 codegen=0
+REPLAY_MODULE TIN.HeatBoundary raw=17 unique=17 theorems=16 shared=0 codegen=0
+REPLAY_MODULE TIN.Martingale raw=42 unique=42 theorems=36 shared=0 codegen=0
+REPLAY_MODULE TIN.Gram raw=39 unique=39 theorems=33 shared=0 codegen=0
+REPLAY_MODULE TIN.Observation raw=116 unique=116 theorems=95 shared=0 codegen=0
+REPLAY_MODULE TIN.MatrixMI raw=100 unique=100 theorems=82 shared=0 codegen=0
+REPLAY_MODULE TIN.Posterior raw=52 unique=52 theorems=41 shared=0 codegen=0
+REPLAY_MODULE TIN.HeatPrediction raw=38 unique=38 theorems=32 shared=0 codegen=0
+REPLAY_MODULE TIN.Reveal raw=17 unique=17 theorems=17 shared=0 codegen=0
+REPLAY_MODULE TIN.Contraction raw=41 unique=41 theorems=21 shared=0 codegen=0
+REPLAY_MODULE TIN.Score raw=85 unique=85 theorems=60 shared=0 codegen=0
+REPLAY_MODULE TIN.GaussianTest raw=12 unique=12 theorems=11 shared=0 codegen=0
+REPLAY_MODULE TIN.Mollify raw=21 unique=21 theorems=19 shared=0 codegen=0
+REPLAY_MODULE TIN.WeakLaplacian raw=9 unique=9 theorems=7 shared=0 codegen=0
+REPLAY_MODULE TIN.WeakConstant raw=5 unique=5 theorems=5 shared=0 codegen=0
+REPLAY_MODULE TIN.Generator raw=35 unique=35 theorems=31 shared=0 codegen=0
+REPLAY_MODULE TIN.CompactDensity raw=1 unique=1 theorems=1 shared=0 codegen=0
+REPLAY_MODULE TIN.TestDensity raw=19 unique=19 theorems=19 shared=0 codegen=0
+REPLAY_MODULE TIN.NormMoments raw=15 unique=15 theorems=15 shared=0 codegen=0
+REPLAY_MODULE TIN.Stein raw=7 unique=7 theorems=7 shared=0 codegen=0
+REPLAY_MODULE TIN.ScoreAlgebra raw=8 unique=8 theorems=8 shared=0 codegen=0
+REPLAY_SHARED TIN.Coercive.affine.eq_1 TIN.Stationary TIN.Hessian
+REPLAY_MODULE TIN.Hessian raw=30 unique=29 theorems=25 shared=1 codegen=0
+REPLAY_MODULE TIN.ScoreStationary raw=33 unique=33 theorems=25 shared=0 codegen=0
+REPLAY_MODULE TIN.VarianceKL raw=11 unique=11 theorems=10 shared=0 codegen=0
+REPLAY_MODULE TIN.ScoreEnergy raw=15 unique=15 theorems=11 shared=0 codegen=0
+REPLAY_MODULE TIN.HeatBounds raw=18 unique=18 theorems=18 shared=0 codegen=0
+REPLAY_MODULE TIN.HeatEstimates raw=13 unique=13 theorems=13 shared=0 codegen=0
+REPLAY_MODULE TIN.HeatFlux raw=16 unique=16 theorems=16 shared=0 codegen=0
+REPLAY_MODULE TIN.HeatAnalytic raw=5 unique=5 theorems=5 shared=0 codegen=0
+REPLAY_MODULE TIN.ActualScores raw=37 unique=37 theorems=29 shared=0 codegen=0
+REPLAY_MODULE TIN.AdditiveMI raw=13 unique=13 theorems=11 shared=0 codegen=0
+REPLAY_MODULE TIN.Asymptotic raw=22 unique=22 theorems=16 shared=0 codegen=0
+REPLAY_MODULE TIN.Gaussian raw=75 unique=75 theorems=63 shared=0 codegen=0
+REPLAY_MODULE TIN.LogRoot raw=23 unique=23 theorems=22 shared=0 codegen=0
+REPLAY_MODULE TIN.Support raw=32 unique=32 theorems=25 shared=0 codegen=0
+REPLAY_MODULE TIN.Regions raw=18 unique=18 theorems=12 shared=0 codegen=0
+REPLAY_MODULE TIN.Exclusion raw=7 unique=7 theorems=7 shared=0 codegen=0
+REPLAY_MODULE TIN.Threshold raw=28 unique=28 theorems=26 shared=0 codegen=0
+REPLAY_MODULE TIN.Refinement raw=46 unique=46 theorems=39 shared=0 codegen=0
+REPLAY_MODULE TIN.TwoLevels raw=36 unique=36 theorems=26 shared=0 codegen=0
+REPLAY_MODULE TIN.Cost raw=62 unique=62 theorems=38 shared=0 codegen=0
+REPLAY_MODULE TIN.CostScale raw=10 unique=10 theorems=8 shared=0 codegen=0
+REPLAY_MODULE TIN.CostBase raw=14 unique=14 theorems=12 shared=0 codegen=0
+REPLAY_MODULE TIN.CostM raw=5 unique=5 theorems=4 shared=0 codegen=0
+REPLAY_MODULE TIN.CostZ raw=7 unique=7 theorems=6 shared=0 codegen=0
+REPLAY_MODULE TIN.CostFirst raw=27 unique=27 theorems=23 shared=0 codegen=0
+REPLAY_MODULE TIN.CostSecond raw=28 unique=28 theorems=21 shared=0 codegen=0
+REPLAY_MODULE TIN.CostUniform raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_SHARED TIN.TwoLevels.ratio.eq_1 TIN.CostZ TIN.Transition
+REPLAY_MODULE TIN.Transition raw=34 unique=33 theorems=27 shared=1 codegen=0
+REPLAY_MODULE TIN.CostMono raw=24 unique=24 theorems=21 shared=0 codegen=0
+REPLAY_MODULE TIN.BalanceMargins raw=27 unique=27 theorems=23 shared=0 codegen=0
+REPLAY_MODULE TIN.Tangent raw=27 unique=27 theorems=25 shared=0 codegen=0
+REPLAY_MODULE TIN.Logarithmic raw=37 unique=37 theorems=30 shared=0 codegen=0
+REPLAY_MODULE TIN.Rescale raw=40 unique=40 theorems=31 shared=0 codegen=0
+REPLAY_MODULE TIN.Weights raw=32 unique=32 theorems=25 shared=0 codegen=0
+REPLAY_MODULE TIN.CostLocal raw=10 unique=10 theorems=8 shared=0 codegen=0
+REPLAY_MODULE TIN.AppendixC raw=5 unique=5 theorems=5 shared=0 codegen=0
+REPLAY_MODULE TIN.Coordinates raw=18 unique=18 theorems=13 shared=0 codegen=0
+REPLAY_MODULE TIN.TableLog raw=13 unique=13 theorems=10 shared=0 codegen=0
+REPLAY_MODULE TIN.AsymmetricSlack raw=23 unique=23 theorems=19 shared=0 codegen=0
+REPLAY_MODULE TIN.Balanced raw=23 unique=23 theorems=21 shared=0 codegen=0
+REPLAY_MODULE TIN.Fano raw=47 unique=47 theorems=28 shared=0 codegen=0
+REPLAY_MODULE TIN.Unbalanced raw=12 unique=12 theorems=12 shared=0 codegen=0
+REPLAY_MODULE TIN.Projection raw=15 unique=15 theorems=9 shared=0 codegen=0
+REPLAY_MODULE TIN.Converse raw=44 unique=44 theorems=38 shared=0 codegen=0
+REPLAY_MODULE TIN.Model raw=39 unique=39 theorems=18 shared=0 codegen=0
+REPLAY_MODULE TIN.Symmetric raw=22 unique=22 theorems=17 shared=0 codegen=0
+REPLAY_MODULE TIN.Necessity raw=51 unique=51 theorems=41 shared=0 codegen=0
+REPLAY_MODULE TIN.Weighted raw=17 unique=17 theorems=13 shared=0 codegen=0
+REPLAY_MODULE TIN.Encoding raw=100 unique=100 theorems=33 shared=0 codegen=0
+REPLAY_MODULE TIN.ChannelLaw raw=13 unique=13 theorems=8 shared=0 codegen=0
+REPLAY_SHARED TIN.EntropyKL.block.eq_1 TIN.Padding TIN.PhysicalCode
+REPLAY_SHARED TIN.EntropyKL.channelBlock.eq_1 TIN.Padding TIN.PhysicalCode
+REPLAY_MODULE TIN.PhysicalCode raw=56 unique=54 theorems=37 shared=2 codegen=0
+REPLAY_MODULE TIN.ThresholdDecoder raw=18 unique=18 theorems=14 shared=0 codegen=0
+REPLAY_MODULE TIN.MessageCount raw=8 unique=8 theorems=7 shared=0 codegen=0
+REPLAY_MODULE TIN.CodeScore raw=11 unique=11 theorems=10 shared=0 codegen=0
+REPLAY_MODULE TIN.CodeMiss raw=10 unique=10 theorems=9 shared=0 codegen=0
+REPLAY_SHARED TIN.Encoding.Decoder.table.eq_1 TIN.PhysicalCode TIN.RandomCode
+REPLAY_SHARED TIN.Fano.Joint.mk.congr_simp TIN.PhysicalCode TIN.RandomCode
+REPLAY_MODULE TIN.RandomCode raw=15 unique=13 theorems=11 shared=2 codegen=0
+REPLAY_MODULE TIN.CodeBooks raw=34 unique=34 theorems=27 shared=0 codegen=0
+REPLAY_MODULE TIN.CodeBudget raw=12 unique=12 theorems=12 shared=0 codegen=0
+REPLAY_MODULE TIN.CodeShare raw=18 unique=18 theorems=15 shared=0 codegen=0
+REPLAY_SHARED TIN.Fano.Joint.error.eq_1 TIN.RandomCode TIN.CodeConcat
+REPLAY_SHARED TIN.Encoding.Decoder.table.congr_simp TIN.RandomCode TIN.CodeConcat
+REPLAY_MODULE TIN.CodeConcat raw=46 unique=44 theorems=39 shared=2 codegen=0
+REPLAY_MODULE TIN.CodeAchieve raw=9 unique=9 theorems=6 shared=0 codegen=0
+REPLAY_MODULE TIN.BlockBooks raw=44 unique=44 theorems=32 shared=0 codegen=0
+REPLAY_MODULE TIN.BlockFlatten raw=22 unique=22 theorems=20 shared=0 codegen=0
+REPLAY_MODULE TIN.BlockLLN raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE TIN.BlockBudget raw=12 unique=12 theorems=11 shared=0 codegen=0
+REPLAY_MODULE TIN.DecoderDPI raw=18 unique=18 theorems=18 shared=0 codegen=0
+REPLAY_MODULE TIN.BlockInfo raw=20 unique=20 theorems=18 shared=0 codegen=0
+REPLAY_MODULE TIN.BlockMean raw=9 unique=9 theorems=9 shared=0 codegen=0
+REPLAY_MODULE TIN.BlockScore raw=15 unique=15 theorems=12 shared=0 codegen=0
+REPLAY_MODULE TIN.BlockCoding raw=30 unique=30 theorems=27 shared=0 codegen=0
+REPLAY_MODULE TIN.PathData raw=90 unique=90 theorems=9 shared=0 codegen=0
+REPLAY_MODULE TIN.Edges raw=44 unique=44 theorems=32 shared=0 codegen=0
+REPLAY_CODEGEN TIN.PathCheck TIN.PathCheck.vertex._unsafe_rec
+REPLAY_CODEGEN TIN.PathCheck TIN.PathCheck.walk._unsafe_rec
+REPLAY_MODULE TIN.PathCheck raw=140 unique=138 theorems=87 shared=0 codegen=2
+REPLAY_MODULE TIN.Scaling raw=137 unique=137 theorems=58 shared=0 codegen=0
+REPLAY_MODULE TIN.Mixture raw=24 unique=24 theorems=19 shared=0 codegen=0
+REPLAY_CODEGEN TIN.Suffix TIN.Suffix.check._unsafe_rec
+REPLAY_MODULE TIN.Suffix raw=32 unique=31 theorems=15 shared=0 codegen=1
+REPLAY_MODULE TIN.KnotData raw=108 unique=108 theorems=18 shared=0 codegen=0
+REPLAY_MODULE TIN.Tails raw=9 unique=9 theorems=8 shared=0 codegen=0
+REPLAY_MODULE TIN.Knots raw=54 unique=54 theorems=31 shared=0 codegen=0
+REPLAY_MODULE TIN.RealKnots raw=25 unique=25 theorems=15 shared=0 codegen=0
+REPLAY_MODULE TIN.Corner raw=23 unique=23 theorems=15 shared=0 codegen=0
+REPLAY_MODULE TIN.Interpolation raw=48 unique=48 theorems=34 shared=0 codegen=0
+REPLAY_MODULE TIN.PathIntegral raw=125 unique=125 theorems=60 shared=0 codegen=0
+REPLAY_MODULE TIN.MeasureTails raw=30 unique=30 theorems=14 shared=0 codegen=0
+REPLAY_MODULE TIN.Profiles raw=95 unique=95 theorems=67 shared=0 codegen=0
+REPLAY_CODEGEN TIN.GridCoverage TIN.GridCoverage.scan._unsafe_rec
+REPLAY_CODEGEN TIN.GridCoverage TIN.GridCoverage.pairs._unsafe_rec
+REPLAY_CODEGEN TIN.GridCoverage TIN.GridCoverage.runs._unsafe_rec
+REPLAY_CODEGEN TIN.GridCoverage TIN.GridCoverage.join._unsafe_rec
+REPLAY_MODULE TIN.GridCoverage raw=108 unique=104 theorems=70 shared=0 codegen=4
+REPLAY_MODULE TIN.Boxes raw=37 unique=37 theorems=16 shared=0 codegen=0
+REPLAY_MODULE Letters.Price raw=41 unique=41 theorems=33 shared=0 codegen=0
+REPLAY_MODULE Letters.Rows raw=167 unique=167 theorems=69 shared=0 codegen=0
+REPLAY_MODULE Letters.Averaging raw=50 unique=50 theorems=27 shared=0 codegen=0
+REPLAY_MODULE Letters.Comparison raw=28 unique=28 theorems=18 shared=0 codegen=0
+REPLAY_MODULE Letters.Phases raw=22 unique=22 theorems=17 shared=0 codegen=0
+REPLAY_SHARED Letters.Rows.S.eq_1 Letters.Averaging Letters.Construction
+REPLAY_SHARED Letters.Rows.T.eq_1 Letters.Averaging Letters.Construction
+REPLAY_SHARED Letters.Rows.D.eq_1 Letters.Averaging Letters.Construction
+REPLAY_MODULE Letters.Construction raw=65 unique=62 theorems=29 shared=3 codegen=0
+REPLAY_MODULE Letters.Separation raw=19 unique=19 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Letters.Score raw=35 unique=35 theorems=31 shared=0 codegen=0
+REPLAY_MODULE Letters.Entropy raw=79 unique=79 theorems=53 shared=0 codegen=0
+REPLAY_MODULE Letters.Empirical raw=68 unique=68 theorems=47 shared=0 codegen=0
+REPLAY_MODULE Letters.GaussianList raw=53 unique=53 theorems=46 shared=0 codegen=0
+REPLAY_MODULE Letters.Standard raw=10 unique=10 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Letters.Quantize raw=51 unique=51 theorems=41 shared=0 codegen=0
+REPLAY_MODULE Letters.Smoothed raw=67 unique=67 theorems=59 shared=0 codegen=0
+REPLAY_MODULE Letters.Channel raw=73 unique=73 theorems=44 shared=0 codegen=0
+REPLAY_MODULE Letters.Fano raw=17 unique=17 theorems=15 shared=0 codegen=0
+REPLAY_MODULE Letters.Operational raw=61 unique=61 theorems=30 shared=0 codegen=0
+REPLAY_MODULE TIN.RestrictDecoder raw=1 unique=1 theorems=1 shared=0 codegen=0
+REPLAY_MODULE TIN.Subcode raw=26 unique=26 theorems=22 shared=0 codegen=0
+REPLAY_MODULE TIN.BridgeDecoder raw=8 unique=8 theorems=7 shared=0 codegen=0
+REPLAY_SHARED TIN.EntropyKL.channelBlock.congr_simp TIN.CodeConcat TIN.ThresholdShift
+REPLAY_MODULE TIN.ThresholdShift raw=27 unique=26 theorems=22 shared=1 codegen=0
+REPLAY_SHARED TIN.Deficits.Code.mk.congr_simp TIN.CodeConcat TIN.RateBound
+REPLAY_SHARED TIN.Encoding.Trial.Budget.eq_1 TIN.BlockCoding TIN.RateBound
+REPLAY_SHARED TIN.Deficits.Code.rate.eq_1 TIN.CodeConcat TIN.RateBound
+REPLAY_SHARED TIN.Fano.Joint.error.eq_1 TIN.RandomCode TIN.RateBound
+REPLAY_SHARED TIN.Encoding.Trial.code.eq_1 TIN.CodeConcat TIN.RateBound
+REPLAY_SHARED TIN.EntropyKL.channelBlock.congr_simp TIN.CodeConcat TIN.RateBound
+REPLAY_MODULE TIN.RateBound raw=43 unique=37 theorems=29 shared=6 codegen=0
+REPLAY_MODULE TIN.RampData raw=27 unique=27 theorems=3 shared=0 codegen=0
+REPLAY_MODULE TIN.RampSegment raw=23 unique=23 theorems=22 shared=0 codegen=0
+REPLAY_MODULE TIN.RampPath raw=21 unique=21 theorems=17 shared=0 codegen=0
+REPLAY_MODULE TIN.RampLibrary raw=13 unique=13 theorems=13 shared=0 codegen=0
+REPLAY_MODULE TIN.RampEntries raw=6 unique=6 theorems=6 shared=0 codegen=0
+REPLAY_CODEGEN TIN.RampSort _private.TIN.RampSort.0.TIN.RampData.join._unsafe_rec
+REPLAY_CODEGEN TIN.RampSort _private.TIN.RampSort.0.TIN.RampData.runs._unsafe_rec
+REPLAY_SHARED TIN.RampData.total.eq_1 TIN.RampSegment TIN.RampSort
+REPLAY_CODEGEN TIN.RampSort TIN.RampData.sorted._unsafe_rec
+REPLAY_CODEGEN TIN.RampSort _private.TIN.RampSort.0.TIN.RampData.pairs._unsafe_rec
+REPLAY_MODULE TIN.RampSort raw=50 unique=45 theorems=25 shared=1 codegen=4
+REPLAY_SHARED TIN.RampData.value.eq_1 TIN.RampSegment TIN.RampSweep
+REPLAY_SHARED TIN.RampData.total.eq_1 TIN.RampSegment TIN.RampSweep
+REPLAY_CODEGEN TIN.RampSweep TIN.RampData.walkRows._unsafe_rec
+REPLAY_MODULE TIN.RampSweep raw=56 unique=53 theorems=25 shared=2 codegen=1
+REPLAY_MODULE TIN.RampTables raw=13 unique=13 theorems=10 shared=0 codegen=0
+REPLAY_MODULE TIN.CertifiedTails raw=10 unique=10 theorems=10 shared=0 codegen=0
+REPLAY_MODULE TIN.Covariance raw=29 unique=29 theorems=28 shared=0 codegen=0
+REPLAY_MODULE TIN.Spectrum raw=35 unique=35 theorems=27 shared=0 codegen=0
+REPLAY_SHARED TIN.EntropyKL.block.eq_1 TIN.Padding TIN.GaussianDet
+REPLAY_SHARED TIN.Deficits.I.eq_1 TIN.RateBound TIN.GaussianDet
+REPLAY_SHARED TIN.EntropyKL.channelBlock.eq_1 TIN.Padding TIN.GaussianDet
+REPLAY_SHARED TIN.Deficits.Block.sumI.eq_1 TIN.RateBound TIN.GaussianDet
+REPLAY_MODULE TIN.GaussianDet raw=23 unique=19 theorems=17 shared=4 codegen=0
+REPLAY_MODULE TIN.PhysicalDiagonal raw=10 unique=10 theorems=9 shared=0 codegen=0
+REPLAY_MODULE TIN.Operational raw=14 unique=14 theorems=10 shared=0 codegen=0
+REPLAY_MODULE TIN.Capacity raw=10 unique=10 theorems=10 shared=0 codegen=0
+REPLAY_MODULE TIN.ThresholdInterval raw=13 unique=13 theorems=12 shared=0 codegen=0
+REPLAY_MODULE TIN.Expurgate raw=7 unique=7 theorems=6 shared=0 codegen=0
+REPLAY_MODULE TIN.FirstTransition raw=24 unique=24 theorems=19 shared=0 codegen=0
+REPLAY_MODULE TIN.BridgeSupport raw=6 unique=6 theorems=6 shared=0 codegen=0
+REPLAY_MODULE TIN.CapacityTail raw=20 unique=20 theorems=12 shared=0 codegen=0
+REPLAY_MODULE TIN.PurePairs raw=45 unique=45 theorems=19 shared=0 codegen=0
+REPLAY_MODULE TIN.Controls raw=15 unique=15 theorems=12 shared=0 codegen=0
+REPLAY_MODULE TIN.Crossover raw=47 unique=47 theorems=41 shared=0 codegen=0
+REPLAY_MODULE TIN.MatrixContinuity raw=26 unique=26 theorems=25 shared=0 codegen=0
+REPLAY_MODULE TIN.MatrixCurve raw=30 unique=30 theorems=26 shared=0 codegen=0
+REPLAY_MODULE TIN.MatrixKL raw=52 unique=52 theorems=45 shared=0 codegen=0
+REPLAY_MODULE TIN.FinitePadding raw=24 unique=24 theorems=21 shared=0 codegen=0
+REPLAY_MODULE TIN.Smoothing raw=24 unique=24 theorems=22 shared=0 codegen=0
+REPLAY_MODULE TIN.ScalarMMSE raw=91 unique=91 theorems=80 shared=0 codegen=0
+REPLAY_MODULE TIN.ScalarNormalize raw=26 unique=26 theorems=23 shared=0 codegen=0
+REPLAY_MODULE TIN.MatrixDiagonal raw=45 unique=45 theorems=38 shared=0 codegen=0
+REPLAY_SHARED TIN.Gram.reference.eq_1 TIN.MatrixDiagonal TIN.RankOne
+REPLAY_MODULE TIN.RankOne raw=10 unique=9 theorems=9 shared=1 codegen=0
+REPLAY_MODULE TIN.ResidualGram raw=11 unique=11 theorems=10 shared=0 codegen=0
+REPLAY_MODULE TIN.MatrixMono raw=6 unique=6 theorems=6 shared=0 codegen=0
+REPLAY_MODULE TIN.MatrixProductLaw raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE TIN.MatrixTerminal raw=29 unique=29 theorems=23 shared=0 codegen=0
+REPLAY_MODULE TIN.MatrixBoxes raw=27 unique=27 theorems=27 shared=0 codegen=0
+REPLAY_MODULE TIN.FiniteInput raw=7 unique=7 theorems=7 shared=0 codegen=0
+REPLAY_MODULE TIN.FullQuantize raw=31 unique=31 theorems=18 shared=0 codegen=0
+REPLAY_MODULE TIN.SmoothContinuity raw=12 unique=12 theorems=11 shared=0 codegen=0
+REPLAY_MODULE TIN.FiniteReceiver raw=30 unique=30 theorems=25 shared=0 codegen=0
+REPLAY_MODULE TIN.InteriorCurve raw=12 unique=12 theorems=11 shared=0 codegen=0
+REPLAY_MODULE TIN.ZeroSplit raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE TIN.ZeroCurve raw=13 unique=13 theorems=11 shared=0 codegen=0
+REPLAY_MODULE TIN.GeneralCurve raw=26 unique=26 theorems=23 shared=0 codegen=0
+REPLAY_MODULE TIN.GeneralPath raw=20 unique=20 theorems=17 shared=0 codegen=0
+REPLAY_CODEGEN TIN.KernelLP TIN.KernelLP.Piece.ctorIdx._impl
+REPLAY_CODEGEN TIN.KernelLP _private.TIN.KernelLP.0.TIN.KernelLP.part._unsafe_rec
+REPLAY_SHARED TIN.MeasureTails.Kernel.tail.eq_1 TIN.Profiles TIN.KernelLP
+REPLAY_CODEGEN TIN.KernelLP TIN.KernelLP.levels._unsafe_rec
+REPLAY_MODULE TIN.KernelLP raw=90 unique=86 theorems=50 shared=1 codegen=3
+REPLAY_MODULE TIN.KernelCapacity raw=31 unique=31 theorems=23 shared=0 codegen=0
+REPLAY_MODULE TIN.DeficitIdentity raw=12 unique=12 theorems=12 shared=0 codegen=0
+REPLAY_MODULE TIN.DeterministicKL raw=13 unique=13 theorems=12 shared=0 codegen=0
+REPLAY_MODULE TIN.DiagonalSufficiency raw=45 unique=45 theorems=39 shared=0 codegen=0
+REPLAY_MODULE TIN.Envelope raw=42 unique=42 theorems=22 shared=0 codegen=0
+REPLAY_MODULE TIN.EnvelopeReceiver raw=14 unique=14 theorems=12 shared=0 codegen=0
+REPLAY_MODULE TIN.FiniteKernel raw=27 unique=27 theorems=22 shared=0 codegen=0
+REPLAY_MODULE TIN.EnvelopeCost raw=37 unique=37 theorems=26 shared=0 codegen=0
+REPLAY_MODULE TIN.FiniteEnvelope raw=5 unique=5 theorems=3 shared=0 codegen=0
+REPLAY_MODULE TIN.LocalReceiver raw=5 unique=5 theorems=4 shared=0 codegen=0
+REPLAY_MODULE TIN.LocalData raw=23 unique=23 theorems=22 shared=0 codegen=0
+REPLAY_MODULE TIN.ScoreReceiver raw=6 unique=6 theorems=6 shared=0 codegen=0
+REPLAY_MODULE TIN.DimensionWeights raw=24 unique=24 theorems=20 shared=0 codegen=0
+REPLAY_MODULE TIN.Examples raw=25 unique=25 theorems=20 shared=0 codegen=0
+REPLAY_MODULE TIN.Fibres raw=5 unique=5 theorems=3 shared=0 codegen=0
+REPLAY_MODULE TIN.FixedPower raw=40 unique=40 theorems=32 shared=0 codegen=0
+REPLAY_MODULE TIN.GaussianBenchmark raw=18 unique=18 theorems=13 shared=0 codegen=0
+REPLAY_MODULE TIN.GeneralMixture raw=46 unique=46 theorems=25 shared=0 codegen=0
+REPLAY_MODULE TIN.KernelEndpoint raw=27 unique=27 theorems=21 shared=0 codegen=0
+REPLAY_MODULE TIN.LemmaOne raw=25 unique=25 theorems=21 shared=0 codegen=0
+REPLAY_MODULE TIN.LogCoordinates raw=22 unique=22 theorems=20 shared=0 codegen=0
+REPLAY_MODULE TIN.MainResults raw=6 unique=6 theorems=6 shared=0 codegen=0
+REPLAY_MODULE TIN.OneEdge raw=15 unique=15 theorems=12 shared=0 codegen=0
+REPLAY_MODULE TIN.Theorems raw=9 unique=9 theorems=9 shared=0 codegen=0
+REPLAY_MODULE TIN.TableOld raw=31 unique=31 theorems=23 shared=0 codegen=0
+REPLAY_MODULE TIN.Opening raw=16 unique=16 theorems=14 shared=0 codegen=0
+REPLAY_MODULE TIN.PathLP raw=53 unique=53 theorems=42 shared=0 codegen=0
+REPLAY_SHARED TIN.Sharp.scalarTest.eq_1 TIN.Converse TIN.TwoComparison
+REPLAY_SHARED TIN.TwoLevels.ratio.eq_1 TIN.CostZ TIN.TwoComparison
+REPLAY_MODULE TIN.TwoComparison raw=38 unique=36 theorems=24 shared=2 codegen=0
+REPLAY_MODULE TIN.TwoOutput raw=6 unique=6 theorems=5 shared=0 codegen=0
+REPLAY_SHARED TIN.Symmetric.P_star.eq_1 TIN.ThresholdInterval TIN.PhysicalTwo
+REPLAY_MODULE TIN.PhysicalTwo raw=29 unique=28 theorems=26 shared=1 codegen=0
+REPLAY_MODULE TIN.ProbeBounds raw=3 unique=3 theorems=3 shared=0 codegen=0
+REPLAY_MODULE TIN.ProjectionConsequences raw=14 unique=14 theorems=8 shared=0 codegen=0
+REPLAY_MODULE TIN.PsiEndpoint raw=3 unique=3 theorems=3 shared=0 codegen=0
+REPLAY_MODULE TIN.RampPure raw=33 unique=33 theorems=26 shared=0 codegen=0
+REPLAY_MODULE TIN.RatePair raw=3 unique=3 theorems=3 shared=0 codegen=0
+REPLAY_MODULE TIN.RatioStrict raw=7 unique=7 theorems=6 shared=0 codegen=0
+REPLAY_MODULE TIN.Separation raw=13 unique=13 theorems=13 shared=0 codegen=0
+REPLAY_MODULE TIN.Rectangles raw=12 unique=12 theorems=11 shared=0 codegen=0
+REPLAY_MODULE TIN.SharpBracket raw=10 unique=10 theorems=10 shared=0 codegen=0
+REPLAY_MODULE TIN.SingleRow raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE TIN.StabilitySequence raw=5 unique=5 theorems=4 shared=0 codegen=0
+REPLAY_MODULE TIN.TwoDown raw=21 unique=21 theorems=21 shared=0 codegen=0
+REPLAY_MODULE TIN.StrictIntegral raw=5 unique=5 theorems=5 shared=0 codegen=0
+REPLAY_MODULE TIN.SymmetricRows raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE TIN.TableGaussian raw=36 unique=36 theorems=30 shared=0 codegen=0
+REPLAY_MODULE TIN.TableLogarithmic raw=29 unique=29 theorems=23 shared=0 codegen=0
+REPLAY_SHARED TIN.TableLog.upper.eq_1 TIN.AsymmetricSlack TIN.TableWitness
+REPLAY_SHARED TIN.TableLog.lower.eq_1 TIN.AsymmetricSlack TIN.TableWitness
+REPLAY_SHARED TIN.TableLog.poly.eq_1 TIN.AsymmetricSlack TIN.TableWitness
+REPLAY_MODULE TIN.TableWitness raw=22 unique=19 theorems=18 shared=3 codegen=0
+REPLAY_SHARED TIN.TwoLevels.ratio.eq_1 TIN.CostZ TIN.TwoCompact
+REPLAY_MODULE TIN.TwoCompact raw=14 unique=13 theorems=6 shared=1 codegen=0
+REPLAY_MODULE TIN.TwoGap raw=13 unique=13 theorems=11 shared=0 codegen=0
+REPLAY_MODULE TIN.TwoOpen raw=6 unique=6 theorems=6 shared=0 codegen=0
+REPLAY_SHARED TIN.TwoLevels.ratio.eq_1 TIN.CostZ TIN.TwoGainCompact
+REPLAY_MODULE TIN.TwoGainCompact raw=18 unique=17 theorems=8 shared=1 codegen=0
+REPLAY_MODULE TIN.TransitionAxes raw=34 unique=34 theorems=27 shared=0 codegen=0
+REPLAY_MODULE TIN.TwoTails raw=13 unique=13 theorems=11 shared=0 codegen=0
+REPLAY_MODULE TIN.UniformFirst raw=31 unique=31 theorems=27 shared=0 codegen=0
+REPLAY_MODULE TIN.UniformSecond raw=31 unique=31 theorems=26 shared=0 codegen=0
+REPLAY_MODULE TIN.Users raw=5 unique=5 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Letters.ScoreTest raw=39 unique=39 theorems=35 shared=0 codegen=0
+REPLAY_MODULE Letters.ChannelResidual raw=17 unique=17 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Letters.LabelBalance raw=10 unique=10 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Letters.ChannelInfo raw=25 unique=25 theorems=22 shared=0 codegen=0
+REPLAY_MODULE Letters.Marks raw=23 unique=23 theorems=21 shared=0 codegen=0
+REPLAY_MODULE Letters.MarkGradient raw=19 unique=19 theorems=17 shared=0 codegen=0
+REPLAY_MODULE Letters.MarkLaw raw=7 unique=7 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Letters.Ensemble raw=20 unique=20 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Letters.Projection raw=10 unique=10 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Letters.MarkEnergy raw=5 unique=5 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Letters.Detection raw=23 unique=23 theorems=15 shared=0 codegen=0
+REPLAY_MODULE Letters.Scaling raw=45 unique=45 theorems=41 shared=0 codegen=0
+REPLAY_MODULE Letters.MarkFisher raw=28 unique=28 theorems=23 shared=0 codegen=0
+REPLAY_MODULE Letters.GaussianChannel raw=10 unique=10 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Letters.OperationalFano raw=39 unique=39 theorems=33 shared=0 codegen=0
+REPLAY_MODULE Letters.CodeFano raw=20 unique=20 theorems=18 shared=0 codegen=0
+REPLAY_MODULE Letters.PackingLLN raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Letters.ShiftLaw raw=13 unique=13 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Letters.WideNoise raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Letters.ChangeRows raw=9 unique=9 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Letters.Hellinger raw=11 unique=11 theorems=11 shared=0 codegen=0
+REPLAY_MODULE Letters.MixtureFisher raw=18 unique=18 theorems=18 shared=0 codegen=0
+REPLAY_MODULE Letters.ShiftCentral raw=8 unique=8 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Letters.ShiftCompare raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_SHARED Letters.Score.density.eq_1 Letters.Hellinger Letters.ShiftIncrement
+REPLAY_SHARED Letters.ShiftLaw.row.eq_1 Letters.MixtureFisher Letters.ShiftIncrement
+REPLAY_SHARED Letters.Entropy.Law.mk.congr_simp Letters.MixtureFisher Letters.ShiftIncrement
+REPLAY_SHARED Letters.ShiftLaw.info.congr_simp Letters.ShiftCentral Letters.ShiftIncrement
+REPLAY_SHARED Letters.ShiftLaw.clouds.eq_1 Letters.MixtureFisher Letters.ShiftIncrement
+REPLAY_SHARED Letters.ShiftLaw.mix.eq_1 Letters.MixtureFisher Letters.ShiftIncrement
+REPLAY_MODULE Letters.ShiftIncrement raw=29 unique=23 theorems=21 shared=6 codegen=0
+REPLAY_SHARED Letters.Entropy.Law.mk.congr_simp Letters.MixtureFisher Letters.ShiftTail
+REPLAY_SHARED Letters.ShiftLaw.dot.eq_1 Letters.ShiftCentral Letters.ShiftTail
+REPLAY_SHARED Letters.ShiftLaw.mix.eq_1 Letters.MixtureFisher Letters.ShiftTail
+REPLAY_MODULE Letters.ShiftTail raw=17 unique=14 theorems=12 shared=3 codegen=0
+REPLAY_MODULE Letters.Truncation raw=65 unique=65 theorems=61 shared=0 codegen=0
+REPLAY_MODULE Letters.MomentRecovery raw=18 unique=18 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Letters.ScalarMoments raw=41 unique=41 theorems=19 shared=0 codegen=0
+REPLAY_MODULE Letters.GaussianMoments raw=12 unique=12 theorems=11 shared=0 codegen=0
+REPLAY_MODULE Letters.WeakScale raw=13 unique=13 theorems=11 shared=0 codegen=0
+REPLAY_MODULE Letters.OutputMoments raw=58 unique=58 theorems=46 shared=0 codegen=0
+REPLAY_MODULE Letters.Radial raw=14 unique=14 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Letters.RadialMoment raw=40 unique=40 theorems=38 shared=0 codegen=0
+REPLAY_MODULE Letters.WeakSignal raw=36 unique=36 theorems=25 shared=0 codegen=0
+REPLAY_MODULE Letters.ProjectedShift raw=23 unique=23 theorems=21 shared=0 codegen=0
+REPLAY_MODULE Letters.RestoreCost raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Letters.Clip raw=53 unique=53 theorems=47 shared=0 codegen=0
+REPLAY_MODULE Letters.ClippedChannel raw=86 unique=86 theorems=62 shared=0 codegen=0
+REPLAY_MODULE Letters.AtomCost raw=11 unique=11 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Letters.RestoreShift raw=9 unique=9 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Letters.ConditionalShift raw=93 unique=93 theorems=76 shared=0 codegen=0
+REPLAY_MODULE Letters.Posterior raw=67 unique=67 theorems=55 shared=0 codegen=0
+REPLAY_MODULE Letters.TwoObservations raw=313 unique=313 theorems=141 shared=0 codegen=0
+REPLAY_SHARED Letters.Entropy.loss.eq_1 Letters.ConditionalShift Letters.InformationDerivative
+REPLAY_SHARED Letters.Score.density.eq_1 Letters.Hellinger Letters.InformationDerivative
+REPLAY_MODULE Letters.InformationDerivative raw=190 unique=188 theorems=141 shared=2 codegen=0
+REPLAY_MODULE Letters.Sender raw=47 unique=47 theorems=16 shared=0 codegen=0
+REPLAY_MODULE Letters.RandomTree raw=11 unique=11 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Letters.TrialBooks raw=16 unique=16 theorems=11 shared=0 codegen=0
+REPLAY_MODULE Letters.Flatten raw=18 unique=18 theorems=15 shared=0 codegen=0
+REPLAY_MODULE Letters.ExtractCode raw=16 unique=16 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Letters.MessageCounts raw=35 unique=35 theorems=31 shared=0 codegen=0
+REPLAY_MODULE Letters.PackingChoice raw=15 unique=15 theorems=11 shared=0 codegen=0
+REPLAY_MODULE Letters.GaussianBlock raw=18 unique=18 theorems=15 shared=0 codegen=0
+REPLAY_MODULE Letters.TargetUpper raw=64 unique=64 theorems=56 shared=0 codegen=0
+REPLAY_SHARED Letters.ShiftLaw.avg.eq_1 Letters.ShiftCentral Letters.PrivateComparison
+REPLAY_MODULE Letters.PrivateComparison raw=95 unique=94 theorems=82 shared=1 codegen=0
+REPLAY_MODULE Letters.SenderGain raw=7 unique=7 theorems=6 shared=0 codegen=0
+REPLAY_SHARED Letters.Score.density.eq_1 Letters.Hellinger Letters.FiniteLabels
+REPLAY_SHARED Letters.Entropy.Law.mk.congr_simp Letters.MixtureFisher Letters.FiniteLabels
+REPLAY_MODULE Letters.FiniteLabels raw=58 unique=56 theorems=43 shared=2 codegen=0
+REPLAY_SHARED Letters.Smoothed.entropyGiven.eq_1 Letters.LabelBalance Letters.FiniteChannel
+REPLAY_SHARED ProbabilityTheory.condDistrib.eq_1 TIN.LemmaOne Letters.FiniteChannel
+REPLAY_SHARED Letters.Smoothed.conditional.eq_1 Letters.LabelBalance Letters.FiniteChannel
+REPLAY_MODULE Letters.FiniteChannel raw=47 unique=44 theorems=38 shared=3 codegen=0
+REPLAY_MODULE Letters.Sharp raw=48 unique=48 theorems=31 shared=0 codegen=0
+REPLAY_MODULE Letters.Localization raw=135 unique=135 theorems=94 shared=0 codegen=0
+REPLAY_SHARED Letters.Channel.row.eq_1 Letters.OperationalFano Letters.OutputDivergence
+REPLAY_MODULE Letters.OutputDivergence raw=45 unique=44 theorems=37 shared=1 codegen=0
+REPLAY_MODULE Letters.PrivateLabels raw=25 unique=25 theorems=22 shared=0 codegen=0
+REPLAY_MODULE Letters.SenderChannel raw=72 unique=72 theorems=63 shared=0 codegen=0
+REPLAY_MODULE Letters.PackingLaw raw=21 unique=21 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Letters.TreeLaw raw=16 unique=16 theorems=15 shared=0 codegen=0
+REPLAY_MODULE Letters.TrialBlocks raw=7 unique=7 theorems=6 shared=0 codegen=0
+REPLAY_SHARED Letters.Sender.joint.eq_1 Letters.RandomTree Letters.PackingAverage
+REPLAY_SHARED Letters.Sender.marginal.eq_1 Letters.TreeLaw Letters.PackingAverage
+REPLAY_MODULE Letters.PackingAverage raw=14 unique=12 theorems=12 shared=2 codegen=0
+REPLAY_SHARED Letters.Sender.joint.eq_1 Letters.RandomTree Letters.PackingFormula
+REPLAY_SHARED Letters.Packing.own.eq_1 Letters.TreeLaw Letters.PackingFormula
+REPLAY_MODULE Letters.PackingFormula raw=17 unique=15 theorems=15 shared=2 codegen=0
+REPLAY_MODULE Letters.PackingDensity raw=27 unique=27 theorems=25 shared=0 codegen=0
+REPLAY_MODULE Letters.PackingTests raw=14 unique=14 theorems=11 shared=0 codegen=0
+REPLAY_MODULE Letters.PackingDecoder raw=9 unique=9 theorems=6 shared=0 codegen=0
+REPLAY_CODEGEN Letters.Schedule _private.Letters.Schedule.0.Letters.Schedule.Coord.ctorIdx._impl
+REPLAY_MODULE Letters.Schedule raw=127 unique=126 theorems=62 shared=0 codegen=1
+REPLAY_MODULE Letters.Approximation raw=87 unique=87 theorems=43 shared=0 codegen=0
+REPLAY_SHARED Letters.Sender.joint.eq_1 Letters.RandomTree Letters.StrictRates
+REPLAY_SHARED Letters.Sender.marginal.eq_1 Letters.TreeLaw Letters.StrictRates
+REPLAY_MODULE Letters.StrictRates raw=13 unique=11 theorems=8 shared=2 codegen=0
+REPLAY_MODULE Letters.PackingCode raw=11 unique=11 theorems=9 shared=0 codegen=0
+REPLAY_SHARED Letters.GaussianList.mass.eq_1 Letters.GaussianChannel Letters.EntropyProduct
+REPLAY_MODULE Letters.EntropyProduct raw=22 unique=21 theorems=18 shared=1 codegen=0
+REPLAY_SHARED Letters.Channel.row.eq_1 Letters.OperationalFano Letters.JoinInput
+REPLAY_MODULE Letters.JoinInput raw=26 unique=25 theorems=22 shared=1 codegen=0
+REPLAY_MODULE Letters.JoinLetters raw=71 unique=71 theorems=41 shared=0 codegen=0
+REPLAY_SHARED Letters.Sender.joint.eq_1 Letters.RandomTree Letters.SenderRegression
+REPLAY_MODULE Letters.SenderRegression raw=29 unique=28 theorems=28 shared=1 codegen=0
+REPLAY_MODULE Letters.ScoreAxes raw=32 unique=32 theorems=28 shared=0 codegen=0
+REPLAY_MODULE Letters.SenderFisher raw=12 unique=12 theorems=11 shared=0 codegen=0
+REPLAY_MODULE Letters.Heated raw=92 unique=92 theorems=51 shared=0 codegen=0
+REPLAY_MODULE Letters.Subspace raw=48 unique=48 theorems=34 shared=0 codegen=0
+REPLAY_SHARED Letters.Sender.projected.eq_1 Letters.ScoreAxes Letters.SenderMonotone
+REPLAY_MODULE Letters.SenderMonotone raw=59 unique=58 theorems=51 shared=1 codegen=0
+REPLAY_MODULE Letters.SenderHeat raw=28 unique=28 theorems=27 shared=0 codegen=0
+REPLAY_SHARED Letters.ShiftLaw.scaledEntropy.eq_1 Letters.SenderHeat Letters.SideEntropy
+REPLAY_MODULE Letters.SideEntropy raw=24 unique=23 theorems=21 shared=1 codegen=0
+REPLAY_MODULE Letters.InactiveCap raw=49 unique=49 theorems=43 shared=0 codegen=0
+REPLAY_MODULE Letters.OutputCovariance raw=11 unique=11 theorems=10 shared=0 codegen=0
+REPLAY_SHARED Letters.Sender.marginal.eq_1 Letters.TreeLaw Letters.AxisPower
+REPLAY_MODULE Letters.AxisPower raw=17 unique=16 theorems=16 shared=1 codegen=0
+REPLAY_SHARED Letters.Channel.row.eq_1 Letters.OperationalFano Letters.CenterChannel
+REPLAY_MODULE Letters.CenterChannel raw=18 unique=17 theorems=14 shared=1 codegen=0
+REPLAY_MODULE Letters.RowCaps raw=12 unique=12 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Letters.ChannelLocalization raw=16 unique=16 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Letters.ChannelClipping raw=73 unique=73 theorems=53 shared=0 codegen=0
+REPLAY_MODULE Letters.FirstCommon raw=15 unique=15 theorems=15 shared=0 codegen=0
+REPLAY_MODULE Letters.Blachman raw=44 unique=44 theorems=35 shared=0 codegen=0
+REPLAY_MODULE Letters.FisherTangent raw=5 unique=5 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Letters.ActiveCap raw=23 unique=23 theorems=17 shared=0 codegen=0
+REPLAY_MODULE Letters.SecondCommon raw=3 unique=3 theorems=3 shared=0 codegen=0
+REPLAY_SHARED Letters.Channel.Input.power.eq_1 Letters.JoinInput Letters.RowExpansion
+REPLAY_MODULE Letters.RowExpansion raw=10 unique=9 theorems=9 shared=1 codegen=0
+REPLAY_MODULE Letters.SharedLabels raw=27 unique=27 theorems=22 shared=0 codegen=0
+REPLAY_MODULE Letters.SenderTrace raw=23 unique=23 theorems=21 shared=0 codegen=0
+REPLAY_SHARED Letters.GaussianList.mass.eq_1 Letters.GaussianChannel Letters.Mehler
+REPLAY_MODULE Letters.Mehler raw=14 unique=13 theorems=12 shared=1 codegen=0
+REPLAY_MODULE Letters.MehlerError raw=21 unique=21 theorems=21 shared=0 codegen=0
+REPLAY_MODULE Letters.Chaos raw=22 unique=22 theorems=17 shared=0 codegen=0
+REPLAY_MODULE Letters.MehlerResidual raw=46 unique=46 theorems=33 shared=0 codegen=0
+REPLAY_SHARED Letters.Sender.projected.eq_1 Letters.ScoreAxes Letters.ScoreCorrelation
+REPLAY_MODULE Letters.ScoreCorrelation raw=33 unique=32 theorems=25 shared=1 codegen=0
+REPLAY_SHARED Letters.Sender.joint.eq_1 Letters.RandomTree Letters.SharedNoise
+REPLAY_SHARED Letters.Sender.obs.eq_1 Letters.SenderRegression Letters.SharedNoise
+REPLAY_MODULE Letters.SharedNoise raw=85 unique=83 theorems=63 shared=2 codegen=0
+REPLAY_MODULE Letters.ScoreUpper raw=15 unique=15 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Letters.ScoreSplit raw=35 unique=35 theorems=31 shared=0 codegen=0
+REPLAY_SHARED Letters.Sender.mul.eq_1 Letters.SharedNoise Letters.SenderReflection
+REPLAY_MODULE Letters.SenderReflection raw=7 unique=6 theorems=6 shared=1 codegen=0
+REPLAY_MODULE Letters.SenderRanks raw=37 unique=37 theorems=28 shared=0 codegen=0
+REPLAY_MODULE Letters.HeatInnovation raw=8 unique=8 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Letters.HeatLaw raw=92 unique=92 theorems=68 shared=0 codegen=0
+REPLAY_MODULE Letters.LinearChaos raw=22 unique=22 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Letters.WarmPair raw=13 unique=13 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Letters.HeatTests raw=16 unique=16 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Letters.SenderWarming raw=17 unique=17 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Letters.Scales raw=35 unique=35 theorems=29 shared=0 codegen=0
+REPLAY_SHARED Letters.Price.L.eq_1 Letters.PrivateComparison Letters.PriceLimit
+REPLAY_MODULE Letters.PriceLimit raw=6 unique=5 theorems=4 shared=1 codegen=0
+REPLAY_MODULE Letters.Pattern raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Letters.LogisticCost raw=17 unique=17 theorems=16 shared=0 codegen=0
+REPLAY_MODULE Letters.ConditionalCost raw=3 unique=3 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Letters.MarkMoment raw=15 unique=15 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Letters.MarkPrediction raw=7 unique=7 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Letters.Delta raw=12 unique=12 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Letters.Receiver raw=27 unique=27 theorems=17 shared=0 codegen=0
+REPLAY_MODULE Letters.Readout raw=30 unique=30 theorems=21 shared=0 codegen=0
+REPLAY_MODULE Letters.IndexRate raw=13 unique=13 theorems=8 shared=0 codegen=0
+REPLAY_SHARED Letters.Sharp.B₁.eq_1 Letters.RowExpansion Letters.PhaseLimits
+REPLAY_SHARED Letters.Price.L.eq_1 Letters.PrivateComparison Letters.PhaseLimits
+REPLAY_MODULE Letters.PhaseLimits raw=35 unique=33 theorems=33 shared=2 codegen=0
+REPLAY_SHARED Letters.Sharp.B₂.eq_1 Letters.RowExpansion Letters.GaussianRows
+REPLAY_SHARED Letters.Sharp.B₁.eq_1 Letters.RowExpansion Letters.GaussianRows
+REPLAY_SHARED Letters.Sharp.zR.eq_1 Letters.PhaseLimits Letters.GaussianRows
+REPLAY_SHARED Letters.Comparison.ref.eq_1 Letters.OutputDivergence Letters.GaussianRows
+REPLAY_SHARED Letters.Sharp.t₀.eq_1 Letters.PhaseLimits Letters.GaussianRows
+REPLAY_MODULE Letters.GaussianRows raw=28 unique=23 theorems=19 shared=5 codegen=0
+REPLAY_SHARED Letters.Comparison.P.eq_1 Letters.Localization Letters.ListLoss
+REPLAY_MODULE Letters.ListLoss raw=24 unique=23 theorems=20 shared=1 codegen=0
+REPLAY_MODULE Letters.MarkedPhase raw=37 unique=37 theorems=27 shared=0 codegen=0
+REPLAY_MODULE Letters.LongLetter raw=27 unique=27 theorems=16 shared=0 codegen=0
+REPLAY_MODULE Letters.MarkedRows raw=28 unique=28 theorems=25 shared=0 codegen=0
+REPLAY_MODULE Letters.Admission raw=19 unique=19 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Letters.FiniteTest raw=7 unique=7 theorems=5 shared=0 codegen=0
+REPLAY_SHARED Letters.Channel.row.eq_1 Letters.OperationalFano Letters.GaussianInputs
+REPLAY_MODULE Letters.GaussianInputs raw=40 unique=39 theorems=32 shared=1 codegen=0
+REPLAY_SHARED ProbabilityTheory.condDistrib.eq_1 TIN.LemmaOne Letters.PublicLists
+REPLAY_MODULE Letters.PublicLists raw=11 unique=10 theorems=9 shared=1 codegen=0
+REPLAY_MODULE Letters.ListObservation raw=7 unique=7 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Letters.ListIndex raw=22 unique=22 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Letters.Signals raw=18 unique=18 theorems=10 shared=0 codegen=0
+REPLAY_SHARED Letters.GaussianList.mass.eq_1 Letters.GaussianChannel Letters.ListInformation
+REPLAY_MODULE Letters.ListInformation raw=15 unique=14 theorems=13 shared=1 codegen=0
+REPLAY_MODULE Letters.ListChannel raw=16 unique=16 theorems=11 shared=0 codegen=0
+REPLAY_MODULE Letters.JointList raw=83 unique=83 theorems=47 shared=0 codegen=0
+REPLAY_SHARED Letters.Channel.row.eq_1 Letters.OperationalFano Letters.JointSenders
+REPLAY_MODULE Letters.JointSenders raw=45 unique=44 theorems=34 shared=1 codegen=0
+REPLAY_MODULE Letters.CombineChannel raw=39 unique=39 theorems=31 shared=0 codegen=0
+REPLAY_MODULE Letters.MarkedScheme raw=112 unique=112 theorems=67 shared=0 codegen=0
+REPLAY_MODULE Letters.JointRates raw=20 unique=20 theorems=16 shared=0 codegen=0
+REPLAY_MODULE Letters.ListOutput raw=12 unique=12 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Letters.PatternLaw raw=11 unique=11 theorems=11 shared=0 codegen=0
+REPLAY_SHARED Letters.JointList.seeds.congr_simp Letters.ListOutput Letters.FlagEntropy
+REPLAY_MODULE Letters.FlagEntropy raw=43 unique=42 theorems=37 shared=1 codegen=0
+REPLAY_MODULE Letters.MarkedEntropy raw=6 unique=6 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Letters.LongChannel raw=3 unique=3 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Letters.ShortChannel raw=10 unique=10 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Letters.ReferenceBound raw=3 unique=3 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Letters.Capacity raw=5 unique=5 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.Basic raw=40 unique=40 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Letters.PilotCode raw=3 unique=3 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.Operational raw=92 unique=92 theorems=65 shared=0 codegen=0
+REPLAY_MODULE Six.NoisyLaw raw=8 unique=8 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.CutoffBasic raw=17 unique=17 theorems=15 shared=0 codegen=0
+REPLAY_MODULE Six.CutMMSE raw=6 unique=6 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.CutLoss raw=27 unique=27 theorems=24 shared=0 codegen=0
+REPLAY_MODULE Six.Cutoff raw=42 unique=42 theorems=38 shared=0 codegen=0
+REPLAY_CODEGEN Six.Planes Six.Planes.Block.ctorIdx._impl
+REPLAY_MODULE Six.Planes raw=118 unique=117 theorems=70 shared=0 codegen=1
+REPLAY_MODULE Six.Frames raw=124 unique=124 theorems=93 shared=0 codegen=0
+REPLAY_MODULE Six.FrameCommutator raw=6 unique=6 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.FrameCov raw=41 unique=41 theorems=29 shared=0 codegen=0
+REPLAY_MODULE Six.FramePower raw=27 unique=27 theorems=22 shared=0 codegen=0
+REPLAY_MODULE Six.HeatShift raw=47 unique=47 theorems=42 shared=0 codegen=0
+REPLAY_MODULE Six.FineContinuation raw=17 unique=17 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.EulerPath raw=60 unique=60 theorems=40 shared=0 codegen=0
+REPLAY_MODULE Six.PhasePrice raw=35 unique=35 theorems=20 shared=0 codegen=0
+REPLAY_MODULE Six.Near raw=16 unique=16 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.AnglePrice raw=68 unique=68 theorems=41 shared=0 codegen=0
+REPLAY_MODULE Six.Payment raw=8 unique=8 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.ProductTransport raw=18 unique=18 theorems=15 shared=0 codegen=0
+REPLAY_MODULE Six.KLMoment raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.TalagrandJacobian raw=12 unique=12 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.Stein raw=32 unique=32 theorems=29 shared=0 codegen=0
+REPLAY_MODULE Six.Quantile raw=26 unique=26 theorems=21 shared=0 codegen=0
+REPLAY_MODULE Six.Talagrand raw=5 unique=5 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.TensorTransport raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.VectorTransport raw=18 unique=18 theorems=16 shared=0 codegen=0
+REPLAY_MODULE Six.NoisyShift raw=1 unique=1 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.HeatFlow raw=45 unique=45 theorems=40 shared=0 codegen=0
+REPLAY_MODULE Six.Budgets raw=57 unique=57 theorems=36 shared=0 codegen=0
+REPLAY_MODULE Six.Gaussian raw=21 unique=21 theorems=18 shared=0 codegen=0
+REPLAY_MODULE Six.Implicit raw=16 unique=16 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Six.LowContact raw=131 unique=131 theorems=112 shared=0 codegen=0
+REPLAY_MODULE Six.StartRates raw=21 unique=21 theorems=21 shared=0 codegen=0
+REPLAY_MODULE Six.Noisy raw=6 unique=6 theorems=6 shared=0 codegen=0
+REPLAY_SHARED Six.Achieves.eq_1 Six.StartRates Six.MiddleRates
+REPLAY_MODULE Six.MiddleRates raw=31 unique=30 theorems=30 shared=1 codegen=0
+REPLAY_MODULE Six.EndRates raw=26 unique=26 theorems=24 shared=0 codegen=0
+REPLAY_MODULE Six.Contacts raw=31 unique=31 theorems=7 shared=0 codegen=0
+REPLAY_SHARED Six.fifth.eq_1 Six.EndRates Six.ScalarEdges
+REPLAY_SHARED Six.JA.eq_1 Six.MiddleRates Six.ScalarEdges
+REPLAY_SHARED Six.Zs.eq_1 Six.PhasePrice Six.ScalarEdges
+REPLAY_SHARED Six.mixedRate.eq_1 Six.MiddleRates Six.ScalarEdges
+REPLAY_SHARED Six.division.eq_1 Six.Budgets Six.ScalarEdges
+REPLAY_SHARED Six.sixth.eq_1 Six.EndRates Six.ScalarEdges
+REPLAY_SHARED Six.JS.eq_1 Six.MiddleRates Six.ScalarEdges
+REPLAY_MODULE Six.ScalarEdges raw=83 unique=76 theorems=76 shared=7 codegen=0
+REPLAY_MODULE Six.Curve raw=60 unique=60 theorems=53 shared=0 codegen=0
+REPLAY_MODULE Six.Shared raw=24 unique=24 theorems=19 shared=0 codegen=0
+REPLAY_SHARED Six.Zs.eq_1 Six.PhasePrice Six.Single
+REPLAY_SHARED Six.priceBase.eq_1 Six.Shared Six.Single
+REPLAY_MODULE Six.Single raw=23 unique=21 theorems=16 shared=2 codegen=0
+REPLAY_SHARED Six.JA.eq_1 Six.MiddleRates Six.Tie
+REPLAY_SHARED Six.JS.eq_1 Six.MiddleRates Six.Tie
+REPLAY_SHARED Six.WS.eq_1 Six.Curve Six.Tie
+REPLAY_SHARED Six.h0.eq_1 Six.Curve Six.Tie
+REPLAY_MODULE Six.Tie raw=36 unique=32 theorems=23 shared=4 codegen=0
+REPLAY_MODULE Six.Schedule raw=81 unique=81 theorems=51 shared=0 codegen=0
+REPLAY_MODULE Six.Slope raw=95 unique=95 theorems=86 shared=0 codegen=0
+REPLAY_MODULE Six.Joins raw=13 unique=13 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.CutoffComparison raw=8 unique=8 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.Comparison raw=534 unique=534 theorems=226 shared=0 codegen=0
+REPLAY_MODULE Six.FrameReadings raw=23 unique=23 theorems=19 shared=0 codegen=0
+REPLAY_MODULE Six.AngleGeometry raw=34 unique=34 theorems=25 shared=0 codegen=0
+REPLAY_MODULE Six.AngleBridge raw=28 unique=28 theorems=22 shared=0 codegen=0
+REPLAY_MODULE Six.FramePilot raw=1 unique=1 theorems=0 shared=0 codegen=0
+REPLAY_MODULE Six.FrameMeasured raw=27 unique=27 theorems=19 shared=0 codegen=0
+REPLAY_MODULE Six.TransportPartner raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.NoisyConditional raw=9 unique=9 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.NoisyDisclosure raw=5 unique=5 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.HeatScore raw=30 unique=30 theorems=27 shared=0 codegen=0
+REPLAY_MODULE Six.FineGaussian raw=14 unique=14 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.FineScore raw=25 unique=25 theorems=16 shared=0 codegen=0
+REPLAY_MODULE Six.FineRotation raw=38 unique=38 theorems=28 shared=0 codegen=0
+REPLAY_MODULE Six.Label raw=26 unique=26 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.LabelSDPI raw=27 unique=27 theorems=23 shared=0 codegen=0
+REPLAY_MODULE Six.LabelQuadratic raw=8 unique=8 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.LabelCorrelation raw=12 unique=12 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.Dual raw=12 unique=12 theorems=9 shared=0 codegen=0
+REPLAY_SHARED Six.Label.Split.inputInfo.eq_1 Six.LabelSDPI Six.SplitInfo
+REPLAY_SHARED Six.Label.gaussian.congr_simp Six.LabelSDPI Six.SplitInfo
+REPLAY_SHARED Six.Label.disc.eq_1 Six.LabelSDPI Six.SplitInfo
+REPLAY_SHARED Six.Label.Split.outputInfo.eq_1 Six.LabelSDPI Six.SplitInfo
+REPLAY_MODULE Six.SplitInfo raw=74 unique=70 theorems=61 shared=4 codegen=0
+REPLAY_MODULE Six.FineCorrelation raw=16 unique=16 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.FineAxis raw=21 unique=21 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Six.FineDiagonal raw=34 unique=34 theorems=28 shared=0 codegen=0
+REPLAY_MODULE Six.HeatBlocks raw=88 unique=88 theorems=78 shared=0 codegen=0
+REPLAY_MODULE Six.KernelInfo raw=11 unique=11 theorems=9 shared=0 codegen=0
+REPLAY_SHARED Six.FineGaussian.turn.eq_1 Six.FineScore Six.FineRisk
+REPLAY_MODULE Six.FineRisk raw=41 unique=40 theorems=18 shared=1 codegen=0
+REPLAY_MODULE Six.FineInformation raw=42 unique=42 theorems=26 shared=0 codegen=0
+REPLAY_MODULE Six.FineProjection raw=27 unique=27 theorems=19 shared=0 codegen=0
+REPLAY_MODULE Six.FineProfile raw=22 unique=22 theorems=18 shared=0 codegen=0
+REPLAY_MODULE Six.FineBlock raw=12 unique=12 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.PathData raw=38 unique=38 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.PathCoupling raw=32 unique=32 theorems=17 shared=0 codegen=0
+REPLAY_MODULE Six.HeatBlocksLaw raw=34 unique=34 theorems=25 shared=0 codegen=0
+REPLAY_MODULE Six.HeatBlocksContraction raw=19 unique=19 theorems=19 shared=0 codegen=0
+REPLAY_MODULE Six.FineBlockCoupling raw=25 unique=25 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.PathSquare raw=43 unique=43 theorems=33 shared=0 codegen=0
+REPLAY_MODULE Six.ScaledTangent raw=1 unique=1 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.PathPairing raw=9 unique=9 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.ScaledEntropy raw=9 unique=9 theorems=9 shared=0 codegen=0
+REPLAY_SHARED Six.PathFlow.Model.joint.eq_1 Six.PathSquare Six.PathTangent
+REPLAY_SHARED Six.PathFlow.Model.centers.eq_1 Six.PathSquare Six.PathTangent
+REPLAY_MODULE Six.PathTangent raw=9 unique=7 theorems=6 shared=2 codegen=0
+REPLAY_MODULE Six.PathFlow raw=69 unique=69 theorems=62 shared=0 codegen=0
+REPLAY_MODULE Six.WeakPosterior raw=9 unique=9 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.WeakSquare raw=15 unique=15 theorems=15 shared=0 codegen=0
+REPLAY_MODULE Six.WeakSync raw=51 unique=51 theorems=46 shared=0 codegen=0
+REPLAY_SHARED Six.fifth.eq_1 Six.EndRates Six.Euler
+REPLAY_SHARED Six.sixth.eq_1 Six.EndRates Six.Euler
+REPLAY_MODULE Six.Euler raw=64 unique=62 theorems=25 shared=2 codegen=0
+REPLAY_MODULE Six.EulerHeat raw=3 unique=3 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.CoarseCost raw=3 unique=3 theorems=0 shared=0 codegen=0
+REPLAY_MODULE Six.FarReplace raw=34 unique=34 theorems=32 shared=0 codegen=0
+REPLAY_MODULE Six.EulerDecay raw=9 unique=9 theorems=8 shared=0 codegen=0
+REPLAY_SHARED Six.Word.fiber.eq_1 Six.FineProfile Six.EulerSmooth
+REPLAY_MODULE Six.EulerSmooth raw=20 unique=19 theorems=13 shared=1 codegen=0
+REPLAY_MODULE Six.EulerWeight raw=35 unique=35 theorems=28 shared=0 codegen=0
+REPLAY_MODULE Six.FineTensor raw=31 unique=31 theorems=24 shared=0 codegen=0
+REPLAY_MODULE Six.EulerEndpoint raw=51 unique=51 theorems=48 shared=0 codegen=0
+REPLAY_MODULE Six.FineReading raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.FineSamples raw=14 unique=14 theorems=12 shared=0 codegen=0
+REPLAY_SHARED Six.FineInformation.added.eq_1 Six.FineReading Six.FineTagged
+REPLAY_MODULE Six.FineTagged raw=8 unique=7 theorems=6 shared=1 codegen=0
+REPLAY_MODULE Six.FineCoupled raw=17 unique=17 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.FineObserved raw=3 unique=3 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.FineBlockDraw raw=14 unique=14 theorems=11 shared=0 codegen=0
+REPLAY_SHARED Six.HeatBlocks.gaussian.congr_simp Six.FineBlockDraw Six.FineBlockNoise
+REPLAY_MODULE Six.FineBlockNoise raw=7 unique=6 theorems=6 shared=1 codegen=0
+REPLAY_MODULE Six.FineBlockDegrade raw=6 unique=6 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.FineBlockForward raw=5 unique=5 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.FineBlockMean raw=5 unique=5 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.FineBlockKernel raw=5 unique=5 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.FineBlockConditional raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.FineBlockHeated raw=12 unique=12 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.FineBlockDrop raw=7 unique=7 theorems=6 shared=0 codegen=0
+REPLAY_SHARED Six.Label.gaussian.congr_simp Six.LabelSDPI Six.LabelOptimal
+REPLAY_MODULE Six.LabelOptimal raw=32 unique=31 theorems=26 shared=1 codegen=0
+REPLAY_MODULE Six.LabelSelection raw=24 unique=24 theorems=17 shared=0 codegen=0
+REPLAY_SHARED Six.Label.Split.inputInfo.eq_1 Six.LabelSDPI Six.Bayes
+REPLAY_SHARED Six.Label.disc.eq_1 Six.LabelSDPI Six.Bayes
+REPLAY_MODULE Six.Bayes raw=33 unique=31 theorems=28 shared=2 codegen=0
+REPLAY_MODULE Six.LabelKernel raw=17 unique=17 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Six.LabelIntegral raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.PosteriorTilt raw=25 unique=25 theorems=19 shared=0 codegen=0
+REPLAY_MODULE Six.PosteriorLaw raw=19 unique=19 theorems=13 shared=0 codegen=0
+REPLAY_SHARED Six.Label.gaussian.congr_simp Six.LabelSDPI Six.Posterior
+REPLAY_SHARED Six.Label.Split.outputInfo.congr_simp Six.SplitInfo Six.Posterior
+REPLAY_SHARED Six.Label.Split.outputInfo.eq_1 Six.LabelSDPI Six.Posterior
+REPLAY_MODULE Six.Posterior raw=26 unique=23 theorems=19 shared=3 codegen=0
+REPLAY_MODULE Six.FineSymmetry raw=20 unique=20 theorems=17 shared=0 codegen=0
+REPLAY_SHARED Six.Label.disc.eq_1 Six.LabelSDPI Six.CoarseTilt
+REPLAY_SHARED Six.Label.avg.eq_1 Six.Bayes Six.CoarseTilt
+REPLAY_SHARED Six.Label.risk.eq_1 Six.Posterior Six.CoarseTilt
+REPLAY_MODULE Six.CoarseTilt raw=20 unique=17 theorems=16 shared=3 codegen=0
+REPLAY_MODULE Six.CoarseMin raw=9 unique=9 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.LabelTilt raw=16 unique=16 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Six.LabelBounds raw=25 unique=25 theorems=25 shared=0 codegen=0
+REPLAY_SHARED Six.Label.classMean.eq_1 Six.FarReplace Six.Coarse
+REPLAY_MODULE Six.Coarse raw=12 unique=11 theorems=9 shared=1 codegen=0
+REPLAY_MODULE Six.CoarseWord raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.FineTrial raw=3 unique=3 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.FineBlockScore raw=11 unique=11 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.FineBlockRisk raw=19 unique=19 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Six.FineBlockProfile raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.FineBlockReading raw=6 unique=6 theorems=5 shared=0 codegen=0
+REPLAY_SHARED Six.Label.Split.mk.congr_simp Six.SplitInfo Six.PosteriorEntropy
+REPLAY_MODULE Six.PosteriorEntropy raw=24 unique=23 theorems=19 shared=1 codegen=0
+REPLAY_MODULE Six.FineCompetitor raw=8 unique=8 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.FineBlockTrial raw=3 unique=3 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.FineBlockWord raw=3 unique=3 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.PilotCharge raw=177 unique=177 theorems=103 shared=0 codegen=0
+REPLAY_MODULE Six.FrameLabel raw=38 unique=38 theorems=25 shared=0 codegen=0
+REPLAY_MODULE Six.LowAxes raw=29 unique=29 theorems=20 shared=0 codegen=0
+REPLAY_MODULE Six.FineDecayBlocks raw=21 unique=21 theorems=20 shared=0 codegen=0
+REPLAY_MODULE Six.TerminalSegment raw=3 unique=3 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.AngleTerminal raw=60 unique=60 theorems=30 shared=0 codegen=0
+REPLAY_MODULE Six.FrameObservation raw=34 unique=34 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Six.FrameOutput raw=49 unique=49 theorems=43 shared=0 codegen=0
+REPLAY_MODULE Six.FrameBridge raw=22 unique=22 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Six.FrameCleanRef raw=19 unique=19 theorems=18 shared=0 codegen=0
+REPLAY_MODULE Six.PilotChain raw=22 unique=22 theorems=18 shared=0 codegen=0
+REPLAY_MODULE Six.PilotDeviation raw=17 unique=17 theorems=15 shared=0 codegen=0
+REPLAY_MODULE Six.PilotClean raw=22 unique=22 theorems=22 shared=0 codegen=0
+REPLAY_MODULE Six.FrameCleanData raw=78 unique=78 theorems=30 shared=0 codegen=0
+REPLAY_MODULE Six.FrameCoupling raw=25 unique=25 theorems=17 shared=0 codegen=0
+REPLAY_MODULE Six.PilotSeed raw=20 unique=20 theorems=15 shared=0 codegen=0
+REPLAY_MODULE Six.FrameConditional raw=25 unique=25 theorems=16 shared=0 codegen=0
+REPLAY_SHARED Six.FrameLabel.direct.eq_1 Six.FrameCleanRef Six.FramePilotRef
+REPLAY_SHARED Six.FrameLabel.parts.eq_1 Six.FrameCleanRef Six.FramePilotRef
+REPLAY_MODULE Six.FramePilotRef raw=21 unique=19 theorems=16 shared=2 codegen=0
+REPLAY_MODULE Six.FrameClean raw=54 unique=54 theorems=25 shared=0 codegen=0
+REPLAY_MODULE Six.TerminalPilot raw=20 unique=20 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Six.TerminalRefine raw=29 unique=29 theorems=21 shared=0 codegen=0
+REPLAY_MODULE Six.TerminalAxes raw=21 unique=21 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Six.TerminalDrop raw=15 unique=15 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.TerminalScore raw=29 unique=29 theorems=24 shared=0 codegen=0
+REPLAY_MODULE Six.FrameParameters raw=87 unique=87 theorems=46 shared=0 codegen=0
+REPLAY_SHARED Six.WA.eq_1 Six.Tie Six.LeftEdge
+REPLAY_SHARED Six.K.eq_1 Six.Tie Six.LeftEdge
+REPLAY_MODULE Six.LeftEdge raw=27 unique=25 theorems=23 shared=2 codegen=0
+REPLAY_MODULE Six.JoinsLow raw=20 unique=20 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Six.MiddleEdge raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_SHARED Six.Z.eq_1 Six.Shared Six.RightEdge
+REPLAY_SHARED Six.WA.eq_1 Six.Tie Six.RightEdge
+REPLAY_SHARED Six.priceBase.eq_1 Six.Shared Six.RightEdge
+REPLAY_SHARED Six.K.eq_1 Six.Tie Six.RightEdge
+REPLAY_MODULE Six.RightEdge raw=51 unique=47 theorems=37 shared=4 codegen=0
+REPLAY_MODULE Six.JoinsRange raw=23 unique=23 theorems=17 shared=0 codegen=0
+REPLAY_SHARED Six.Z.eq_1 Six.Shared Six.SeparateBasic
+REPLAY_SHARED Six.WA.eq_1 Six.Tie Six.SeparateBasic
+REPLAY_MODULE Six.SeparateBasic raw=34 unique=32 theorems=20 shared=2 codegen=0
+REPLAY_MODULE Six.PlanSlope raw=33 unique=33 theorems=32 shared=0 codegen=0
+REPLAY_MODULE Six.SeparateAverage raw=17 unique=17 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Six.SeparateExtreme raw=8 unique=8 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.SeparateGap raw=19 unique=19 theorems=18 shared=0 codegen=0
+REPLAY_MODULE Six.SeparateTangent raw=3 unique=3 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.Separate raw=67 unique=67 theorems=36 shared=0 codegen=0
+REPLAY_MODULE Six.JoinsWindow raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.FarBound raw=37 unique=37 theorems=24 shared=0 codegen=0
+REPLAY_MODULE Six.FarWords raw=36 unique=36 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Six.FarCapacity raw=12 unique=12 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.EulerCompact raw=14 unique=14 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.FarFinal raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.EulerAssembly raw=5 unique=5 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.FineWord raw=6 unique=6 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.EulerHigh raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.Sum raw=9 unique=9 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.FrameConclusion raw=1 unique=1 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.FrameChosen raw=10 unique=10 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.ResidualPair raw=5 unique=5 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.ResidualMarginal raw=7 unique=7 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.LabelClass raw=16 unique=16 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.MMSEPosterior raw=33 unique=33 theorems=27 shared=0 codegen=0
+REPLAY_MODULE Six.MMSE raw=68 unique=68 theorems=56 shared=0 codegen=0
+REPLAY_MODULE Six.SyncScale raw=61 unique=61 theorems=56 shared=0 codegen=0
+REPLAY_MODULE Six.SyncPath raw=49 unique=49 theorems=44 shared=0 codegen=0
+REPLAY_MODULE Six.SyncClock raw=90 unique=90 theorems=67 shared=0 codegen=0
+REPLAY_MODULE Six.SyncGradient raw=64 unique=64 theorems=54 shared=0 codegen=0
+REPLAY_MODULE Six.ResidualSplit raw=26 unique=26 theorems=23 shared=0 codegen=0
+REPLAY_MODULE Six.ResidualProject raw=43 unique=43 theorems=25 shared=0 codegen=0
+REPLAY_MODULE Six.ResidualAverage raw=59 unique=59 theorems=29 shared=0 codegen=0
+REPLAY_MODULE Six.FineBlockDisintegrate raw=9 unique=9 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.FineBlockPilot raw=10 unique=10 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.FrameTerminal raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.FrameResidual raw=49 unique=49 theorems=20 shared=0 codegen=0
+REPLAY_MODULE Six.TerminalRows raw=31 unique=31 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Six.TerminalLow raw=31 unique=31 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.TerminalHot raw=20 unique=20 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.LowHeating raw=33 unique=33 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.LowDisintegrate raw=13 unique=13 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.LowTransport raw=31 unique=31 theorems=18 shared=0 codegen=0
+REPLAY_MODULE Six.CostLow raw=39 unique=39 theorems=22 shared=0 codegen=0
+REPLAY_MODULE Six.LowConditional raw=20 unique=20 theorems=19 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondLaw raw=27 unique=27 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondLow raw=19 unique=19 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondRemove raw=6 unique=6 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.LowJoin raw=9 unique=9 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.LowActual raw=40 unique=40 theorems=11 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondCancel raw=27 unique=27 theorems=11 shared=0 codegen=0
+REPLAY_MODULE Six.OutputError raw=16 unique=16 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorSide raw=7 unique=7 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondCross raw=19 unique=19 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondShared raw=13 unique=13 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondFrame raw=34 unique=34 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorAmplitude raw=8 unique=8 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.Innovation raw=58 unique=58 theorems=37 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorDirect raw=13 unique=13 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorRows raw=18 unique=18 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondBound raw=31 unique=31 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondRows raw=11 unique=11 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.WeakTransport raw=13 unique=13 theorems=11 shared=0 codegen=0
+REPLAY_MODULE Six.LowPartner raw=6 unique=6 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.HotAugment raw=17 unique=17 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Six.WeakNoise raw=5 unique=5 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.WeakOutput raw=4 unique=4 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.WeakFrame raw=22 unique=22 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.LowShift raw=12 unique=12 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.HotShift raw=25 unique=25 theorems=22 shared=0 codegen=0
+REPLAY_MODULE Six.HotPartner raw=14 unique=14 theorems=11 shared=0 codegen=0
+REPLAY_MODULE Six.HotDraw raw=9 unique=9 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.HotPilot raw=24 unique=24 theorems=5 shared=0 codegen=0
+REPLAY_SHARED Six.CostLow.info.eq_1 Six.LowShift Six.HotAxes
+REPLAY_MODULE Six.HotAxes raw=57 unique=56 theorems=30 shared=1 codegen=0
+REPLAY_MODULE Six.HotActual raw=23 unique=23 theorems=15 shared=0 codegen=0
+REPLAY_MODULE Six.HotComparison raw=16 unique=16 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.HotJoin raw=14 unique=14 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.LowChange raw=1 unique=1 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.LowBoth raw=2 unique=2 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.WeakBudget raw=22 unique=22 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.WeakMinimum raw=4 unique=4 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.WeakJoint raw=15 unique=15 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.WeakTrials raw=20 unique=20 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.HotDegrade raw=6 unique=6 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.HotTerminal raw=10 unique=10 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.HotFinite raw=3 unique=3 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.HotMarginal raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.HotCharge raw=18 unique=18 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.HotTable raw=17 unique=17 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.TerminalPrior raw=25 unique=25 theorems=18 shared=0 codegen=0
+REPLAY_MODULE Six.TerminalInformation raw=6 unique=6 theorems=6 shared=0 codegen=0
+REPLAY_SHARED Six.PilotCharge.midCenters.eq_1 Six.TerminalDrop Six.TerminalAverage
+REPLAY_MODULE Six.TerminalAverage raw=10 unique=9 theorems=9 shared=1 codegen=0
+REPLAY_MODULE Six.TerminalPaths raw=58 unique=58 theorems=22 shared=0 codegen=0
+REPLAY_MODULE Six.HotPair raw=23 unique=23 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.WeakPaths raw=45 unique=45 theorems=17 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondPair raw=26 unique=26 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorMatch raw=1 unique=1 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorRisk raw=16 unique=16 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorDisclosure raw=15 unique=15 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorBackward raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorAverage raw=8 unique=8 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorInterval raw=17 unique=17 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorContinuous raw=19 unique=19 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorSideInfo raw=11 unique=11 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorTotal raw=26 unique=26 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorBlock raw=15 unique=15 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorPath raw=4 unique=4 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorProject raw=14 unique=14 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorFlow raw=25 unique=25 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorPilot raw=12 unique=12 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorPredict raw=12 unique=12 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorInputs raw=26 unique=26 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorHeat raw=10 unique=10 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorMeasurable raw=1 unique=1 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorIntegrable raw=18 unique=18 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorSchedule raw=8 unique=8 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.HighSeed raw=18 unique=18 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondSelect raw=30 unique=30 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.HighRows raw=22 unique=22 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.HighOutputFacts raw=38 unique=38 theorems=21 shared=0 codegen=0
+REPLAY_MODULE Six.SyncDecouple raw=22 unique=22 theorems=19 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinPair raw=18 unique=18 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinKL raw=14 unique=14 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinPsi raw=16 unique=16 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinScale raw=17 unique=17 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinDecouple raw=10 unique=10 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinConditional raw=6 unique=6 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinApprox raw=21 unique=21 theorems=15 shared=0 codegen=0
+REPLAY_MODULE Six.SyncDerivative raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.SyncSquare raw=33 unique=33 theorems=23 shared=0 codegen=0
+REPLAY_MODULE Six.SyncFlow raw=40 unique=40 theorems=27 shared=0 codegen=0
+REPLAY_MODULE Six.SyncFullClock raw=64 unique=64 theorems=47 shared=0 codegen=0
+REPLAY_MODULE Six.SyncIntegral raw=35 unique=35 theorems=32 shared=0 codegen=0
+REPLAY_CODEGEN Six.SyncEndpoint Six.Sync.Axis.ctorIdx._impl
+REPLAY_MODULE Six.SyncEndpoint raw=66 unique=65 theorems=38 shared=0 codegen=1
+REPLAY_MODULE Six.SyncLabelBase raw=15 unique=15 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.SyncLimits raw=33 unique=33 theorems=30 shared=0 codegen=0
+REPLAY_MODULE Six.SyncSeparation raw=30 unique=30 theorems=27 shared=0 codegen=0
+REPLAY_MODULE Six.GradientStep raw=21 unique=21 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Six.GradientLimit raw=16 unique=16 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.Gradient raw=10 unique=10 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.GradientAverage raw=7 unique=7 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.SyncHermite raw=39 unique=39 theorems=32 shared=0 codegen=0
+REPLAY_MODULE Six.SyncRows raw=27 unique=27 theorems=21 shared=0 codegen=0
+REPLAY_MODULE Six.SyncComplement raw=331 unique=331 theorems=164 shared=0 codegen=0
+REPLAY_MODULE Six.SyncLabelCov raw=32 unique=32 theorems=31 shared=0 codegen=0
+REPLAY_SHARED Six.Label.Split.outputInfo.congr_simp Six.SplitInfo Six.SyncLabelCost
+REPLAY_SHARED Six.Label.Split.outputInfo.eq_1 Six.LabelSDPI Six.SyncLabelCost
+REPLAY_MODULE Six.SyncLabelCost raw=11 unique=9 theorems=8 shared=2 codegen=0
+REPLAY_MODULE Six.SyncLabel raw=41 unique=41 theorems=33 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinEntry raw=60 unique=60 theorems=35 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeScale raw=8 unique=8 theorems=7 shared=0 codegen=0
+REPLAY_SHARED Six.FineBlock.heated.congr_simp Six.OutputErrorAverage Six.MeanDegradeInfo
+REPLAY_SHARED Six.FineBlock.meanRead.eq_1 Six.OutputErrorAverage Six.MeanDegradeInfo
+REPLAY_MODULE Six.MeanDegradeInfo raw=9 unique=7 theorems=6 shared=2 codegen=0
+REPLAY_MODULE Six.SyncJoinTags raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinQuantize raw=24 unique=24 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinExit raw=9 unique=9 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinLimits raw=20 unique=20 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Six.SyncWeighted raw=23 unique=23 theorems=19 shared=0 codegen=0
+REPLAY_MODULE Six.SyncWeightedRow raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.SyncLow raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.SyncHigh raw=12 unique=12 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.SyncFast raw=5 unique=5 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinSlow raw=12 unique=12 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinCov raw=13 unique=13 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinCosts raw=8 unique=8 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinFinite raw=30 unique=30 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinAxes raw=17 unique=17 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinClocks raw=28 unique=28 theorems=20 shared=0 codegen=0
+REPLAY_MODULE Six.SyncPosterior raw=69 unique=69 theorems=61 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinInteraction raw=18 unique=18 theorems=15 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinCutoff raw=14 unique=14 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinRate raw=8 unique=8 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.HighWide raw=18 unique=18 theorems=11 shared=0 codegen=0
+REPLAY_MODULE Six.HighThreshold raw=12 unique=12 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.HighCalibrate raw=28 unique=28 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.HighTiming raw=42 unique=42 theorems=19 shared=0 codegen=0
+REPLAY_MODULE Six.HighInterval raw=18 unique=18 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinScore raw=21 unique=21 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinMarginal raw=10 unique=10 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinBounds raw=78 unique=78 theorems=39 shared=0 codegen=0
+REPLAY_MODULE Six.HighBand raw=39 unique=39 theorems=31 shared=0 codegen=0
+REPLAY_MODULE Six.HighSpeed raw=3 unique=3 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.HighRange raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.HighSchedule raw=21 unique=21 theorems=13 shared=0 codegen=0
+REPLAY_SHARED Six.SyncJoin.marginal.eq_1 Six.SyncJoinMarginal Six.SyncJoinObserve
+REPLAY_MODULE Six.SyncJoinObserve raw=5 unique=4 theorems=4 shared=1 codegen=0
+REPLAY_SHARED Six.SyncJoin.axes.eq_1 Six.SyncJoinAxes Six.SyncJoinRotate
+REPLAY_MODULE Six.SyncJoinRotate raw=22 unique=21 theorems=17 shared=1 codegen=0
+REPLAY_MODULE Six.SyncJoinAssembly raw=2 unique=2 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinWindow raw=8 unique=8 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinProfile raw=66 unique=66 theorems=29 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinSigned raw=10 unique=10 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinDensity raw=49 unique=49 theorems=27 shared=0 codegen=0
+REPLAY_MODULE Six.SyncProjectBase raw=14 unique=14 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinObserved raw=28 unique=28 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.HighCover raw=17 unique=17 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.HighGain raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.HighTarget raw=17 unique=17 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.HighMargins raw=28 unique=28 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Six.HighExtend raw=18 unique=18 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Six.HighContinuation raw=8 unique=8 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinAcceleration raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinErrors raw=34 unique=34 theorems=22 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinHilbert raw=27 unique=27 theorems=20 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinPairing raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_SHARED Six.SyncJoin.Setup.directHeat.eq_1 Six.SyncJoinObserved Six.SyncJoinFields
+REPLAY_MODULE Six.SyncJoinFields raw=21 unique=20 theorems=15 shared=1 codegen=0
+REPLAY_MODULE Six.SyncJoinTransform raw=17 unique=17 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinGeometry raw=15 unique=15 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinInvariance raw=22 unique=22 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinLocal raw=58 unique=58 theorems=36 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinYoung raw=10 unique=10 theorems=9 shared=0 codegen=0
+REPLAY_SHARED Six.SyncJoin.Setup.rates.eq_1 Six.HighBand Six.SyncJoinPosterior
+REPLAY_MODULE Six.SyncJoinPosterior raw=47 unique=46 theorems=22 shared=1 codegen=0
+REPLAY_MODULE Six.SyncJoinUniform raw=70 unique=70 theorems=41 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinParameters raw=22 unique=22 theorems=16 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinChoices raw=18 unique=18 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.HighParameters raw=8 unique=8 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimTarget raw=35 unique=35 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimAxes raw=23 unique=23 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimFrame raw=36 unique=36 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.HighExtras raw=4 unique=4 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.HighDouble raw=11 unique=11 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.HighPartner raw=1 unique=1 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.HighWarm raw=7 unique=7 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.HighEnlarged raw=11 unique=11 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.HighActual raw=3 unique=3 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.HighTable raw=23 unique=23 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.HighTilt raw=18 unique=18 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.HighInputs raw=21 unique=21 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimIndex raw=24 unique=24 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeEntrance raw=14 unique=14 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeAxis raw=19 unique=19 theorems=15 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeMaps raw=27 unique=27 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeOrder raw=39 unique=39 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeHigh raw=22 unique=22 theorems=20 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeProcess raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_SHARED Six.SyncJoin.marginal.eq_1 Six.SyncJoinMarginal Six.MeanDegradePacking
+REPLAY_MODULE Six.MeanDegradePacking raw=9 unique=8 theorems=7 shared=1 codegen=0
+REPLAY_MODULE Six.MeanDegradePerm raw=11 unique=11 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeSlots raw=32 unique=32 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.MeanWindowLowSmall raw=1 unique=1 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.HighPower raw=15 unique=15 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinPilot raw=12 unique=12 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinTerminal raw=13 unique=13 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeCenter raw=16 unique=16 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeHot raw=16 unique=16 theorems=11 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeTable raw=20 unique=20 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeInput raw=13 unique=13 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeCosts raw=29 unique=29 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Letters.Profiles raw=18 unique=18 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Letters.FourProfiles raw=39 unique=39 theorems=22 shared=0 codegen=0
+REPLAY_MODULE Letters.Uniform raw=52 unique=52 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Letters.Pilot raw=56 unique=56 theorems=17 shared=0 codegen=0
+REPLAY_MODULE Letters.PilotParts raw=43 unique=43 theorems=38 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeWord raw=17 unique=17 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeEnergy raw=15 unique=15 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeMarginal raw=5 unique=5 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeRelax raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradePaths raw=48 unique=48 theorems=15 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinInitial raw=7 unique=7 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeSetup raw=34 unique=34 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinRelax raw=5 unique=5 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinFinal raw=10 unique=10 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeFinal raw=30 unique=30 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeDrawn raw=54 unique=54 theorems=18 shared=0 codegen=0
+REPLAY_MODULE Six.HighSetup raw=8 unique=8 theorems=7 shared=0 codegen=0
+REPLAY_SHARED Six.SyncJoin.axes.eq_1 Six.SyncJoinAxes Six.SyncHotReorderIndex
+REPLAY_MODULE Six.SyncHotReorderIndex raw=12 unique=11 theorems=8 shared=1 codegen=0
+REPLAY_MODULE Six.MeanDegradeLow raw=40 unique=40 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.SyncHotReorderTarget raw=15 unique=15 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.HighPhysicalTarget raw=13 unique=13 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.HighFixed raw=5 unique=5 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.HighCaps raw=14 unique=14 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Six.HighRates raw=5 unique=5 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.SyncHotReorderCost raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.SyncHotReorder raw=30 unique=30 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinGain raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinWindows raw=6 unique=6 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinReduced raw=27 unique=27 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinExperiment raw=38 unique=38 theorems=17 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinLift raw=28 unique=28 theorems=15 shared=0 codegen=0
+REPLAY_MODULE Six.SyncProjectNoise raw=18 unique=18 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinRegression raw=22 unique=22 theorems=16 shared=0 codegen=0
+REPLAY_MODULE Six.SyncProjectAlgebra raw=10 unique=10 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinTest raw=31 unique=31 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinConditioning raw=23 unique=23 theorems=20 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinAverage raw=18 unique=18 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinResponses raw=15 unique=15 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.SyncProjectRegression raw=10 unique=10 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.SyncProjectTest raw=13 unique=13 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinTransfer raw=39 unique=39 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinRotation raw=22 unique=22 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinAttenuation raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinJoint raw=25 unique=25 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinCovariation raw=29 unique=29 theorems=21 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinActual raw=21 unique=21 theorems=18 shared=0 codegen=0
+REPLAY_SHARED Six.SyncJoin.miss.eq_1 Six.SyncJoinAverage Six.SyncJoinResidual
+REPLAY_MODULE Six.SyncJoinResidual raw=10 unique=9 theorems=8 shared=1 codegen=0
+REPLAY_MODULE Six.SyncJoinAdjoint raw=25 unique=25 theorems=23 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinInstrument raw=20 unique=20 theorems=15 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinCharge raw=16 unique=16 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinInnovation raw=19 unique=19 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinPoint raw=5 unique=5 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinScalar raw=9 unique=9 theorems=6 shared=0 codegen=0
+REPLAY_SHARED Six.SyncProject.T.eq_1 Six.SyncProjectNoise Six.SyncProbeMeasurable
+REPLAY_SHARED Six.SyncProject.a.eq_1 Six.SyncProjectNoise Six.SyncProbeMeasurable
+REPLAY_MODULE Six.SyncProbeMeasurable raw=19 unique=17 theorems=11 shared=2 codegen=0
+REPLAY_MODULE Six.SyncJoinMetrics raw=19 unique=19 theorems=17 shared=0 codegen=0
+REPLAY_SHARED Six.Sync.residual.eq_1 Six.SyncJoinJoint Six.SyncProjectReduction
+REPLAY_MODULE Six.SyncProjectReduction raw=13 unique=12 theorems=10 shared=1 codegen=0
+REPLAY_MODULE Six.SyncProject raw=8 unique=8 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.SyncProjectLift raw=19 unique=19 theorems=2 shared=0 codegen=0
+REPLAY_SHARED Six.SyncJoin.Setup.directHeat.eq_1 Six.SyncJoinObserved Six.SyncProbeAxes
+REPLAY_MODULE Six.SyncProbeAxes raw=25 unique=24 theorems=10 shared=1 codegen=0
+REPLAY_MODULE Six.SyncProbeHigh raw=19 unique=19 theorems=16 shared=0 codegen=0
+REPLAY_MODULE Six.SyncProbePosterior raw=36 unique=36 theorems=30 shared=0 codegen=0
+REPLAY_MODULE Six.SyncProbeTilt raw=13 unique=13 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Six.SyncProbeJoin raw=18 unique=18 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.SyncProbeFinite raw=11 unique=11 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.SyncProbePredict raw=14 unique=14 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.SyncProbeScale raw=13 unique=13 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.SyncProbe raw=19 unique=19 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.SyncProbeRows raw=31 unique=31 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.SyncProbeObserved raw=34 unique=34 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.SyncHotPartner raw=4 unique=4 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.SyncHotLaw raw=9 unique=9 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.SyncHotCoupling raw=16 unique=16 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.SyncHotReference raw=21 unique=21 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Six.SyncHotPadding raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.SyncHotReading raw=11 unique=11 theorems=4 shared=0 codegen=0
+REPLAY_SHARED Six.SyncProject.T.eq_1 Six.SyncProjectNoise Six.SyncHotScore
+REPLAY_SHARED Six.SyncProject.score.eq_1 Six.SyncProjectAlgebra Six.SyncHotScore
+REPLAY_SHARED Six.SyncProject.actual.eq_1 Six.SyncProjectNoise Six.SyncHotScore
+REPLAY_SHARED Six.SyncProject.a.eq_1 Six.SyncProjectNoise Six.SyncHotScore
+REPLAY_MODULE Six.SyncHotScore raw=26 unique=22 theorems=10 shared=4 codegen=0
+REPLAY_MODULE Six.SyncHot raw=18 unique=18 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.SyncJoinPhysical raw=8 unique=8 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.HighResidual raw=19 unique=19 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeReference raw=6 unique=6 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeHeat raw=6 unique=6 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeStart raw=19 unique=19 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeFinite raw=6 unique=6 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeInitial raw=22 unique=22 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeBridge raw=36 unique=36 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeFresh raw=23 unique=23 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeVector raw=9 unique=9 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeObserve raw=15 unique=15 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeEntranceLaw raw=37 unique=37 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeReceiver raw=45 unique=45 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradePartner raw=19 unique=19 theorems=15 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeOriginal raw=7 unique=7 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.HighMeasured raw=26 unique=26 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.HighLabels raw=20 unique=20 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimSource raw=7 unique=7 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimReplace raw=21 unique=21 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimReadings raw=12 unique=12 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimResample raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.HighKnown raw=21 unique=21 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.HighAngles raw=16 unique=16 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.HighWeakRead raw=19 unique=19 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.HighRead raw=19 unique=19 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.HighShared raw=29 unique=29 theorems=11 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimNoise raw=9 unique=9 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.HighInsert raw=26 unique=26 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.HighMask raw=23 unique=23 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.HighOwn raw=23 unique=23 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.HighRestore raw=20 unique=20 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.HighReady raw=17 unique=17 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.HighFactor raw=1 unique=1 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimJoint raw=1 unique=1 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimHeats raw=8 unique=8 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimLaw raw=39 unique=39 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimMoment raw=21 unique=21 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimTopup raw=26 unique=26 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimPilot raw=24 unique=24 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimAmbient raw=22 unique=22 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimPull raw=21 unique=21 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimActual raw=20 unique=20 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimTable raw=6 unique=6 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakScales raw=14 unique=14 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimScales raw=14 unique=14 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimPhysical raw=10 unique=10 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.HighJoint raw=21 unique=21 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimOriginal raw=17 unique=17 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimOriginalLow raw=20 unique=20 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimAggregate raw=1 unique=1 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimFinish raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimPartner raw=35 unique=35 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimEndpoint raw=14 unique=14 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimCanonical raw=25 unique=25 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.HighWitness raw=28 unique=28 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeLive raw=50 unique=50 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeJoined raw=6 unique=6 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.WeakPartnerRealIndex raw=32 unique=32 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakAllocation raw=58 unique=58 theorems=34 shared=0 codegen=0
+REPLAY_MODULE Six.WeakPartnerRealHeat raw=9 unique=9 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.WeakPartnerRealSignal raw=43 unique=43 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeWarm raw=50 unique=50 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimMean raw=12 unique=12 theorems=11 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimCentered raw=22 unique=22 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimInvariant raw=10 unique=10 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.HighDistance raw=8 unique=8 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.HighPrice raw=10 unique=10 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.HighArms raw=30 unique=30 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.HighEnd raw=40 unique=40 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimIdentify raw=19 unique=19 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeReal raw=63 unique=63 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeActual raw=75 unique=75 theorems=18 shared=0 codegen=0
+REPLAY_MODULE Six.HighTriple raw=3 unique=3 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.HighTripleEnd raw=41 unique=41 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.HighTrialLaw raw=42 unique=42 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.HighTransfer raw=1 unique=1 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.HighPhysical raw=17 unique=17 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimKeep raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimJointLow raw=20 unique=20 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimKeepLow raw=12 unique=12 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.HighJoined raw=13 unique=13 theorems=1 shared=0 codegen=0
+REPLAY_SHARED Six.SyncJoin.Setup.power.eq_1 Six.MeanDegradeVector Six.MeanDegradeSign
+REPLAY_MODULE Six.MeanDegradeSign raw=16 unique=15 theorems=13 shared=1 codegen=0
+REPLAY_MODULE Six.MeanDegradeReflect raw=44 unique=44 theorems=24 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeTied raw=45 unique=45 theorems=4 shared=0 codegen=0
+REPLAY_SHARED Six.SyncJoin.matrix.eq_1 Six.MeanDegradeReflect Six.MeanWindowLowForm
+REPLAY_MODULE Six.MeanWindowLowForm raw=2 unique=1 theorems=1 shared=1 codegen=0
+REPLAY_MODULE Six.MeanWindowHighForm raw=5 unique=5 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.MeanWindowHighAxes raw=20 unique=20 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.MeanWindowHighGauss raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.MeanCovGeometry raw=9 unique=9 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.MeanWindowHighIdeal raw=18 unique=18 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.MeanWindowHighCompare raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.MeanCovResidualKernel raw=1 unique=1 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.MeanCovResidualPosterior raw=20 unique=20 theorems=6 shared=0 codegen=0
+REPLAY_SHARED Six.SyncJoin.Setup.cov.eq_1 Six.MeanDegradeSign Six.MeanCovBasic
+REPLAY_MODULE Six.MeanCovBasic raw=13 unique=12 theorems=11 shared=1 codegen=0
+REPLAY_MODULE Six.MeanCovResidualRows raw=3 unique=3 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.MeanWindowHighResidual raw=13 unique=13 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.MeanWindowHigh raw=32 unique=32 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.MeanWindowLowMoment raw=4 unique=4 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.MeanWindowLowJoined raw=1 unique=1 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.MeanWindowLowNoise raw=24 unique=24 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.MeanWindowLowSignal raw=21 unique=21 theorems=3 shared=0 codegen=0
+REPLAY_SHARED Six.MeanDegrade.encode.eq_1 Six.MeanWindowHighForm Six.MeanWindowLowArrange
+REPLAY_MODULE Six.MeanWindowLowArrange raw=3 unique=2 theorems=2 shared=1 codegen=0
+REPLAY_SHARED Six.MeanDegrade.second.eq_1 Six.MeanWindowHighForm Six.MeanWindowLowEncoded
+REPLAY_MODULE Six.MeanWindowLowEncoded raw=2 unique=1 theorems=1 shared=1 codegen=0
+REPLAY_SHARED Six.FrameClean.Table.originalU.eq_1 Six.MeanDegradeLive Six.MeanWindowLow
+REPLAY_SHARED Six.FrameClean.Table.originalX.eq_1 Six.MeanDegradeLive Six.MeanWindowLow
+REPLAY_MODULE Six.MeanWindowLow raw=24 unique=22 theorems=2 shared=2 codegen=0
+REPLAY_MODULE Six.MeanWindowHighJoin raw=34 unique=34 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeConditions raw=32 unique=32 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.HighSyncReady raw=10 unique=10 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.HighJointLaw raw=12 unique=12 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.HighTwoJoined raw=25 unique=25 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.HighFirst raw=16 unique=16 theorems=0 shared=0 codegen=0
+REPLAY_MODULE Six.HighClose raw=26 unique=26 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.HighCanonical raw=26 unique=26 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakPrice raw=13 unique=13 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.HighTwo raw=25 unique=25 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakRead raw=6 unique=6 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakMove raw=8 unique=8 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakChain raw=6 unique=6 theorems=4 shared=0 codegen=0
+REPLAY_SHARED Six.DirectSim.weak.eq_1 Six.MeanDegradeAxis Six.CrossWeakRoute
+REPLAY_MODULE Six.CrossWeakRoute raw=37 unique=36 theorems=17 shared=1 codegen=0
+REPLAY_MODULE Six.CrossWeakRouteBound raw=21 unique=21 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakTransport raw=7 unique=7 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakImage raw=10 unique=10 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakMoment raw=19 unique=19 theorems=11 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakAngles raw=19 unique=19 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakPower raw=15 unique=15 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakVector raw=14 unique=14 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakChange raw=46 unique=46 theorems=11 shared=0 codegen=0
+REPLAY_SHARED Six.DirectSim.weak.eq_1 Six.MeanDegradeAxis Six.CrossWeakMiddle
+REPLAY_SHARED Six.DirectSim.scale.eq_1 Six.HighMask Six.CrossWeakMiddle
+REPLAY_MODULE Six.CrossWeakMiddle raw=27 unique=25 theorems=6 shared=2 codegen=0
+REPLAY_MODULE Six.CrossWeakSlack raw=28 unique=28 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakReceiver raw=46 unique=46 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakLaw raw=43 unique=43 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakPhysical raw=46 unique=46 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakIndex raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakSignal raw=40 unique=40 theorems=17 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakGaussian raw=20 unique=20 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakCovariance raw=40 unique=40 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakRestore raw=33 unique=33 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakProcessed raw=52 unique=52 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakJoint raw=43 unique=43 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakPlans raw=7 unique=7 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakAttach raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakOptimal raw=8 unique=8 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakSource raw=26 unique=26 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.CrossWeakTrials raw=35 unique=35 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.DirectSimRaise raw=12 unique=12 theorems=3 shared=0 codegen=0
+REPLAY_SHARED Six.WeakTransport.heated.eq_1 Six.CrossWeakOptimal Six.DirectSimChange
+REPLAY_MODULE Six.DirectSimChange raw=12 unique=11 theorems=3 shared=1 codegen=0
+REPLAY_MODULE Six.CrossWeakBoth raw=78 unique=78 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.WeakPartnerRealCost raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.WeakPartnerReal raw=16 unique=16 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.HighWire raw=7 unique=7 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.HighBoth raw=25 unique=25 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.HighPrepared raw=25 unique=25 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.HighEntropy raw=14 unique=14 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.HighAllowance raw=38 unique=38 theorems=33 shared=0 codegen=0
+REPLAY_MODULE Six.HighChosen raw=1 unique=1 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.HighConclusion raw=10 unique=10 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.HighFeasible raw=16 unique=16 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.HighUniform raw=13 unique=13 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.MeanCovSides raw=7 unique=7 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.MeanCovResidualApplySides raw=18 unique=18 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.MeanCovResidualKnown raw=25 unique=25 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.MeanCovNoise raw=3 unique=3 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.MeanCovOriginal raw=31 unique=31 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.MeanCovJoined raw=6 unique=6 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.MeanCovBlocks raw=16 unique=16 theorems=1 shared=0 codegen=0
+REPLAY_SHARED Six.DirectSim.basis.eq_1 Six.CrossWeakMiddle Six.MeanCovSignal
+REPLAY_MODULE Six.MeanCovSignal raw=24 unique=23 theorems=2 shared=1 codegen=0
+REPLAY_SHARED Six.DirectSim.warmNoise.eq_1 Six.WeakPartnerRealSignal Six.MeanCovPilot
+REPLAY_MODULE Six.MeanCovPilot raw=36 unique=35 theorems=9 shared=1 codegen=0
+REPLAY_MODULE Six.MeanCovResidualSelected raw=9 unique=9 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.MeanCovResidual raw=45 unique=45 theorems=23 shared=0 codegen=0
+REPLAY_MODULE Six.MeanCovPrice raw=3 unique=3 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.MeanCovRaw raw=24 unique=24 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.MeanCov raw=26 unique=26 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.MeanCovResidualApply raw=1 unique=1 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeScheduled raw=12 unique=12 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeFrame raw=14 unique=14 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeScheduledPair raw=30 unique=30 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.HighMeasuredEntropy raw=29 unique=29 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.HighMaster raw=1 unique=1 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopAxes raw=25 unique=25 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopPrice raw=10 unique=10 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealKept raw=10 unique=10 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopKept raw=11 unique=11 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopSlots raw=32 unique=32 theorems=15 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealFrame raw=30 unique=30 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopBound raw=15 unique=15 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealEulerData raw=31 unique=31 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopDraw raw=23 unique=23 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopMask raw=10 unique=10 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopBase raw=25 unique=25 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopScale raw=17 unique=17 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealMixture raw=14 unique=14 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowBasic raw=16 unique=16 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopVolume raw=10 unique=10 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopTransfer raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopNormalize raw=12 unique=12 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopSmooth raw=4 unique=4 theorems=3 shared=0 codegen=0
+REPLAY_SHARED Six.EntranceReal.Mixture.density.eq_1 Six.RealFlowBasic Six.EntranceRealDensity
+REPLAY_MODULE Six.EntranceRealDensity raw=37 unique=36 theorems=23 shared=1 codegen=0
+REPLAY_MODULE Six.RealFlowAxes raw=31 unique=31 theorems=27 shared=0 codegen=0
+REPLAY_MODULE Six.CoupledTangent raw=6 unique=6 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealCross raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_SHARED Six.EntranceReal.RealFlow.entropy.eq_1 Six.RealStopNormalize Six.RealFlowPath
+REPLAY_MODULE Six.RealFlowPath raw=24 unique=23 theorems=15 shared=1 codegen=0
+REPLAY_MODULE Six.RealFlow raw=20 unique=20 theorems=17 shared=0 codegen=0
+REPLAY_SHARED Six.EulerPath.T.eq_1 Six.PathFlow Six.EntranceRealHeat
+REPLAY_SHARED Six.EulerPath.beta.eq_1 Six.PathFlow Six.EntranceRealHeat
+REPLAY_MODULE Six.EntranceRealHeat raw=24 unique=22 theorems=17 shared=2 codegen=0
+REPLAY_MODULE Six.EntranceRealSquare raw=42 unique=42 theorems=16 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealEntropy raw=30 unique=30 theorems=24 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowRows raw=22 unique=22 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopStart raw=9 unique=9 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealScore raw=4 unique=4 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealDrop raw=6 unique=6 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealLabels raw=1 unique=1 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealRows raw=41 unique=41 theorems=17 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealPilots raw=25 unique=25 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealMerge raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopBaseStart raw=41 unique=41 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowRefresh raw=31 unique=31 theorems=11 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowBlock raw=56 unique=56 theorems=22 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowSamples raw=49 unique=49 theorems=42 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowInput raw=34 unique=34 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowActual raw=15 unique=15 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowReceiver raw=4 unique=4 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopObserved raw=3 unique=3 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopRows raw=16 unique=16 theorems=14 shared=0 codegen=0
+REPLAY_SHARED Six.EntranceReal.RealFlow.H.eq_1 Six.RealStopNormalize Six.RealStopFlow
+REPLAY_MODULE Six.RealStopFlow raw=10 unique=9 theorems=7 shared=1 codegen=0
+REPLAY_MODULE Six.RealStopPilot raw=22 unique=22 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealSupport raw=38 unique=38 theorems=16 shared=0 codegen=0
+REPLAY_MODULE Six.RealStop raw=17 unique=17 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopReference raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopSplit raw=1 unique=1 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopJoint raw=11 unique=11 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopEnd raw=23 unique=23 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopFrame raw=29 unique=29 theorems=2 shared=0 codegen=0
+REPLAY_SHARED Six.EntranceReal.RealFlow.H.eq_1 Six.RealStopNormalize Six.RealFlowCompare
+REPLAY_MODULE Six.RealFlowCompare raw=20 unique=19 theorems=12 shared=1 codegen=0
+REPLAY_SHARED Six.EntranceReal.RealFlow.signal.eq_1 Six.RealFlowActual Six.RealStopHold
+REPLAY_MODULE Six.RealStopHold raw=41 unique=40 theorems=3 shared=1 codegen=0
+REPLAY_MODULE Six.RealFlowJoint raw=22 unique=22 theorems=15 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowCoupling raw=25 unique=25 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealTangent raw=9 unique=9 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealReading raw=31 unique=31 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowReading raw=59 unique=59 theorems=29 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowNormalize raw=6 unique=6 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopExperiment raw=39 unique=39 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowPacked raw=10 unique=10 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopAnchor raw=34 unique=34 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopReceiveStart raw=29 unique=29 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopConcrete raw=29 unique=29 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealTransport raw=33 unique=33 theorems=15 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondInfo raw=1 unique=1 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealInformation raw=8 unique=8 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealInitial raw=23 unique=23 theorems=21 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealStart raw=10 unique=10 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealPair raw=12 unique=12 theorems=11 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealClassCost raw=26 unique=26 theorems=16 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealWeak raw=2 unique=2 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealDisclosure raw=10 unique=10 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealConditional raw=26 unique=26 theorems=20 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealDraw raw=18 unique=18 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealDrawLaw raw=13 unique=13 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealRelease raw=104 unique=104 theorems=38 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealSelection raw=9 unique=9 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealPadding raw=10 unique=10 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealMeasured raw=21 unique=21 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealInterferer raw=18 unique=18 theorems=10 shared=0 codegen=0
+REPLAY_SHARED Six.EntranceReal.cost.eq_1 Six.EntranceRealInformation Six.EntranceRealDecay
+REPLAY_SHARED Six.EntranceReal.Classes.X.eq_1 Six.EntranceRealInterferer Six.EntranceRealDecay
+REPLAY_MODULE Six.EntranceRealDecay raw=6 unique=4 theorems=4 shared=2 codegen=0
+REPLAY_MODULE Six.EntranceRealBounds raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealPath raw=10 unique=10 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealWitness raw=1 unique=1 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealReceiver raw=7 unique=7 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopReceiver raw=13 unique=13 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeUnscale raw=82 unique=82 theorems=21 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeStopAxes raw=29 unique=29 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeFlow raw=47 unique=47 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeStop raw=20 unique=20 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeStopLive raw=54 unique=54 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeFlowStop raw=45 unique=45 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeStopTable raw=53 unique=53 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeEndpoint raw=37 unique=37 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopPaid raw=31 unique=31 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealGather raw=24 unique=24 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealLabelsPhysical raw=56 unique=56 theorems=17 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealPaddedNoise raw=16 unique=16 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealSimulate raw=31 unique=31 theorems=16 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealDrawMoments raw=23 unique=23 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealPower raw=12 unique=12 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealActualMean raw=22 unique=22 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealPosterior raw=9 unique=9 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealExtra raw=26 unique=26 theorems=18 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealResidual raw=8 unique=8 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealEnriched raw=28 unique=28 theorems=11 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealSharedPower raw=24 unique=24 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealBundle raw=47 unique=47 theorems=19 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealVisible raw=69 unique=69 theorems=31 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealNoise raw=37 unique=37 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealShift raw=30 unique=30 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealActive raw=37 unique=37 theorems=9 shared=0 codegen=0
+REPLAY_SHARED Six.EntranceReal.RealFlow.Family.mk.congr_simp Six.RealFlowSamples Six.EntranceRealPlacement
+REPLAY_MODULE Six.EntranceRealPlacement raw=50 unique=49 theorems=24 shared=1 codegen=0
+REPLAY_MODULE Six.EntranceRealPlaced raw=44 unique=44 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealObserve raw=49 unique=49 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealPoint raw=49 unique=49 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowSplit raw=20 unique=20 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowInsert raw=25 unique=25 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealParts raw=27 unique=27 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealMasked raw=41 unique=41 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealPhysical raw=46 unique=46 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealRecover raw=7 unique=7 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealChannel raw=6 unique=6 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealPlace raw=38 unique=38 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealPlacedMoments raw=13 unique=13 theorems=6 shared=0 codegen=0
+REPLAY_SHARED Six.EntranceReal.RealFlow.rest.eq_1 Six.RealFlowInsert Six.RealFlowAlign
+REPLAY_MODULE Six.RealFlowAlign raw=39 unique=38 theorems=15 shared=1 codegen=0
+REPLAY_MODULE Six.RealFlowLift raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowMarginal raw=7 unique=7 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowGlue raw=12 unique=12 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealDistance raw=9 unique=9 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowPlan raw=13 unique=13 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowTransport raw=16 unique=16 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealPlacedRegression raw=8 unique=8 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowPlacement raw=9 unique=9 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowExperiment raw=37 unique=37 theorems=16 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowScale raw=10 unique=10 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradeMobile raw=20 unique=20 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowMobile raw=34 unique=34 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowPower raw=38 unique=38 theorems=1 shared=0 codegen=0
+REPLAY_SHARED Six.EntranceReal.RealFlow.movingWord.eq_1 Six.EntranceRealPhysical Six.RealFlowPlaced
+REPLAY_MODULE Six.RealFlowPlaced raw=75 unique=74 theorems=19 shared=1 codegen=0
+REPLAY_MODULE Six.RealFlowPilot raw=32 unique=32 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowCapture raw=24 unique=24 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowBare raw=21 unique=21 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowDirect raw=10 unique=10 theorems=3 shared=0 codegen=0
+REPLAY_SHARED Six.EntranceReal.RealFlow.movingWord.eq_1 Six.EntranceRealPhysical Six.RealFlowPacket
+REPLAY_MODULE Six.RealFlowPacket raw=63 unique=62 theorems=6 shared=1 codegen=0
+REPLAY_MODULE Six.MeanDegradeStatic raw=53 unique=53 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowTrial raw=67 unique=67 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowMixed raw=1 unique=1 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowOrthogonal raw=53 unique=53 theorems=21 shared=0 codegen=0
+REPLAY_MODULE Six.RealFlowPhysical raw=33 unique=33 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradePartPower raw=39 unique=39 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradePowerRows raw=43 unique=43 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.MeanDegradePower raw=30 unique=30 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.RealStopBundled raw=26 unique=26 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.EntranceRealEuler raw=23 unique=23 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.HighOutputs raw=12 unique=12 theorems=11 shared=0 codegen=0
+REPLAY_MODULE Six.HighOutputPair raw=4 unique=4 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.HighTransitions raw=28 unique=28 theorems=11 shared=0 codegen=0
+REPLAY_MODULE Six.PaperFourth raw=8 unique=8 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.PaperFormulas raw=4 unique=4 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.PaperAttainment raw=6 unique=6 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.HighPaper raw=3 unique=3 theorems=2 shared=0 codegen=0
+REPLAY_SHARED Six.FramePilotRef.power.eq_1 Six.MeanDegradeSlots Six.OutputSecondAxes
+REPLAY_MODULE Six.OutputSecondAxes raw=31 unique=30 theorems=15 shared=1 codegen=0
+REPLAY_MODULE Six.OutputSecondMoment raw=6 unique=6 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondDirect raw=9 unique=9 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondPilot raw=4 unique=4 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondContinue raw=53 unique=53 theorems=17 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondDraw raw=7 unique=7 theorems=5 shared=0 codegen=0
+REPLAY_SHARED Six.OutputSecond.keptInfo.congr_simp Six.OutputSecondContinue Six.OutputSecondExchange
+REPLAY_MODULE Six.OutputSecondExchange raw=18 unique=17 theorems=13 shared=1 codegen=0
+REPLAY_MODULE Six.OutputFiniteShift raw=6 unique=6 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.OutputFiniteTranslate raw=10 unique=10 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondDisclose raw=9 unique=9 theorems=8 shared=0 codegen=0
+REPLAY_SHARED Six.HeatShift.conditionalInfo.congr_simp Six.OutputErrorDisclosure Six.OutputSecondLabel
+REPLAY_MODULE Six.OutputSecondLabel raw=5 unique=4 theorems=4 shared=1 codegen=0
+REPLAY_MODULE Six.OutputSecondRefresh raw=5 unique=5 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondData raw=31 unique=31 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondBlocks raw=29 unique=29 theorems=11 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondSample raw=15 unique=15 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondStep raw=14 unique=14 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondExperiment raw=21 unique=21 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondObservation raw=19 unique=19 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesTag raw=8 unique=8 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesFinite raw=10 unique=10 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesInfo raw=17 unique=17 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesPair raw=36 unique=36 theorems=22 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesLow raw=44 unique=44 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxes raw=41 unique=41 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesPhysical raw=39 unique=39 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondCanonical raw=69 unique=69 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondAux raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_SHARED Six.HeatShift.conditionalInfo.congr_simp Six.OutputErrorDisclosure Six.OutputSecondCombine
+REPLAY_MODULE Six.OutputSecondCombine raw=10 unique=9 theorems=3 shared=1 codegen=0
+REPLAY_MODULE Six.OutputSecondReindex raw=14 unique=14 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondLast raw=16 unique=16 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesEntropy raw=10 unique=10 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesEndpoint raw=13 unique=13 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesProduct raw=21 unique=21 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondRemain raw=30 unique=30 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondGaussian raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondPosterior raw=3 unique=3 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondTable raw=11 unique=11 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondMixture raw=10 unique=10 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesActive raw=24 unique=24 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesRest raw=54 unique=54 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesClean raw=36 unique=36 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesAngles raw=16 unique=16 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesPrime raw=62 unique=62 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesDecode raw=46 unique=46 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondBind raw=84 unique=84 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondDual raw=7 unique=7 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondMetric raw=42 unique=42 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondSeparate raw=41 unique=41 theorems=16 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondEnergy raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondComponent raw=28 unique=28 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesDual raw=38 unique=38 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorCoordinates raw=14 unique=14 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorPosterior raw=14 unique=14 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorReference raw=7 unique=7 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorSplit raw=51 unique=51 theorems=20 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorCanonical raw=43 unique=43 theorems=10 shared=0 codegen=0
+REPLAY_SHARED Six.EntranceReal.Mixture.density.eq_1 Six.RealFlowBasic Six.OutputErrorSupport
+REPLAY_MODULE Six.OutputErrorSupport raw=10 unique=9 theorems=4 shared=1 codegen=0
+REPLAY_MODULE Six.OutputErrorKernel raw=11 unique=11 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorConditional raw=14 unique=14 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorTurn raw=18 unique=18 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorSamples raw=12 unique=12 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesCanonical raw=64 unique=64 theorems=17 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesObserved raw=52 unique=52 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorDegrade raw=9 unique=9 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorSubdivide raw=4 unique=4 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorMMSE raw=18 unique=18 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorPrecision raw=8 unique=8 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorBest raw=12 unique=12 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorEstimator raw=12 unique=12 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorTrial raw=15 unique=15 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorWord raw=49 unique=49 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorCommon raw=57 unique=57 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorSeed raw=50 unique=50 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorSeedHigh raw=49 unique=49 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorSeedNoise raw=41 unique=41 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesSeeded raw=50 unique=50 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesInnovation raw=57 unique=57 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesExtended raw=48 unique=48 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondSeed raw=108 unique=108 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorLinear raw=16 unique=16 theorems=11 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorAxis raw=8 unique=8 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorResidual raw=20 unique=20 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorCandidate raw=13 unique=13 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondPartner raw=55 unique=55 theorems=17 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorPartial raw=9 unique=9 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorProjectCost raw=34 unique=34 theorems=5 shared=0 codegen=0
+REPLAY_SHARED Six.OutputSecond.Canonical.high.eq_1 Six.OutputErrorSeedHigh Six.OutputErrorReceiver
+REPLAY_MODULE Six.OutputErrorReceiver raw=68 unique=67 theorems=14 shared=1 codegen=0
+REPLAY_MODULE Six.OutputErrorSampleCost raw=44 unique=44 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorOnAir raw=103 unique=103 theorems=15 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorOrdered raw=19 unique=19 theorems=8 shared=0 codegen=0
+REPLAY_SHARED Six.OutputSecond.conditionalKL.eq_1 Six.OutputSecondGaussian Six.OutputErrorWhite
+REPLAY_MODULE Six.OutputErrorWhite raw=5 unique=4 theorems=1 shared=1 codegen=0
+REPLAY_SHARED Six.OutputError.inverseDev.eq_1 Six.OutputErrorSplit Six.OutputErrorMoment
+REPLAY_SHARED Six.OutputSecond.afterKL.eq_1 Six.OutputSecondPilot Six.OutputErrorMoment
+REPLAY_MODULE Six.OutputErrorMoment raw=10 unique=8 theorems=3 shared=2 codegen=0
+REPLAY_MODULE Six.OutputErrorMoments raw=15 unique=15 theorems=8 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorSlope raw=5 unique=5 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorPressure raw=14 unique=14 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorTests raw=6 unique=6 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorObserve raw=22 unique=22 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorRaw raw=14 unique=14 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorLaw raw=23 unique=23 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorAccount raw=15 unique=15 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorRefinement raw=3 unique=3 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorObserved raw=37 unique=37 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorExchange raw=11 unique=11 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorJoint raw=59 unique=59 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorFibers raw=7 unique=7 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorExtra raw=7 unique=7 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorGiven raw=43 unique=43 theorems=13 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorWeighted raw=28 unique=28 theorems=17 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorKernelDrop raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorFisher raw=1 unique=1 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorPilotDrop raw=16 unique=16 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorCleanScore raw=42 unique=42 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorTransfer raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorProfiles raw=30 unique=30 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorBridge raw=16 unique=16 theorems=1 shared=0 codegen=0
+REPLAY_SHARED Six.OutputError.Gaussian.score.congr_simp Six.OutputErrorPilotDrop Six.OutputErrorChange
+REPLAY_MODULE Six.OutputErrorChange raw=13 unique=12 theorems=4 shared=1 codegen=0
+REPLAY_MODULE Six.OutputErrorPilotBound raw=60 unique=60 theorems=15 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorReduce raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorData raw=33 unique=33 theorems=17 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorForget raw=6 unique=6 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorCoarse raw=40 unique=40 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesPilot raw=61 unique=61 theorems=12 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorFrameScore raw=19 unique=19 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorPrediction raw=90 unique=90 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondReading raw=12 unique=12 theorems=6 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondReceiver raw=30 unique=30 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondCoupled raw=22 unique=22 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondActual raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondPrediction raw=119 unique=119 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondClasses raw=14 unique=14 theorems=9 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondMixtureView raw=17 unique=17 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondSharedDraw raw=25 unique=25 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondPostShared raw=19 unique=19 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondSharedMeasure raw=37 unique=37 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondSharedPhysical raw=70 unique=70 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesPosterior raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesJoint raw=64 unique=64 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondPaid raw=81 unique=81 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondSwitch raw=6 unique=6 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesInverse raw=57 unique=57 theorems=14 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesPaired raw=23 unique=23 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondRotate raw=13 unique=13 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondCorrection raw=11 unique=11 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesRotation raw=41 unique=41 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesCorrection raw=45 unique=45 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondGround raw=121 unique=121 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorProjection raw=16 unique=16 theorems=3 shared=0 codegen=0
+REPLAY_SHARED Six.OutputError.experiment.congr_simp Six.OutputErrorMoments Six.OutputErrorAffine
+REPLAY_MODULE Six.OutputErrorAffine raw=7 unique=6 theorems=1 shared=1 codegen=0
+REPLAY_MODULE Six.OutputErrorTangent raw=15 unique=15 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorPhysical raw=21 unique=21 theorems=2 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorVisible raw=8 unique=8 theorems=5 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorGenerated raw=56 unique=56 theorems=7 shared=0 codegen=0
+REPLAY_SHARED Six.MeanDegrade.price.eq_1 Six.MeanDegradeStart Six.OutputErrorWhiten
+REPLAY_SHARED Six.OutputSecond.conditionalKL.eq_1 Six.OutputSecondGaussian Six.OutputErrorWhiten
+REPLAY_MODULE Six.OutputErrorWhiten raw=13 unique=11 theorems=4 shared=2 codegen=0
+REPLAY_MODULE Six.OutputErrorEndpoint raw=30 unique=30 theorems=11 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorOrient raw=14 unique=14 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorActual raw=23 unique=23 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorMeasured raw=4 unique=4 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorIsometry raw=18 unique=18 theorems=7 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorTurnScore raw=17 unique=17 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorProduct raw=38 unique=38 theorems=4 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorDirectLetter raw=39 unique=39 theorems=10 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorWire raw=106 unique=106 theorems=16 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorRead raw=84 unique=84 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorDifference raw=3 unique=3 theorems=3 shared=0 codegen=0
+REPLAY_MODULE Six.OutputAxesDifference raw=64 unique=64 theorems=20 shared=0 codegen=0
+REPLAY_MODULE Six.OutputErrorIncrement raw=84 unique=84 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.OutputSecondMeasured raw=1 unique=1 theorems=1 shared=0 codegen=0
+REPLAY_MODULE Six.HighTheorem raw=2 unique=2 theorems=2 shared=0 codegen=0
+REPLAY_MODULE TIN.Wydaeghe raw=7 unique=7 theorems=7 shared=0 codegen=0
+REPLAY_MODULE TIN raw=0 unique=0 theorems=0 shared=0 codegen=0
+REPLAY_BEGIN modules=1408 raw=36892 shared=193 unique=36681 theorems=19974 codegen=18
+REPLAY_TRAVERSAL roots=36681 visited=110429
+REPLAY_AXIOM Quot.sound
+REPLAY_AXIOM Classical.choice
+REPLAY_AXIOM propext
+REPLAY_OK modules=1408 raw=36892 shared=193 unique=36681 theorems=19974 codegen=18 matched=36681

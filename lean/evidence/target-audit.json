@@ -1,0 +1,3312 @@
+{
+  "method": "Check owner and theorem kind, record the #check output, compare #print axioms with the aggregate audit.",
+  "n_targets": 331,
+  "status": "passed",
+  "targets": {
+    "TIN.ActualScores.scores": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 187,
+      "owner": "TIN.ActualScores",
+      "status": "passed"
+    },
+    "TIN.AdditiveMI.mutualInfo_eq": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 126,
+      "owner": "TIN.AdditiveMI",
+      "status": "passed"
+    },
+    "TIN.AsymmetricSlack.bounds": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 58,
+      "owner": "TIN.AsymmetricSlack",
+      "status": "passed"
+    },
+    "TIN.AsymmetricSlack.channel_test": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 95,
+      "owner": "TIN.AsymmetricSlack",
+      "status": "passed"
+    },
+    "TIN.AsymmetricSlack.parameters": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 18,
+      "owner": "TIN.AsymmetricSlack",
+      "status": "passed"
+    },
+    "TIN.AsymmetricSlack.roundings": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 71,
+      "owner": "TIN.AsymmetricSlack",
+      "status": "passed"
+    },
+    "TIN.AsymmetricSlack.signs": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 80,
+      "owner": "TIN.AsymmetricSlack",
+      "status": "passed"
+    },
+    "TIN.AsymmetricSlack.weights": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 87,
+      "owner": "TIN.AsymmetricSlack",
+      "status": "passed"
+    },
+    "TIN.Asymptotic.tendsto_P_W": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 225,
+      "owner": "TIN.Asymptotic",
+      "status": "passed"
+    },
+    "TIN.BalanceMargins.eventually_beyond": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 193,
+      "owner": "TIN.BalanceMargins",
+      "status": "passed"
+    },
+    "TIN.Balanced.exists_normalized": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 175,
+      "owner": "TIN.Balanced",
+      "status": "passed"
+    },
+    "TIN.BlockBooks.one_shot": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 298,
+      "owner": "TIN.BlockBooks",
+      "status": "passed"
+    },
+    "TIN.BlockBudget.budget": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 86,
+      "owner": "TIN.BlockBudget",
+      "status": "passed"
+    },
+    "TIN.BlockCoding.boundary_rate": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 220,
+      "owner": "TIN.BlockCoding",
+      "status": "passed"
+    },
+    "TIN.BlockCoding.full_bound": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 243,
+      "owner": "TIN.BlockCoding",
+      "status": "passed"
+    },
+    "TIN.BlockCoding.full_rate": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 233,
+      "owner": "TIN.BlockCoding",
+      "status": "passed"
+    },
+    "TIN.BlockCoding.pair": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 173,
+      "owner": "TIN.BlockCoding",
+      "status": "passed"
+    },
+    "TIN.BlockFlatten.unnoise": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 97,
+      "owner": "TIN.BlockFlatten",
+      "status": "passed"
+    },
+    "TIN.BlockInfo.moment": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 126,
+      "owner": "TIN.BlockInfo",
+      "status": "passed"
+    },
+    "TIN.BlockLLN.upper": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 63,
+      "owner": "TIN.BlockLLN",
+      "status": "passed"
+    },
+    "TIN.BlockMean.entropy_difference_nonneg": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 117,
+      "owner": "TIN.BlockMean",
+      "status": "passed"
+    },
+    "TIN.BlockScore.miss_tendsto": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 149,
+      "owner": "TIN.BlockScore",
+      "status": "passed"
+    },
+    "TIN.Boxes.capacity_ten": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 83,
+      "owner": "TIN.Boxes",
+      "status": "passed"
+    },
+    "TIN.BridgeDecoder.error_eq": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 87,
+      "owner": "TIN.BridgeDecoder",
+      "status": "passed"
+    },
+    "TIN.BridgeSupport.commonSupport": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 60,
+      "owner": "TIN.BridgeSupport",
+      "status": "passed"
+    },
+    "TIN.CapacityTail.inputs_capacity_eq": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 100,
+      "owner": "TIN.CapacityTail",
+      "status": "passed"
+    },
+    "TIN.CertifiedTails.asymmetric3821": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 55,
+      "owner": "TIN.CertifiedTails",
+      "status": "passed"
+    },
+    "TIN.CertifiedTails.asymmetric5813": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 34,
+      "owner": "TIN.CertifiedTails",
+      "status": "passed"
+    },
+    "TIN.CertifiedTails.entries3821": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 39,
+      "owner": "TIN.CertifiedTails",
+      "status": "passed"
+    },
+    "TIN.CertifiedTails.entries5813": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 18,
+      "owner": "TIN.CertifiedTails",
+      "status": "passed"
+    },
+    "TIN.CertifiedTails.margin3821": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 51,
+      "owner": "TIN.CertifiedTails",
+      "status": "passed"
+    },
+    "TIN.CertifiedTails.margin5813": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 30,
+      "owner": "TIN.CertifiedTails",
+      "status": "passed"
+    },
+    "TIN.ChannelLaw.centered_block_bound": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 107,
+      "owner": "TIN.ChannelLaw",
+      "status": "passed"
+    },
+    "TIN.Chord.all_previous_iff_disk": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 206,
+      "owner": "TIN.Chord",
+      "status": "passed"
+    },
+    "TIN.CodeAchieve.sharing": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 177,
+      "owner": "TIN.CodeAchieve",
+      "status": "passed"
+    },
+    "TIN.CodeBooks.map_triple_swap": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 171,
+      "owner": "TIN.CodeBooks",
+      "status": "passed"
+    },
+    "TIN.CodeBudget.budget": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 114,
+      "owner": "TIN.CodeBudget",
+      "status": "passed"
+    },
+    "TIN.CodeConcat.concat": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 206,
+      "owner": "TIN.CodeConcat",
+      "status": "passed"
+    },
+    "TIN.CodeMiss.miss": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 116,
+      "owner": "TIN.CodeMiss",
+      "status": "passed"
+    },
+    "TIN.CodeScore.unit_moment": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 112,
+      "owner": "TIN.CodeScore",
+      "status": "passed"
+    },
+    "TIN.CodeShare.sharing": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 142,
+      "owner": "TIN.CodeShare",
+      "status": "passed"
+    },
+    "TIN.Coercive.comparison_minimum": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 341,
+      "owner": "TIN.Coercive",
+      "status": "passed"
+    },
+    "TIN.CompactDensity.approx": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 18,
+      "owner": "TIN.CompactDensity",
+      "status": "passed"
+    },
+    "TIN.Comparison.receiver_of_envelopes": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 208,
+      "owner": "TIN.Envelope",
+      "status": "passed"
+    },
+    "TIN.Comparison.receiver_of_paths": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 87,
+      "owner": "TIN.Comparison",
+      "status": "passed"
+    },
+    "TIN.Competitor.physical_mse": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 186,
+      "owner": "TIN.Competitor",
+      "status": "passed"
+    },
+    "TIN.Contraction.condExp_bounds": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 243,
+      "owner": "TIN.Contraction",
+      "status": "passed"
+    },
+    "TIN.Controls.wrong_pair": {
+      "axioms": [
+        "propext"
+      ],
+      "line": 38,
+      "owner": "TIN.Controls",
+      "status": "passed"
+    },
+    "TIN.Converse.test_iff_scalar_rows": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 99,
+      "owner": "TIN.Converse",
+      "status": "passed"
+    },
+    "TIN.Coordinates.test_iff_sorted": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 122,
+      "owner": "TIN.Coordinates",
+      "status": "passed"
+    },
+    "TIN.Corner.transfer_one": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 57,
+      "owner": "TIN.Corner",
+      "status": "passed"
+    },
+    "TIN.Corner.transfer_ten": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 64,
+      "owner": "TIN.Corner",
+      "status": "passed"
+    },
+    "TIN.Cost.M_limit": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 49,
+      "owner": "TIN.CostM",
+      "status": "passed"
+    },
+    "TIN.Cost.Z_limit": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 54,
+      "owner": "TIN.CostZ",
+      "status": "passed"
+    },
+    "TIN.Cost.base_limit": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 96,
+      "owner": "TIN.CostBase",
+      "status": "passed"
+    },
+    "TIN.Cost.first_sequence": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 239,
+      "owner": "TIN.CostFirst",
+      "status": "passed"
+    },
+    "TIN.Cost.half_gain": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 328,
+      "owner": "TIN.Cost",
+      "status": "passed"
+    },
+    "TIN.Cost.localized": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 22,
+      "owner": "TIN.AppendixC",
+      "status": "passed"
+    },
+    "TIN.Cost.localized_of_uniform": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 140,
+      "owner": "TIN.CostLocal",
+      "status": "passed"
+    },
+    "TIN.Cost.parameters_near_optimum": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 33,
+      "owner": "TIN.AppendixC",
+      "status": "passed"
+    },
+    "TIN.Cost.parameters_near_optimum_sequence": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 127,
+      "owner": "TIN.StabilitySequence",
+      "status": "passed"
+    },
+    "TIN.Cost.power_advantage": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 29,
+      "owner": "TIN.AppendixC",
+      "status": "passed"
+    },
+    "TIN.Cost.scale_remainder": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 89,
+      "owner": "TIN.CostScale",
+      "status": "passed"
+    },
+    "TIN.Cost.second_expansion": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 224,
+      "owner": "TIN.CostSecond",
+      "status": "passed"
+    },
+    "TIN.Cost.two_level_expansion": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 24,
+      "owner": "TIN.AppendixC",
+      "status": "passed"
+    },
+    "TIN.Cost.uniform_expansion": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 19,
+      "owner": "TIN.AppendixC",
+      "status": "passed"
+    },
+    "TIN.Cost.uniform_first": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 259,
+      "owner": "TIN.UniformFirst",
+      "status": "passed"
+    },
+    "TIN.Cost.uniform_of_sequences": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 56,
+      "owner": "TIN.CostUniform",
+      "status": "passed"
+    },
+    "TIN.Cost.uniform_second": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 192,
+      "owner": "TIN.UniformSecond",
+      "status": "passed"
+    },
+    "TIN.CostMono.power_down": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 283,
+      "owner": "TIN.CostMono",
+      "status": "passed"
+    },
+    "TIN.Covariance.exists_commuting_max_logdet": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 292,
+      "owner": "TIN.Covariance",
+      "status": "passed"
+    },
+    "TIN.Covariance.opposite_maximizes_both": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 393,
+      "owner": "TIN.Covariance",
+      "status": "passed"
+    },
+    "TIN.Crossover.crossover": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 544,
+      "owner": "TIN.Crossover",
+      "status": "passed"
+    },
+    "TIN.DecoderDPI.processing": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 237,
+      "owner": "TIN.DecoderDPI",
+      "status": "passed"
+    },
+    "TIN.DeficitIdentity.full_endpoint": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 181,
+      "owner": "TIN.DeficitIdentity",
+      "status": "passed"
+    },
+    "TIN.DeficitIdentity.proposition4": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 97,
+      "owner": "TIN.DeficitIdentity",
+      "status": "passed"
+    },
+    "TIN.DeficitIdentity.regularity": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 60,
+      "owner": "TIN.DeficitIdentity",
+      "status": "passed"
+    },
+    "TIN.Deficits.weighted_capacity_bound": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 336,
+      "owner": "TIN.Deficits",
+      "status": "passed"
+    },
+    "TIN.DeterministicKL.necessary": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 112,
+      "owner": "TIN.DeterministicKL",
+      "status": "passed"
+    },
+    "TIN.DiagonalSufficiency.theorem_three": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 354,
+      "owner": "TIN.DiagonalSufficiency",
+      "status": "passed"
+    },
+    "TIN.DimensionWeights.theorem_three": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 217,
+      "owner": "TIN.DimensionWeights",
+      "status": "passed"
+    },
+    "TIN.Dual.log_stationarity": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 217,
+      "owner": "TIN.Dual",
+      "status": "passed"
+    },
+    "TIN.Edges.correction_isLeast": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 52,
+      "owner": "TIN.Edges",
+      "status": "passed"
+    },
+    "TIN.Encoding.theorem_two": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 238,
+      "owner": "TIN.Encoding",
+      "status": "passed"
+    },
+    "TIN.Endpoint.arbitrary_input": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 232,
+      "owner": "TIN.Endpoint",
+      "status": "passed"
+    },
+    "TIN.Endpoint.lowerSemicontinuous_D": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 274,
+      "owner": "TIN.LowerSC",
+      "status": "passed"
+    },
+    "TIN.EntropyKL.axis_block_bound": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 519,
+      "owner": "TIN.EntropyKL",
+      "status": "passed"
+    },
+    "TIN.EnvelopeCost.regularity": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 286,
+      "owner": "TIN.EnvelopeCost",
+      "status": "passed"
+    },
+    "TIN.EnvelopeReceiver.full_facts": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 169,
+      "owner": "TIN.EnvelopeReceiver",
+      "status": "passed"
+    },
+    "TIN.Examples.two_level_examples_fail": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 144,
+      "owner": "TIN.Examples",
+      "status": "passed"
+    },
+    "TIN.Exclusion.axis_support_violation": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 92,
+      "owner": "TIN.Exclusion",
+      "status": "passed"
+    },
+    "TIN.Expurgate.subset_peak": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 89,
+      "owner": "TIN.Expurgate",
+      "status": "passed"
+    },
+    "TIN.Fano.finite_fano": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 153,
+      "owner": "TIN.Fano",
+      "status": "passed"
+    },
+    "TIN.Fibres.same_projections": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 47,
+      "owner": "TIN.Fibres",
+      "status": "passed"
+    },
+    "TIN.FiniteCost.measure_minimum": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 620,
+      "owner": "TIN.FiniteCost",
+      "status": "passed"
+    },
+    "TIN.FiniteEnvelope.envelope_realized": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 83,
+      "owner": "TIN.FiniteEnvelope",
+      "status": "passed"
+    },
+    "TIN.FiniteInput.represent": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 82,
+      "owner": "TIN.FiniteInput",
+      "status": "passed"
+    },
+    "TIN.FiniteKernel.weakReference": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 173,
+      "owner": "TIN.FiniteKernel",
+      "status": "passed"
+    },
+    "TIN.FinitePadding.capacity_le": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 237,
+      "owner": "TIN.FinitePadding",
+      "status": "passed"
+    },
+    "TIN.FiniteReceiver.centered_block_bound": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 325,
+      "owner": "TIN.FiniteReceiver",
+      "status": "passed"
+    },
+    "TIN.FirstTransition.contact_equations": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 72,
+      "owner": "TIN.FirstTransition",
+      "status": "passed"
+    },
+    "TIN.FirstTransition.identify": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 93,
+      "owner": "TIN.FirstTransition",
+      "status": "passed"
+    },
+    "TIN.FixedPower.thresholds": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 277,
+      "owner": "TIN.FixedPower",
+      "status": "passed"
+    },
+    "TIN.FullQuantize.exists_family": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 82,
+      "owner": "TIN.FullQuantize",
+      "status": "passed"
+    },
+    "TIN.Gaussian.F_threshold": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 131,
+      "owner": "TIN.LogRoot",
+      "status": "passed"
+    },
+    "TIN.Gaussian.diagonal_bound_iff": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 328,
+      "owner": "TIN.Gaussian",
+      "status": "passed"
+    },
+    "TIN.GaussianBenchmark.benchmark_iff": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 174,
+      "owner": "TIN.GaussianBenchmark",
+      "status": "passed"
+    },
+    "TIN.GaussianBenchmark.info_identity": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 127,
+      "owner": "TIN.GaussianBenchmark",
+      "status": "passed"
+    },
+    "TIN.GaussianBenchmark.strict_witness": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 154,
+      "owner": "TIN.GaussianBenchmark",
+      "status": "passed"
+    },
+    "TIN.GaussianBenchmark.threshold": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 190,
+      "owner": "TIN.GaussianBenchmark",
+      "status": "passed"
+    },
+    "TIN.GaussianDet.entropy_bound_iff": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 229,
+      "owner": "TIN.GaussianDet",
+      "status": "passed"
+    },
+    "TIN.GaussianTest.stein": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 117,
+      "owner": "TIN.GaussianTest",
+      "status": "passed"
+    },
+    "TIN.GeneralCurve.curve_exists": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 159,
+      "owner": "TIN.GeneralCurve",
+      "status": "passed"
+    },
+    "TIN.GeneralMixture.optimal": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 193,
+      "owner": "TIN.GeneralMixture",
+      "status": "passed"
+    },
+    "TIN.GeneralMixture.sum_deficit": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 146,
+      "owner": "TIN.GeneralMixture",
+      "status": "passed"
+    },
+    "TIN.GeneralPath.pathBound_encode": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 276,
+      "owner": "TIN.GeneralPath",
+      "status": "passed"
+    },
+    "TIN.GeneralPath.proposition4": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 206,
+      "owner": "TIN.GeneralPath",
+      "status": "passed"
+    },
+    "TIN.Generator.poincare": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 411,
+      "owner": "TIN.Generator",
+      "status": "passed"
+    },
+    "TIN.Gram.observation_pairing": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 257,
+      "owner": "TIN.Gram",
+      "status": "passed"
+    },
+    "TIN.GridCoverage.transfer3821": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 291,
+      "owner": "TIN.GridCoverage",
+      "status": "passed"
+    },
+    "TIN.GroundState.caccioppoli": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 635,
+      "owner": "TIN.Score",
+      "status": "passed"
+    },
+    "TIN.Heat.value_antitoneOn": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 341,
+      "owner": "TIN.Heat",
+      "status": "passed"
+    },
+    "TIN.HeatAnalytic.flows": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 92,
+      "owner": "TIN.HeatAnalytic",
+      "status": "passed"
+    },
+    "TIN.HeatBoundary.weighted_integrable": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 223,
+      "owner": "TIN.HeatBoundary",
+      "status": "passed"
+    },
+    "TIN.HeatBounds.uniform_log": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 204,
+      "owner": "TIN.HeatBounds",
+      "status": "passed"
+    },
+    "TIN.HeatEstimates.domination": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 190,
+      "owner": "TIN.HeatEstimates",
+      "status": "passed"
+    },
+    "TIN.HeatFlow.canonical_flows": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 848,
+      "owner": "TIN.HeatFlow",
+      "status": "passed"
+    },
+    "TIN.HeatFlux.flux_pair": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 155,
+      "owner": "TIN.HeatFlux",
+      "status": "passed"
+    },
+    "TIN.HeatLimit.final_white": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 154,
+      "owner": "TIN.HeatLimit",
+      "status": "passed"
+    },
+    "TIN.HeatPrediction.predictedNorm_project": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 244,
+      "owner": "TIN.HeatPrediction",
+      "status": "passed"
+    },
+    "TIN.Hessian.minimizer_unique": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 306,
+      "owner": "TIN.Hessian",
+      "status": "passed"
+    },
+    "TIN.InteriorCurve.interior": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 160,
+      "owner": "TIN.InteriorCurve",
+      "status": "passed"
+    },
+    "TIN.Interpolation.transfer3821": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 316,
+      "owner": "TIN.Interpolation",
+      "status": "passed"
+    },
+    "TIN.KernelCapacity.capacity_eq": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 252,
+      "owner": "TIN.KernelCapacity",
+      "status": "passed"
+    },
+    "TIN.KernelCapacity.capacity_eq_finite": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 242,
+      "owner": "TIN.KernelCapacity",
+      "status": "passed"
+    },
+    "TIN.KernelCapacity.capacity_eq_lp": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 268,
+      "owner": "TIN.KernelCapacity",
+      "status": "passed"
+    },
+    "TIN.KernelDPI.axis_deficit_sum_nonneg": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 137,
+      "owner": "TIN.KernelDPI",
+      "status": "passed"
+    },
+    "TIN.KernelEndpoint.no_improvement": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 221,
+      "owner": "TIN.KernelEndpoint",
+      "status": "passed"
+    },
+    "TIN.KernelEndpoint.weighted_embedding": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 262,
+      "owner": "TIN.KernelEndpoint",
+      "status": "passed"
+    },
+    "TIN.KernelLP.feasible_iff": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 280,
+      "owner": "TIN.KernelLP",
+      "status": "passed"
+    },
+    "TIN.KnotData.bounds3821": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 5344,
+      "owner": "TIN.KnotData",
+      "status": "passed"
+    },
+    "TIN.KnotData.bounds5813": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 2694,
+      "owner": "TIN.KnotData",
+      "status": "passed"
+    },
+    "TIN.Knots.box_iff": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 273,
+      "owner": "TIN.Knots",
+      "status": "passed"
+    },
+    "TIN.LemmaOne.characterization": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 282,
+      "owner": "TIN.LemmaOne",
+      "status": "passed"
+    },
+    "TIN.LemmaOne.comparison": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 261,
+      "owner": "TIN.LemmaOne",
+      "status": "passed"
+    },
+    "TIN.LemmaOne.fixed_dimension": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 273,
+      "owner": "TIN.LemmaOne",
+      "status": "passed"
+    },
+    "TIN.LocalData.local_of_scores": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 222,
+      "owner": "TIN.LocalData",
+      "status": "passed"
+    },
+    "TIN.LocalReceiver.full_facts": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 75,
+      "owner": "TIN.LocalReceiver",
+      "status": "passed"
+    },
+    "TIN.LogCoordinates.power_iff": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 126,
+      "owner": "TIN.LogCoordinates",
+      "status": "passed"
+    },
+    "TIN.Logarithmic.symmetric_specialization": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 185,
+      "owner": "TIN.Logarithmic",
+      "status": "passed"
+    },
+    "TIN.MainResults.theorem_three": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 61,
+      "owner": "TIN.MainResults",
+      "status": "passed"
+    },
+    "TIN.Martingale.gradient_increment": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 245,
+      "owner": "TIN.Martingale",
+      "status": "passed"
+    },
+    "TIN.MatrixBoxes.capacity_one": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 354,
+      "owner": "TIN.MatrixBoxes",
+      "status": "passed"
+    },
+    "TIN.MatrixBoxes.capacity_ten": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 360,
+      "owner": "TIN.MatrixBoxes",
+      "status": "passed"
+    },
+    "TIN.MatrixBoxes.corollary_one": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 370,
+      "owner": "TIN.MatrixBoxes",
+      "status": "passed"
+    },
+    "TIN.MatrixBoxes.corollary_ten": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 379,
+      "owner": "TIN.MatrixBoxes",
+      "status": "passed"
+    },
+    "TIN.MatrixBoxes.finite_path": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 234,
+      "owner": "TIN.MatrixBoxes",
+      "status": "passed"
+    },
+    "TIN.MatrixContinuity.boundary": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 222,
+      "owner": "TIN.MatrixContinuity",
+      "status": "passed"
+    },
+    "TIN.MatrixCurve.chain": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 176,
+      "owner": "TIN.MatrixCurve",
+      "status": "passed"
+    },
+    "TIN.MatrixDiagonal.offdiag": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 292,
+      "owner": "TIN.MatrixDiagonal",
+      "status": "passed"
+    },
+    "TIN.MatrixKL.gram_path": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 385,
+      "owner": "TIN.MatrixKL",
+      "status": "passed"
+    },
+    "TIN.MatrixMI.gram_path_within": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 684,
+      "owner": "TIN.MatrixMI",
+      "status": "passed"
+    },
+    "TIN.MatrixMono.mono": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 110,
+      "owner": "TIN.MatrixMono",
+      "status": "passed"
+    },
+    "TIN.MatrixProductLaw.add": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 18,
+      "owner": "TIN.MatrixProductLaw",
+      "status": "passed"
+    },
+    "TIN.MatrixTerminal.terminal": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 220,
+      "owner": "TIN.MatrixTerminal",
+      "status": "passed"
+    },
+    "TIN.MeasureTails.nonnegative_tails": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 172,
+      "owner": "TIN.MeasureTails",
+      "status": "passed"
+    },
+    "TIN.MessageCount.exists_counts": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 72,
+      "owner": "TIN.MessageCount",
+      "status": "passed"
+    },
+    "TIN.Mixture.noAtoms3821": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 129,
+      "owner": "TIN.Mixture",
+      "status": "passed"
+    },
+    "TIN.Model.axis": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 104,
+      "owner": "TIN.Model",
+      "status": "passed"
+    },
+    "TIN.Model.theorem_one": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 98,
+      "owner": "TIN.Model",
+      "status": "passed"
+    },
+    "TIN.Mollify.approximate": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 218,
+      "owner": "TIN.Mollify",
+      "status": "passed"
+    },
+    "TIN.Necessity.closed_of_diagonal": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 260,
+      "owner": "TIN.Necessity",
+      "status": "passed"
+    },
+    "TIN.NormMoments.centered_moment": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 85,
+      "owner": "TIN.NormMoments",
+      "status": "passed"
+    },
+    "TIN.Observation.finite_input_second": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 604,
+      "owner": "TIN.Observation",
+      "status": "passed"
+    },
+    "TIN.OneEdge.chord": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 96,
+      "owner": "TIN.OneEdge",
+      "status": "passed"
+    },
+    "TIN.Opening.previous_limit": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 80,
+      "owner": "TIN.Opening",
+      "status": "passed"
+    },
+    "TIN.Opening.same_pair_opposite_answers": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 144,
+      "owner": "TIN.Opening",
+      "status": "passed"
+    },
+    "TIN.Opening.zero_gain": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 96,
+      "owner": "TIN.Opening",
+      "status": "passed"
+    },
+    "TIN.Operational.achieves_tin": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 24,
+      "owner": "TIN.Capacity",
+      "status": "passed"
+    },
+    "TIN.Operational.axis_pair": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 77,
+      "owner": "TIN.Operational",
+      "status": "passed"
+    },
+    "TIN.Operational.exclusion": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 62,
+      "owner": "TIN.Capacity",
+      "status": "passed"
+    },
+    "TIN.Operational.gaussian_necessary": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 69,
+      "owner": "TIN.Capacity",
+      "status": "passed"
+    },
+    "TIN.Operational.outside_disk": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 56,
+      "owner": "TIN.Capacity",
+      "status": "passed"
+    },
+    "TIN.Padding.padding": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 337,
+      "owner": "TIN.Padding",
+      "status": "passed"
+    },
+    "TIN.PartitionKL.physical_cost_le": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 284,
+      "owner": "TIN.PartitionKL",
+      "status": "passed"
+    },
+    "TIN.PathCheck.geometry3821": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 358,
+      "owner": "TIN.PathCheck",
+      "status": "passed"
+    },
+    "TIN.PathCheck.geometry5813": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 355,
+      "owner": "TIN.PathCheck",
+      "status": "passed"
+    },
+    "TIN.PathIntegral.mixture_bound": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 458,
+      "owner": "TIN.PathIntegral",
+      "status": "passed"
+    },
+    "TIN.PathLP.feasible_iff": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 173,
+      "owner": "TIN.PathLP",
+      "status": "passed"
+    },
+    "TIN.PathLP.optimal": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 177,
+      "owner": "TIN.PathLP",
+      "status": "passed"
+    },
+    "TIN.PathLP.right_limit": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 102,
+      "owner": "TIN.PathLP",
+      "status": "passed"
+    },
+    "TIN.PathLP.symmetric_iff": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 262,
+      "owner": "TIN.PathLP",
+      "status": "passed"
+    },
+    "TIN.PhysicalCode.trial_realizes": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 274,
+      "owner": "TIN.PhysicalCode",
+      "status": "passed"
+    },
+    "TIN.PhysicalDiagonal.theorem_three": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 140,
+      "owner": "TIN.PhysicalDiagonal",
+      "status": "passed"
+    },
+    "TIN.PhysicalTwo.lower_endpoint": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 265,
+      "owner": "TIN.PhysicalTwo",
+      "status": "passed"
+    },
+    "TIN.PhysicalTwo.proposition_two": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 251,
+      "owner": "TIN.PhysicalTwo",
+      "status": "passed"
+    },
+    "TIN.PhysicalTwo.thresholds": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 292,
+      "owner": "TIN.PhysicalTwo",
+      "status": "passed"
+    },
+    "TIN.Pinsker.endpoint": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 121,
+      "owner": "TIN.Pinsker",
+      "status": "passed"
+    },
+    "TIN.Posterior.block_mmse_order": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 619,
+      "owner": "TIN.Posterior",
+      "status": "passed"
+    },
+    "TIN.ProbeBounds.lower_probe": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 34,
+      "owner": "TIN.ProbeBounds",
+      "status": "passed"
+    },
+    "TIN.ProbeBounds.upper_probe": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 45,
+      "owner": "TIN.ProbeBounds",
+      "status": "passed"
+    },
+    "TIN.Profiles.deficit3821": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 655,
+      "owner": "TIN.Profiles",
+      "status": "passed"
+    },
+    "TIN.Projection.classification": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 85,
+      "owner": "TIN.Projection",
+      "status": "passed"
+    },
+    "TIN.Projection.excluded_improvement": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 60,
+      "owner": "TIN.Projection",
+      "status": "passed"
+    },
+    "TIN.Projection.test_witness": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 43,
+      "owner": "TIN.Projection",
+      "status": "passed"
+    },
+    "TIN.ProjectionConsequences.classification": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 21,
+      "owner": "TIN.ProjectionConsequences",
+      "status": "passed"
+    },
+    "TIN.ProjectionConsequences.improvement_only_mixed": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 94,
+      "owner": "TIN.ProjectionConsequences",
+      "status": "passed"
+    },
+    "TIN.ProjectionConsequences.same_boundaries": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 78,
+      "owner": "TIN.ProjectionConsequences",
+      "status": "passed"
+    },
+    "TIN.ProjectionConsequences.triangle": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 39,
+      "owner": "TIN.ProjectionConsequences",
+      "status": "passed"
+    },
+    "TIN.ProjectionConsequences.triangle_physical": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 55,
+      "owner": "TIN.ProjectionConsequences",
+      "status": "passed"
+    },
+    "TIN.PsiEndpoint.at_one": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 36,
+      "owner": "TIN.PsiEndpoint",
+      "status": "passed"
+    },
+    "TIN.PsiEndpoint.at_zero": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 19,
+      "owner": "TIN.PsiEndpoint",
+      "status": "passed"
+    },
+    "TIN.PsiEndpoint.characterization": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 45,
+      "owner": "TIN.PsiEndpoint",
+      "status": "passed"
+    },
+    "TIN.PurePairs.fails3821": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 576,
+      "owner": "TIN.PurePairs",
+      "status": "passed"
+    },
+    "TIN.PurePairs.fails5813": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 338,
+      "owner": "TIN.PurePairs",
+      "status": "passed"
+    },
+    "TIN.Quantize.receiver_of_finite": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 227,
+      "owner": "TIN.Quantize",
+      "status": "passed"
+    },
+    "TIN.RampData.cross3821": {
+      "axioms": [
+        "propext"
+      ],
+      "line": 49,
+      "owner": "TIN.RampTables",
+      "status": "passed"
+    },
+    "TIN.RampData.from_sweep": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 122,
+      "owner": "TIN.RampSweep",
+      "status": "passed"
+    },
+    "TIN.RampData.library_bound": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 57,
+      "owner": "TIN.RampLibrary",
+      "status": "passed"
+    },
+    "TIN.RampData.lower_entries": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 23,
+      "owner": "TIN.RampEntries",
+      "status": "passed"
+    },
+    "TIN.RampData.path_bound": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 102,
+      "owner": "TIN.RampPath",
+      "status": "passed"
+    },
+    "TIN.RampData.segment_bound": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 90,
+      "owner": "TIN.RampSegment",
+      "status": "passed"
+    },
+    "TIN.RampData.sorted_sound": {
+      "axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 84,
+      "owner": "TIN.RampSort",
+      "status": "passed"
+    },
+    "TIN.RampPure.fails3821": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 160,
+      "owner": "TIN.RampPure",
+      "status": "passed"
+    },
+    "TIN.RampPure.fails5813": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 143,
+      "owner": "TIN.RampPure",
+      "status": "passed"
+    },
+    "TIN.RandomCode.deterministic": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 220,
+      "owner": "TIN.RandomCode",
+      "status": "passed"
+    },
+    "TIN.RankOne.full_endpoint": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 151,
+      "owner": "TIN.RankOne",
+      "status": "passed"
+    },
+    "TIN.RateBound.axis_capacity_le": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 309,
+      "owner": "TIN.RateBound",
+      "status": "passed"
+    },
+    "TIN.RatePair.split": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 33,
+      "owner": "TIN.RatePair",
+      "status": "passed"
+    },
+    "TIN.RatioStrict.phi_ratio_strict": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 35,
+      "owner": "TIN.RatioStrict",
+      "status": "passed"
+    },
+    "TIN.RatioStrict.strictAntiOn": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 80,
+      "owner": "TIN.RatioStrict",
+      "status": "passed"
+    },
+    "TIN.RealKnots.mixture_inf_strict": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 161,
+      "owner": "TIN.RealKnots",
+      "status": "passed"
+    },
+    "TIN.Rectangles.rectangles": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 160,
+      "owner": "TIN.Rectangles",
+      "status": "passed"
+    },
+    "TIN.Refinement.gap_expansion": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 242,
+      "owner": "TIN.Refinement",
+      "status": "passed"
+    },
+    "TIN.Refinement.gaussian_expansion": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 219,
+      "owner": "TIN.Refinement",
+      "status": "passed"
+    },
+    "TIN.Refinement.logarithmic_expansion": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 190,
+      "owner": "TIN.Refinement",
+      "status": "passed"
+    },
+    "TIN.Regions.diagonal": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 104,
+      "owner": "TIN.Regions",
+      "status": "passed"
+    },
+    "TIN.Rescale.transition": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 331,
+      "owner": "TIN.Rescale",
+      "status": "passed"
+    },
+    "TIN.ResidualGram.block_gram": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 221,
+      "owner": "TIN.ResidualGram",
+      "status": "passed"
+    },
+    "TIN.RestrictDecoder.exists_decoder": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 17,
+      "owner": "TIN.RestrictDecoder",
+      "status": "passed"
+    },
+    "TIN.Reveal.bound": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 155,
+      "owner": "TIN.Reveal",
+      "status": "passed"
+    },
+    "TIN.ScalarMMSE.smoothing": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 628,
+      "owner": "TIN.ScalarMMSE",
+      "status": "passed"
+    },
+    "TIN.ScalarNormalize.curve_entropy": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 246,
+      "owner": "TIN.ScalarNormalize",
+      "status": "passed"
+    },
+    "TIN.Scaling.box_transfer": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 327,
+      "owner": "TIN.Scaling",
+      "status": "passed"
+    },
+    "TIN.ScoreAlgebra.weighted": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 120,
+      "owner": "TIN.ScoreAlgebra",
+      "status": "passed"
+    },
+    "TIN.ScoreEnergy.weighted": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 64,
+      "owner": "TIN.ScoreEnergy",
+      "status": "passed"
+    },
+    "TIN.ScoreReceiver.envelopes": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 50,
+      "owner": "TIN.ScoreReceiver",
+      "status": "passed"
+    },
+    "TIN.ScoreReceiver.full_facts": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 55,
+      "owner": "TIN.ScoreReceiver",
+      "status": "passed"
+    },
+    "TIN.ScoreStationary.scalar": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 261,
+      "owner": "TIN.ScoreStationary",
+      "status": "passed"
+    },
+    "TIN.Separation.ten_no_admissible": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 118,
+      "owner": "TIN.Separation",
+      "status": "passed"
+    },
+    "TIN.Sharp.deterministic_iff": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 112,
+      "owner": "TIN.Sharp",
+      "status": "passed"
+    },
+    "TIN.Sharp.smooth_interpolation": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 103,
+      "owner": "TIN.Smooth",
+      "status": "passed"
+    },
+    "TIN.SharpBracket.bracket": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 146,
+      "owner": "TIN.SharpBracket",
+      "status": "passed"
+    },
+    "TIN.SingleRow.receiver_one": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 51,
+      "owner": "TIN.SingleRow",
+      "status": "passed"
+    },
+    "TIN.SingleRow.receiver_two": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 80,
+      "owner": "TIN.SingleRow",
+      "status": "passed"
+    },
+    "TIN.SmoothContinuity.entropy_tendsto": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 211,
+      "owner": "TIN.SmoothContinuity",
+      "status": "passed"
+    },
+    "TIN.Smoothing.convex_of_mmse": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 259,
+      "owner": "TIN.Smoothing",
+      "status": "passed"
+    },
+    "TIN.Spectrum.covariance_threshold": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 296,
+      "owner": "TIN.Spectrum",
+      "status": "passed"
+    },
+    "TIN.Stationary.minimizes": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 380,
+      "owner": "TIN.Stationary",
+      "status": "passed"
+    },
+    "TIN.Stein.second": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 116,
+      "owner": "TIN.Stein",
+      "status": "passed"
+    },
+    "TIN.StrictIntegral.comparisons_lt_of_pi_lt": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 63,
+      "owner": "TIN.StrictIntegral",
+      "status": "passed"
+    },
+    "TIN.StrictIntegral.integral_lt": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 39,
+      "owner": "TIN.StrictIntegral",
+      "status": "passed"
+    },
+    "TIN.StrictIntegral.integral_lt_of_pi_lt": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 54,
+      "owner": "TIN.StrictIntegral",
+      "status": "passed"
+    },
+    "TIN.StrictIntegral.kernel_lt": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 28,
+      "owner": "TIN.StrictIntegral",
+      "status": "passed"
+    },
+    "TIN.Subcode.subcode": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 135,
+      "owner": "TIN.Subcode",
+      "status": "passed"
+    },
+    "TIN.Suffix.sound": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 120,
+      "owner": "TIN.Suffix",
+      "status": "passed"
+    },
+    "TIN.Support.supports_iff_not_improvable": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 295,
+      "owner": "TIN.Support",
+      "status": "passed"
+    },
+    "TIN.Symmetric.theorem_two": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 162,
+      "owner": "TIN.Symmetric",
+      "status": "passed"
+    },
+    "TIN.SymmetricRows.characterization": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 18,
+      "owner": "TIN.SymmetricRows",
+      "status": "passed"
+    },
+    "TIN.TableGaussian.roundings": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 155,
+      "owner": "TIN.TableGaussian",
+      "status": "passed"
+    },
+    "TIN.TableLog.log_upper": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 54,
+      "owner": "TIN.TableLog",
+      "status": "passed"
+    },
+    "TIN.TableLogarithmic.roundings": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 118,
+      "owner": "TIN.TableLogarithmic",
+      "status": "passed"
+    },
+    "TIN.TableOld.six_decimals": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 142,
+      "owner": "TIN.TableOld",
+      "status": "passed"
+    },
+    "TIN.TableWitness.gains": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 147,
+      "owner": "TIN.TableWitness",
+      "status": "passed"
+    },
+    "TIN.TableWitness.logarithmic_margins": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 193,
+      "owner": "TIN.TableWitness",
+      "status": "passed"
+    },
+    "TIN.TableWitness.supplement": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 162,
+      "owner": "TIN.TableWitness",
+      "status": "passed"
+    },
+    "TIN.Tails.atomic_duality": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 83,
+      "owner": "TIN.Tails",
+      "status": "passed"
+    },
+    "TIN.Tangent.beyond_iff": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 266,
+      "owner": "TIN.Tangent",
+      "status": "passed"
+    },
+    "TIN.TestDensity.posterior_component": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 340,
+      "owner": "TIN.TestDensity",
+      "status": "passed"
+    },
+    "TIN.Theorems.asymptotically_sharp": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 91,
+      "owner": "TIN.Theorems",
+      "status": "passed"
+    },
+    "TIN.Theorems.axis": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 26,
+      "owner": "TIN.Theorems",
+      "status": "passed"
+    },
+    "TIN.Theorems.coding": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 21,
+      "owner": "TIN.Theorems",
+      "status": "passed"
+    },
+    "TIN.Theorems.symmetric_bounds": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 84,
+      "owner": "TIN.Theorems",
+      "status": "passed"
+    },
+    "TIN.Theorems.theorem_four": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 65,
+      "owner": "TIN.Theorems",
+      "status": "passed"
+    },
+    "TIN.Theorems.theorem_four_lp": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 76,
+      "owner": "TIN.Theorems",
+      "status": "passed"
+    },
+    "TIN.Theorems.theorem_one": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 33,
+      "owner": "TIN.Theorems",
+      "status": "passed"
+    },
+    "TIN.Theorems.theorem_three": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 53,
+      "owner": "TIN.Theorems",
+      "status": "passed"
+    },
+    "TIN.Theorems.theorem_two": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 43,
+      "owner": "TIN.Theorems",
+      "status": "passed"
+    },
+    "TIN.Threshold.strict_thresholds": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 175,
+      "owner": "TIN.Threshold",
+      "status": "passed"
+    },
+    "TIN.Threshold.tendsto_P_W_div_P_G": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 234,
+      "owner": "TIN.Threshold",
+      "status": "passed"
+    },
+    "TIN.ThresholdDecoder.trial_realizes": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 111,
+      "owner": "TIN.ThresholdDecoder",
+      "status": "passed"
+    },
+    "TIN.ThresholdInterval.attained": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 141,
+      "owner": "TIN.ThresholdInterval",
+      "status": "passed"
+    },
+    "TIN.ThresholdInterval.interval": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 150,
+      "owner": "TIN.ThresholdInterval",
+      "status": "passed"
+    },
+    "TIN.ThresholdInterval.optimal_iff_upper": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 97,
+      "owner": "TIN.ThresholdInterval",
+      "status": "passed"
+    },
+    "TIN.ThresholdInterval.strict_above": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 164,
+      "owner": "TIN.ThresholdInterval",
+      "status": "passed"
+    },
+    "TIN.ThresholdShift.admissible_downward": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 235,
+      "owner": "TIN.ThresholdShift",
+      "status": "passed"
+    },
+    "TIN.TimeDivision.exists_strict_td_gain_iff": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 158,
+      "owner": "TIN.TimeDivision",
+      "status": "passed"
+    },
+    "TIN.Transition.jensen": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 158,
+      "owner": "TIN.Transition",
+      "status": "passed"
+    },
+    "TIN.TransitionAxes.contact": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 245,
+      "owner": "TIN.TransitionAxes",
+      "status": "passed"
+    },
+    "TIN.TransitionAxes.fixed_gain": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 225,
+      "owner": "TIN.TransitionAxes",
+      "status": "passed"
+    },
+    "TIN.TransitionAxes.fixed_m": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 48,
+      "owner": "TIN.TransitionAxes",
+      "status": "passed"
+    },
+    "TIN.TransitionAxes.fixed_power": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 237,
+      "owner": "TIN.TransitionAxes",
+      "status": "passed"
+    },
+    "TIN.TransitionAxes.proposition_three": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 270,
+      "owner": "TIN.TransitionAxes",
+      "status": "passed"
+    },
+    "TIN.TwoCompact.attained": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 117,
+      "owner": "TIN.TwoCompact",
+      "status": "passed"
+    },
+    "TIN.TwoComparison.capacity_of_lower_endpoint": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 246,
+      "owner": "TIN.TwoComparison",
+      "status": "passed"
+    },
+    "TIN.TwoDown.log_down": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 177,
+      "owner": "TIN.TwoDown",
+      "status": "passed"
+    },
+    "TIN.TwoGainCompact.greatest": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 150,
+      "owner": "TIN.TwoGainCompact",
+      "status": "passed"
+    },
+    "TIN.TwoGap.strict": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 198,
+      "owner": "TIN.TwoGap",
+      "status": "passed"
+    },
+    "TIN.TwoGap.thresholds": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 207,
+      "owner": "TIN.TwoGap",
+      "status": "passed"
+    },
+    "TIN.TwoLevels.feasible_iff": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 231,
+      "owner": "TIN.TwoLevels",
+      "status": "passed"
+    },
+    "TIN.TwoOpen.gain": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 83,
+      "owner": "TIN.TwoOpen",
+      "status": "passed"
+    },
+    "TIN.TwoOutput.profile_eq": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 69,
+      "owner": "TIN.TwoOutput",
+      "status": "passed"
+    },
+    "TIN.TwoTails.embedding": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 133,
+      "owner": "TIN.TwoTails",
+      "status": "passed"
+    },
+    "TIN.Unbalanced.exists_normalized": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 159,
+      "owner": "TIN.Unbalanced",
+      "status": "passed"
+    },
+    "TIN.Users.le_sumCapacity_of_ne_zero": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 77,
+      "owner": "TIN.Users",
+      "status": "passed"
+    },
+    "TIN.Users.mem_sum": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 55,
+      "owner": "TIN.Users",
+      "status": "passed"
+    },
+    "TIN.VarianceKL.change": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 104,
+      "owner": "TIN.VarianceKL",
+      "status": "passed"
+    },
+    "TIN.Variational.gaussian_tilt_minimizes": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 379,
+      "owner": "TIN.Variational",
+      "status": "passed"
+    },
+    "TIN.WeakConstant.cutoff": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 100,
+      "owner": "TIN.WeakConstant",
+      "status": "passed"
+    },
+    "TIN.WeakLaplace.approximate": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 114,
+      "owner": "TIN.WeakLaplacian",
+      "status": "passed"
+    },
+    "TIN.Weighted.theorem_three": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 126,
+      "owner": "TIN.Weighted",
+      "status": "passed"
+    },
+    "TIN.Weights.coefficients_iff": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 320,
+      "owner": "TIN.Weights",
+      "status": "passed"
+    },
+    "TIN.Wydaeghe.cited_first_branch": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 52,
+      "owner": "TIN.Wydaeghe",
+      "status": "passed"
+    },
+    "TIN.Wydaeghe.eventual": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 66,
+      "owner": "TIN.Wydaeghe",
+      "status": "passed"
+    },
+    "TIN.Wydaeghe.first_branch": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 70,
+      "owner": "TIN.Wydaeghe",
+      "status": "passed"
+    },
+    "TIN.Wydaeghe.gap_expansion": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 81,
+      "owner": "TIN.Wydaeghe",
+      "status": "passed"
+    },
+    "TIN.Wydaeghe.gap_limit": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 86,
+      "owner": "TIN.Wydaeghe",
+      "status": "passed"
+    },
+    "TIN.Wydaeghe.threshold_expansion": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 76,
+      "owner": "TIN.Wydaeghe",
+      "status": "passed"
+    },
+    "TIN.Wydaeghe.upper": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 27,
+      "owner": "TIN.Wydaeghe",
+      "status": "passed"
+    },
+    "TIN.ZeroCurve.at_zero": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 170,
+      "owner": "TIN.ZeroCurve",
+      "status": "passed"
+    },
+    "TIN.ZeroSplit.split_le": {
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "line": 83,
+      "owner": "TIN.ZeroSplit",
+      "status": "passed"
+    }
+  }
+}

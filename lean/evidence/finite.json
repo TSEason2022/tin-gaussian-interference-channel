@@ -1,0 +1,33 @@
+{
+  "checks": 10,
+  "files_verified": 23,
+  "manifest_sha256": "58d8d4a40bf2573d119fb4cb1ed72c55227cefa7903e60e7b43b4e88b1157618",
+  "matched_logs": [
+    "indices.log",
+    "scaled_indices.log",
+    "table.log",
+    "independent.log",
+    "mix-one.log",
+    "mix.log",
+    "separation.log",
+    "fixedgain.log",
+    "extensions.log",
+    "twolevel.log"
+  ],
+  "python": "3.12.16",
+  "rejected_tampering": {
+    "p.3821.json": [
+      "sha256",
+      "initial_vertex"
+    ],
+    "p.5813.json": [
+      "sha256",
+      "initial_vertex"
+    ]
+  },
+  "status": "pass",
+  "witness_sha256": {
+    "p.3821.json": "89e731d4cf9b47f5365d8aba020f426545485fc6dfecd0cdf4e8fc3cd68088a6",
+    "p.5813.json": "d67c6ce005f4fe8a25144538d4ef47198f571d260ab588759779ddcdcab231e7"
+  }
+}

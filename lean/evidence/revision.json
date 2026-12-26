@@ -1,0 +1,11 @@
+{
+  "build": "Project sources with a warm Lake build cache and the pinned dependencies.",
+  "locked_files": 280,
+  "main_results": "The four main statements have the same mathematical content as in the software deposit. The main module and namespace have a descriptive name in this edition.",
+  "module": "TIN.Theorems",
+  "original_software_doi": "10.5281/zenodo.25643783",
+  "preprint_doi": "10.5281/zenodo.25643817",
+  "reference": "Only the three fingerprints of the working manuscript are included. Paper files are outside the scope of the verifier.",
+  "source_lock_sha256": "eec7d21958b986413baa1f77f63a5535ec1547ad1571b0fe845261d93398e8f7",
+  "verified_with": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)"
+}

@@ -1,0 +1,2339 @@
+TIN.Theorems.theorem_one {u v : ℝ} (a b : Bool) (hu : 0 < u) (hv : 0 < v) :
+  (TIN.Regions.Every (TIN.Model.Optimal (TIN.Operational.sumCapacity a b)) u v ↔ u ^ 2 + v ^ 2 ≤ 1) ∧
+    (TIN.Regions.SomeChannel (TIN.Model.Optimal (TIN.Operational.sumCapacity a b)) u v ↔
+        min u v < 1 ∨ max u v < √(Real.exp 1)) ∧
+      (TIN.Regions.Every (TIN.Encoding.ByRows (TIN.Operational.family a b)) u v ↔ u ^ 2 + v ^ 2 ≤ 1) ∧
+        (TIN.Regions.SomeChannel (TIN.Encoding.ByRows (TIN.Operational.family a b)) u v ↔
+          min u v < 1 ∨ max u v < √(Real.exp 1))
+'TIN.Theorems.theorem_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Theorems.axis {u v : ℝ} (a b : Bool) (hu : 0 ≤ u) (hv : 0 ≤ v) (hz : u = 0 ∨ v = 0) :
+  (TIN.Regions.Every (TIN.Model.Optimal (TIN.Operational.sumCapacity a b)) u v ↔ max u v ≤ 1) ∧
+    (TIN.Regions.SomeChannel (TIN.Model.Optimal (TIN.Operational.sumCapacity a b)) u v ↔ max u v ≤ 1) ∧
+      (TIN.Regions.Every (TIN.Encoding.ByRows (TIN.Operational.family a b)) u v ↔ max u v ≤ 1) ∧
+        (TIN.Regions.SomeChannel (TIN.Encoding.ByRows (TIN.Operational.family a b)) u v ↔ max u v ≤ 1)
+'TIN.Theorems.axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Theorems.theorem_two (a b : Bool) :
+  (∀ (g P : ℝ),
+      0 ≤ g →
+        0 < P →
+          TIN.Logarithmic.logarithmic P g →
+            TIN.Symmetric.capacity (TIN.Operational.sumCapacity a b) g P =
+              Real.log (1 + P / TIN.Logarithmic.B P (g ^ 2))) ∧
+    (∀ (g : ℝ), 0 < g → g < 1 / √2 → IsGreatest {P | 0 < P ∧ TIN.Logarithmic.logarithmic P g} (TIN.Asymptotic.P_W g)) ∧
+      Filter.Tendsto (fun g => g ^ 3 * TIN.Asymptotic.P_W g) (nhdsWithin 0 (Set.Ioi 0)) (nhds √(Real.exp 1)) ∧
+        Filter.Tendsto (fun g => g ^ 3 * TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g)
+          (nhdsWithin 0 (Set.Ioi 0)) (nhds √(Real.exp 1))
+'TIN.Theorems.theorem_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Theorems.theorem_three {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂)
+  (hp : 0 < c.P₁) (hq : 0 < c.P₂) (h₁ : 0 < c.q₁) (h₂ : 0 < c.q₂)
+  (ho : TIN.Coordinates.signalFraction c.P₂ c.q₁ c.P₁ ≤ TIN.Coordinates.signalFraction c.P₁ c.q₂ c.P₂) :
+  have pass :=
+    TIN.Weights.closedTest (TIN.Coordinates.signalFraction c.P₁ c.q₂ c.P₂)
+      (TIN.Coordinates.signalFraction c.P₂ c.q₁ c.P₁) (TIN.Coordinates.gainRatio c.q₁ c.q₂ c.P₁ c.P₂)
+      (TIN.Coordinates.gainRatio c.q₂ c.q₁ c.P₂ c.P₁);
+  (TIN.Weighted.W c (TIN.PhysicalCode.Full c g₁ g₂) ↔ pass) ∧
+    (TIN.Weighted.W c (TIN.DiagonalSufficiency.Diagonal c g₁ g₂) ↔ pass) ∧
+      (pass → sSup (TIN.Operational.ratesFor c g₁ g₂) = c.rate)
+'TIN.Theorems.theorem_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Theorems.theorem_four.{u_1} {c : TIN.Deficits.Channel} {g₁ g₂ t : ℝ} {L : Fin 2 → Type u_1}
+  [(i : Fin 2) → Fintype (L i)] {K : (i : Fin 2) → L i → Fin 2 → TIN.MeasureTails.Kernel t} {w : (i : Fin 2) → L i → ℝ}
+  (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂) (hp : 0 < c.P₁) (hq : 0 < c.P₂) (rows : TIN.KernelCapacity.Rows c g₁ g₂ K)
+  (hw : TIN.CapacityTail.Feasible K w) : sSup (TIN.Operational.ratesFor c g₁ g₂) = c.rate
+'TIN.Theorems.theorem_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Theorems.theorem_four_lp.{u_1} {t : ℝ} {L : Fin 2 → Type u_1} [(i : Fin 2) → Fintype (L i)]
+  (P : TIN.KernelLP.Family t L) (w : (i : Fin 2) → L i → ℝ) (ht : t ∈ Set.Ico 0 1) :
+  TIN.CapacityTail.Feasible (TIN.KernelLP.kernels P) w ↔
+    (∀ (i : Fin 2) (l : L i), 0 ≤ w i l) ∧ (∀ (i : Fin 2), ∑ l, w i l = 1) ∧ TIN.KernelLP.Checks P w ⋯
+'TIN.Theorems.theorem_four_lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Theorems.coding {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂) (hp : 0 < c.P₁)
+  (hq : 0 < c.P₂) : TIN.Encoding.Laws c (TIN.PhysicalCode.experiment c g₁ g₂)
+'TIN.Theorems.coding' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Theorems.symmetric_bounds (a b : Bool) {g : ℝ} (hg : 0 < g) (hg' : g < 1 / √2) :
+  TIN.Asymptotic.P_W g ≤ TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g ∧
+    TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g ≤ TIN.Threshold.P_G g ∧
+      TIN.Asymptotic.P_W g < TIN.Threshold.P_G g
+'TIN.Theorems.symmetric_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Theorems.asymptotically_sharp (a b : Bool) :
+  Filter.Tendsto (fun g => TIN.Asymptotic.P_W g / TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g)
+    (nhdsWithin 0 (Set.Ioi 0)) (nhds 1)
+'TIN.Theorems.asymptotically_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.LemmaOne.comparison.{u_1, u_3} {Ω : Type u_1} {E : Type u_3} [MeasurableSpace Ω] [NormedAddCommGroup E]
+  [InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [mE : MeasurableSpace E] [BorelSpace E] [StandardBorelSpace E]
+  {m t k a : ℝ} {μ : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure μ] {X Y : Ω → E} (hm : 0 < m)
+  (ht : 0 < t) (ht1 : t < 1) (hk : 0 < k) (ha : 1 ≤ a) (test : TIN.Sharp.scalarTest m t k a) (hX : Measurable X)
+  (hY : Measurable Y) (hiX : MeasureTheory.MemLp X 2 μ) (hiY : MeasureTheory.MemLp Y 2 μ)
+  (hbar : μ[Y | MeasurableSpace.comap X mE] =ᵐ[μ] X) :
+  ENNReal.ofReal a *
+      InformationTheory.klDiv ((MeasureTheory.Measure.map X μ).conv (ProbabilityTheory.stdGaussian E))
+        (TIN.KernelDPI.white E (1 + m)) ≤
+    InformationTheory.klDiv (MeasureTheory.Measure.map Y μ) (TIN.KernelDPI.white E (m + t)) +
+      ENNReal.ofReal k * TIN.PartitionKL.cost μ X Y t
+'TIN.LemmaOne.comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.LemmaOne.fixed_dimension {m t k a : ℝ} {n : ℕ} (hn : 0 < n) (hm : 0 < m) (ht : 0 < t) (ht1 : t < 1) (hk : 0 < k)
+  (ha : 1 ≤ a) : TIN.LemmaOne.Universal n m t k a ↔ a ≤ (1 + m) / (m + t) ∧ a * TIN.Sharp.h0 m ≤ TIN.Sharp.H m t k
+'TIN.LemmaOne.fixed_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.LemmaOne.characterization {m t k a : ℝ} (hm : 0 < m) (ht : 0 < t) (ht1 : t < 1) (hk : 0 < k) (ha : 1 ≤ a) :
+  (∀ (n : ℕ), 0 < n → TIN.LemmaOne.Universal n m t k a) ↔ a ≤ (1 + m) / (m + t) ∧ a * TIN.Sharp.h0 m ≤ TIN.Sharp.H m t k
+'TIN.LemmaOne.characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.GaussianBenchmark.benchmark_iff {P g₁ g₂ : ℝ} (hP : 0 < P) (hg : g₂ ^ 2 = g₁ ^ 2) :
+  TIN.GaussianBenchmark.Bound P g₁ g₂ ↔ 0 ≤ TIN.Gaussian.J P (g₁ ^ 2)
+'TIN.GaussianBenchmark.benchmark_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.GaussianBenchmark.threshold {g₁ g₂ g : ℝ} (hg : 0 < g) (hg' : g < 1 / √2) (h₁ : g₁ ^ 2 = g ^ 2)
+  (h₂ : g₂ ^ 2 = g ^ 2) :
+  {p | 0 < p ∧ TIN.GaussianBenchmark.Bound p g₁ g₂} = Set.Ioc 0 (TIN.Threshold.P_G g) ∧
+    TIN.Gaussian.J (TIN.Threshold.P_G g) (g ^ 2) = 0 ∧
+      0 < TIN.Asymptotic.P_W g ∧ TIN.Asymptotic.P_W g < TIN.Threshold.P_G g
+'TIN.GaussianBenchmark.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.GaussianBenchmark.info_identity {n : ℕ} (μ ν : MeasureTheory.Measure (TIN.GaussianBenchmark.Space n))
+  [ProbabilityTheory.IsGaussian μ] [ProbabilityTheory.IsGaussian ν] (g₁ g₂ : ℝ) :
+  TIN.GaussianBenchmark.sumInfo μ ν g₁ g₂ ≠ ⊤ ∧
+    (TIN.GaussianBenchmark.sumInfo μ ν g₁ g₂).toReal = (TIN.EntropyKL.channelBlock μ ν g₁ g₂).sumI
+'TIN.GaussianBenchmark.info_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.GaussianBenchmark.strict_witness {P g₁ g₂ : ℝ} (hP : 0 < P) (hg : g₂ ^ 2 = g₁ ^ 2)
+  (hj : TIN.Gaussian.J P (g₁ ^ 2) < 0) :
+  have q := g₁ ^ 2;
+  have x := TIN.Gaussian.B P q * TIN.Gaussian.S P q - 1;
+  ∀ᶠ (n : ℕ) in Filter.atTop,
+    ∫ (t : TIN.GaussianBenchmark.Space (n + 1)), ‖t‖ ^ 2 ∂TIN.GaussianBenchmark.allocated P x n = ↑(n + 1) * P ∧
+      ∫ (t : TIN.GaussianBenchmark.Space (n + 1)), ‖t‖ ^ 2 ∂TIN.GaussianBenchmark.allocated P 0 n = ↑(n + 1) * P ∧
+        ENNReal.ofReal (TIN.GaussianBenchmark.target (n + 1) P q) <
+          TIN.GaussianBenchmark.sumInfo (TIN.GaussianBenchmark.allocated P x n) (TIN.GaussianBenchmark.allocated P 0 n)
+            g₁ g₂
+'TIN.GaussianBenchmark.strict_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.PhysicalTwo.proposition_two {P s g L₂ : ℝ} (a b : Bool) (hg : 0 < g) (hP : 0 < P) (hs : 1 ≤ s)
+  (ht : g ^ 2 * (g ^ 2 * P + s) < 1) (ha : TIN.TwoLevels.admissible (g ^ 2 * P) (g ^ 2) s L₂) :
+  TIN.Symmetric.capacity (TIN.Operational.sumCapacity a b) g P = Real.log (1 + P / (1 + g ^ 2 * P))
+'TIN.PhysicalTwo.proposition_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.PhysicalTwo.lower_endpoint {P s g : ℝ} (a b : Bool) (hg : 0 < g) (hP : 0 < P) (hs : 1 ≤ s)
+  (ht : g ^ 2 * (g ^ 2 * P + s) < 1)
+  (h :
+    have m := g ^ 2 * P;
+    have L := TIN.TwoLevels.Lmin m (g ^ 2) s s;
+    L < 1 ∧ 0 ≤ TIN.TwoLevels.margin m (g ^ 2) s 1 (TIN.TwoLevels.first (TIN.TwoLevels.ratio m (g ^ 2)) L)) :
+  TIN.Symmetric.capacity (TIN.Operational.sumCapacity a b) g P = Real.log (1 + P / (1 + g ^ 2 * P))
+'TIN.PhysicalTwo.lower_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.PhysicalTwo.thresholds {g : ℝ} (a b : Bool) (hg : 0 < g) :
+  TIN.Asymptotic.P_W g ≤ TIN.Cost.P_two g ∧
+    TIN.Cost.P_two g ≤ TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g ∧
+      TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g ≤ TIN.Threshold.P_G g
+'TIN.PhysicalTwo.thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.TransitionAxes.proposition_three (a b : Bool) :
+  (1.14394 < TIN.TransitionAxes.mCritical ∧ TIN.TransitionAxes.mCritical < 1.14395) ∧
+    (0.4177404 < TIN.TransitionAxes.gCritical ∧ TIN.TransitionAxes.gCritical < 0.4177405) ∧
+      (6.55527 < TIN.TransitionAxes.pCritical ∧ TIN.TransitionAxes.pCritical < 6.55528) ∧
+        (∃! c, 0 < c ∧ ∀ (m : ℝ), 0 < m → (TIN.Crossover.tLog m < TIN.TransitionAxes.tTwo m ↔ c < m)) ∧
+          (∀ (m : ℝ),
+              0 < m →
+                TIN.Rescale.region m = Set.Ioc 0 (TIN.TransitionAxes.tTwo m) ∧
+                  TIN.Crossover.tLog m ≤ TIN.TransitionAxes.tTwo m ∧
+                    (TIN.TransitionAxes.tTwo m = TIN.Crossover.tLog m ↔ m ≤ TIN.TransitionAxes.mCritical) ∧
+                      (TIN.Crossover.tLog m < TIN.TransitionAxes.tTwo m ↔ TIN.TransitionAxes.mCritical < m)) ∧
+            (∀ (g : ℝ),
+                0 < g →
+                  g < 1 / √2 →
+                    TIN.Cost.powers g = Set.Ioc 0 (TIN.Cost.P_two g) ∧
+                      TIN.Asymptotic.P_W g ≤ TIN.Cost.P_two g ∧
+                        TIN.Cost.P_two g ≤ TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g ∧
+                          TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g ≤ TIN.Threshold.P_G g ∧
+                            TIN.Cost.P_two g < TIN.Threshold.P_G g ∧
+                              (TIN.Asymptotic.P_W g < TIN.Cost.P_two g ↔ g < TIN.TransitionAxes.gCritical)) ∧
+              (∀ (P : ℝ),
+                  0 < P →
+                    TIN.TransitionAxes.logGains P = Set.Ioc 0 (TIN.TransitionAxes.gLog P) ∧
+                      TIN.TwoGainCompact.gains P = Set.Ioc 0 (TIN.TwoGainCompact.gTwo P) ∧
+                        0 < TIN.TransitionAxes.gLog P ∧
+                          TIN.TransitionAxes.gLog P ≤ TIN.TwoGainCompact.gTwo P ∧
+                            TIN.TwoGainCompact.gTwo P < 1 / √2 ∧
+                              (TIN.TransitionAxes.gLog P < TIN.TwoGainCompact.gTwo P ↔
+                                TIN.TransitionAxes.pCritical < P)) ∧
+                Filter.Tendsto (fun g => g ^ 2 * (TIN.Cost.P_two g - TIN.Asymptotic.P_W g)) (nhdsWithin 0 (Set.Ioi 0))
+                  (nhds (1 / 2))
+'TIN.TransitionAxes.proposition_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.TransitionAxes.contact :
+  TIN.Asymptotic.P_W TIN.TransitionAxes.gCritical = TIN.TransitionAxes.pCritical ∧
+    TIN.Cost.P_two TIN.TransitionAxes.gCritical = TIN.TransitionAxes.pCritical ∧
+      TIN.TransitionAxes.gLog TIN.TransitionAxes.pCritical = TIN.TransitionAxes.gCritical ∧
+        TIN.TwoGainCompact.gTwo TIN.TransitionAxes.pCritical = TIN.TransitionAxes.gCritical
+'TIN.TransitionAxes.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.TransitionAxes.fixed_m {m : ℝ} (hm : 0 < m) :
+  TIN.Rescale.region m = Set.Ioc 0 (TIN.TransitionAxes.tTwo m) ∧
+    TIN.Crossover.tLog m ≤ TIN.TransitionAxes.tTwo m ∧
+      (TIN.TransitionAxes.tTwo m = TIN.Crossover.tLog m ↔ m ≤ TIN.TransitionAxes.mCritical) ∧
+        (TIN.Crossover.tLog m < TIN.TransitionAxes.tTwo m ↔ TIN.TransitionAxes.mCritical < m)
+'TIN.TransitionAxes.fixed_m' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.TransitionAxes.fixed_power {P : ℝ} (hP : 0 < P) :
+  TIN.TransitionAxes.logGains P = Set.Ioc 0 (TIN.TransitionAxes.gLog P) ∧
+    TIN.TwoGainCompact.gains P = Set.Ioc 0 (TIN.TwoGainCompact.gTwo P) ∧
+      0 < TIN.TransitionAxes.gLog P ∧
+        TIN.TransitionAxes.gLog P ≤ TIN.TwoGainCompact.gTwo P ∧
+          TIN.TwoGainCompact.gTwo P < 1 / √2 ∧
+            (TIN.TransitionAxes.gLog P < TIN.TwoGainCompact.gTwo P ↔ TIN.TransitionAxes.pCritical < P)
+'TIN.TransitionAxes.fixed_power' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.TransitionAxes.fixed_gain {g : ℝ} (a b : Bool) (hg : 0 < g) (hg' : g < 1 / √2) :
+  TIN.Cost.powers g = Set.Ioc 0 (TIN.Cost.P_two g) ∧
+    TIN.Asymptotic.P_W g ≤ TIN.Cost.P_two g ∧
+      TIN.Cost.P_two g ≤ TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g ∧
+        TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g ≤ TIN.Threshold.P_G g ∧
+          TIN.Cost.P_two g < TIN.Threshold.P_G g ∧
+            (TIN.Asymptotic.P_W g < TIN.Cost.P_two g ↔ g < TIN.TransitionAxes.gCritical)
+'TIN.TransitionAxes.fixed_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.GeneralPath.proposition4 {n : ℕ} {P Q : ℝ} {μ ν : MeasureTheory.Measure (TIN.PhysicalCode.Space n)}
+  [MeasureTheory.IsProbabilityMeasure μ] [MeasureTheory.IsProbabilityMeasure ν] {q₀ r gain : ℝ} (hn : 0 < n)
+  (hP : 0 < P) (hr₁ : 0 < q₀) (hQ : 0 < Q) (hr : 0 < r) (hgain : gain ^ 2 = r) (hx : TIN.EntropyKL.Centered μ P)
+  (hy : TIN.EntropyKL.Centered ν Q) (z : ℕ → TIN.PathIntegral.Vertex) (N : ℕ)
+  (hz : ∀ k ≤ N, TIN.PathIntegral.Admissible (1 / TIN.Scaling.fraction (q₀ * P)) (z k))
+  (ha : ∀ k < N, (z k).a < (z (k + 1)).a) (hb : (z 0).b = 0) (ht1 : 0 < (z N).a)
+  (ht2 : (z N).a ≤ 1 / (TIN.Scaling.fraction (q₀ * P) + TIN.Scaling.rho P q₀ Q r))
+  (htc : (z N).c = TIN.Scaling.rho P q₀ Q r * (z N).a) (htb : (z N).b = √((z N).a * (z N).c)) :
+  have p := fun t => TIN.ScalarNormalize.value μ P (TIN.Scaling.fraction (q₀ * P) * t);
+  have q := fun t => TIN.ScalarNormalize.value ν Q (TIN.Scaling.fraction (r * Q) * t);
+  p (z 0).a + q (z 0).c +
+      ∑ k ∈ Finset.range N,
+        TIN.PathIntegral.cost (TIN.PathIntegral.profile p) (TIN.PathIntegral.profile q) (z k) (z (k + 1)) ≤
+    TIN.EntropyKL.entropy (ProbabilityTheory.stdGaussian (TIN.PhysicalCode.Space n)) -
+      TIN.Deficits.h n (TIN.EntropyKL.entropy (μ.conv (TIN.KernelDPI.noisy gain ν))) (P + (1 + r * Q))
+'TIN.GeneralPath.proposition4' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.GeneralPath.pathBound_encode {L R : ℝ} {z : ℕ → TIN.PathIntegral.Vertex} {N : ℕ} (F G : TIN.Profiles.Curve)
+  (hz : ∀ k ≤ N, TIN.PathIntegral.Admissible (1 / L) (z k)) (ha : ∀ k < N, (z k).a < (z (k + 1)).a) (hL : 0 < L)
+  (hR : 0 < R) (hr : R < 1) :
+  TIN.Profiles.pathBound F G L R (TIN.GeneralPath.encode z N) = TIN.GeneralPath.bound F G L R z N
+'TIN.GeneralPath.pathBound_encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.MatrixBoxes.corollary_one {P Q q r : ℝ} (a b : Bool) (hb : TIN.Scaling.Box 1 0.5813 P Q q r) :
+  TIN.Operational.sumCapacity a b q r P Q = TIN.TimeDivision.tinRate q r P Q
+'TIN.MatrixBoxes.corollary_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.MatrixBoxes.corollary_ten {P Q q r : ℝ} (a b : Bool) (hb : TIN.Scaling.Box 10 0.3821 P Q q r) :
+  TIN.Operational.sumCapacity a b q r P Q = TIN.TimeDivision.tinRate q r P Q
+'TIN.MatrixBoxes.corollary_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Rectangles.rectangles : ∃ ε > 0, TIN.Rectangles.Rectangle 1 0.5813 ε ∧ TIN.Rectangles.Rectangle 10 0.3821 ε
+'TIN.Rectangles.rectangles' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.GeneralMixture.optimal {P q Q r : ℝ} {L M : ℕ} {m : TIN.GeneralMixture.Library P q Q r L}
+  {w : TIN.GeneralMixture.Library Q r P q M} (a b : Bool) (hP : 0 < P) (hq : 0 < q) (hQ : 0 < Q) (hr : 0 < r)
+  (ht : TIN.GeneralMixture.Test m w) : TIN.Operational.sumCapacity a b q r P Q = TIN.TimeDivision.tinRate q r P Q
+'TIN.GeneralMixture.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.GeneralMixture.sum_deficit {L M n : ℕ} {μ ν : MeasureTheory.Measure (TIN.PhysicalCode.Space n)}
+  [MeasureTheory.IsProbabilityMeasure μ] [MeasureTheory.IsProbabilityMeasure ν] {d : TIN.Deficits.Channel} {g₁ g₂ : ℝ}
+  {m : TIN.GeneralMixture.Library d.P₁ d.q₁ d.P₂ d.q₂ L} {w : TIN.GeneralMixture.Library d.P₂ d.q₂ d.P₁ d.q₁ M}
+  (hg₁ : g₁ ^ 2 = d.q₁) (hg₂ : g₂ ^ 2 = d.q₂) (hP : 0 < d.P₁) (hq : 0 < d.q₁) (hQ : 0 < d.P₂) (hr : 0 < d.q₂)
+  (ht : TIN.GeneralMixture.Test m w) (hn : 0 < n) (hx : TIN.EntropyKL.Centered μ d.P₁)
+  (hy : TIN.EntropyKL.Centered ν d.P₂) :
+  have e := TIN.EntropyKL.channelBlock μ ν g₁ g₂;
+  TIN.Deficits.F₁ d n e + TIN.Deficits.F₂ d n e ≤ TIN.Deficits.E₁ d n e + TIN.Deficits.E₂ d n e
+'TIN.GeneralMixture.sum_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.PathLP.feasible_iff {L M : ℕ} {P q Q r : ℝ} (m : TIN.GeneralMixture.Library P q Q r L)
+  (w : TIN.GeneralMixture.Library Q r P q M) : TIN.PathLP.Feasible m w ↔ TIN.GeneralMixture.Test m w
+'TIN.PathLP.feasible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.PathLP.right_limit {g : TIN.Knots.Grid} {T U : ℝ → ℝ} (h : TIN.Knots.Pieces g T U) {a : ℝ} (ha : a ∈ g.knots)
+  (ha' : a < 1) : Filter.Tendsto T (nhdsWithin a (Set.Ioi a)) (nhds (U a))
+'TIN.PathLP.right_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.PathLP.symmetric_iff (P q : ℝ) :
+  (∃ L M m w, TIN.PathLP.Feasible m w) ↔
+    ∃ K u, TIN.Knots.Tests (TIN.PathLP.grid u u) (TIN.PathLP.column u u) (TIN.PathLP.rightColumn u u)
+'TIN.PathLP.symmetric_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.PathLP.optimal {L M : ℕ} {P q Q r : ℝ} (m : TIN.GeneralMixture.Library P q Q r L)
+  (w : TIN.GeneralMixture.Library Q r P q M) (a b : Bool) (hP : 0 < P) (hq : 0 < q) (hQ : 0 < Q) (hr : 0 < r)
+  (h : TIN.PathLP.Feasible m w) : TIN.Operational.sumCapacity a b q r P Q = TIN.TimeDivision.tinRate q r P Q
+'TIN.PathLP.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.KernelCapacity.capacity_eq.{u_2} {b : ℝ} {L : Fin 2 → Type u_2}
+  {K : (i : Fin 2) → L i → Fin 2 → TIN.MeasureTails.Kernel b} {w : (i : Fin 2) → L i → ℝ} {c : TIN.Deficits.Channel}
+  {g₁ g₂ : ℝ} [(i : Fin 2) → Fintype (L i)] (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂) (hP : 0 < c.P₁) (hQ : 0 < c.P₂)
+  (h : TIN.CapacityTail.Feasible K w) (rows : TIN.KernelCapacity.Rows c g₁ g₂ K) :
+  sSup (TIN.Operational.ratesFor c g₁ g₂) = c.rate
+'TIN.KernelCapacity.capacity_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.KernelCapacity.capacity_eq_lp.{u_2} {b : ℝ} {L : Fin 2 → Type u_2} {w : (i : Fin 2) → L i → ℝ}
+  {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} [(i : Fin 2) → Fintype (L i)] (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂)
+  (hP : 0 < c.P₁) (hQ : 0 < c.P₂) (P : TIN.KernelLP.Family b L) (hb : b ∈ Set.Ico 0 1)
+  (hw : ∀ (i : Fin 2) (l : L i), 0 ≤ w i l) (h1 : ∀ (i : Fin 2), ∑ l, w i l = 1) (checks : TIN.KernelLP.Checks P w ⋯)
+  (rows : TIN.KernelCapacity.Rows c g₁ g₂ (TIN.KernelLP.kernels P)) : sSup (TIN.Operational.ratesFor c g₁ g₂) = c.rate
+'TIN.KernelCapacity.capacity_eq_lp' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.KernelCapacity.capacity_eq_finite.{u_2} {b : ℝ} {L : Fin 2 → Type u_2}
+  {K : (i : Fin 2) → L i → Fin 2 → TIN.MeasureTails.Kernel b} {w : (i : Fin 2) → L i → ℝ} {c : TIN.Deficits.Channel}
+  {g₁ g₂ : ℝ} [(i : Fin 2) → Fintype (L i)] (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂) (hP : 0 < c.P₁) (hQ : 0 < c.P₂)
+  (h : TIN.CapacityTail.Feasible K w) (rows : TIN.KernelCapacity.FiniteRows c g₁ g₂ K) :
+  sSup (TIN.Operational.ratesFor c g₁ g₂) = c.rate
+'TIN.KernelCapacity.capacity_eq_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.KernelLP.feasible_iff.{u_1} {c : ℝ} {L : Fin 2 → Type u_1} [(i : Fin 2) → Fintype (L i)]
+  (P : TIN.KernelLP.Family c L) (w : (i : Fin 2) → L i → ℝ) (hc : c ∈ Set.Ico 0 1) :
+  TIN.CapacityTail.Feasible (TIN.KernelLP.kernels P) w ↔
+    (∀ (i : Fin 2) (l : L i), 0 ≤ w i l) ∧ (∀ (i : Fin 2), ∑ l, w i l = 1) ∧ TIN.KernelLP.Checks P w ⋯
+'TIN.KernelLP.feasible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.KernelEndpoint.no_improvement.{u_1, u_2} {u : ℝ} {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} {L : Type u_1}
+  {J : Type u_2} [Fintype L] [Fintype J] (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂) (hs : c.P₂ = c.P₁)
+  (hq : c.q₂ = c.q₁) (hP : 0 < c.P₁) (hQ : 0 < c.q₁) (hout : ¬TIN.Coordinates.Test c.q₁ c.q₂ c.P₁ c.P₂) (hu : u < 1)
+  (hp : TIN.Scaling.fraction (c.q₁ * c.P₁) ∈ Set.Icc 0 u) (A B : L → TIN.MeasureTails.Kernel u) (a b : J → ℝ)
+  (hv : ∀ (j : J), TIN.KernelEndpoint.Valid c g₁ g₂ (a j) (b j)) :
+  TIN.KernelEndpoint.possible (TIN.KernelEndpoint.extend hp A fun j => a j - 1)
+      (TIN.KernelEndpoint.extend hp B fun j => -b j) ↔
+    TIN.KernelEndpoint.possible A B
+'TIN.KernelEndpoint.no_improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.KernelEndpoint.weighted_embedding {u : ℝ} {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} (hg₁ : g₁ ^ 2 = c.q₁)
+  (hg₂ : g₂ ^ 2 = c.q₂) (hP : 0 < c.P₁) (hQ : 0 < c.P₂) (hu : u < 1)
+  (h₁ : TIN.Scaling.fraction (c.q₁ * c.P₁) ∈ Set.Icc 0 u) (h₂ : TIN.Scaling.fraction (c.q₂ * c.P₂) ∈ Set.Icc 0 u)
+  (hw : TIN.Weighted.W c (TIN.PhysicalCode.Full c g₁ g₂)) :
+  ∃ a₁ a₂ b₁ b₂,
+    (TIN.CapacityTail.Feasible (TIN.KernelEndpoint.endpoint h₁ h₂ a₁ a₂ b₁ b₂) fun x x_1 => 1) ∧
+      TIN.KernelCapacity.FiniteRows c g₁ g₂ (TIN.KernelEndpoint.endpoint h₁ h₂ a₁ a₂ b₁ b₂)
+'TIN.KernelEndpoint.weighted_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.SymmetricRows.characterization {P g g₁ g₂ : ℝ} (hP : 0 < P) (hg₁ : g₁ ^ 2 = g ^ 2) (hg₂ : g₂ ^ 2 = g ^ 2) :
+  have c := TIN.Symmetric.channel g P hP;
+  (TIN.Weighted.W c (TIN.PhysicalCode.Full c g₁ g₂) ↔ TIN.Logarithmic.logarithmic P g) ∧
+    (TIN.Weighted.W c (TIN.DiagonalSufficiency.Diagonal c g₁ g₂) ↔ TIN.Logarithmic.logarithmic P g)
+'TIN.SymmetricRows.characterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.DimensionWeights.theorem_three {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂)
+  (hp : 0 < c.P₁) (hq : 0 < c.P₂) (h₁ : 0 < c.q₁) (h₂ : 0 < c.q₂)
+  (ho : TIN.Coordinates.signalFraction c.P₂ c.q₁ c.P₁ ≤ TIN.Coordinates.signalFraction c.P₁ c.q₂ c.P₂) :
+  have pass :=
+    TIN.Weights.closedTest (TIN.Coordinates.signalFraction c.P₁ c.q₂ c.P₂)
+      (TIN.Coordinates.signalFraction c.P₂ c.q₁ c.P₁) (TIN.Coordinates.gainRatio c.q₁ c.q₂ c.P₁ c.P₂)
+      (TIN.Coordinates.gainRatio c.q₂ c.q₁ c.P₂ c.P₁);
+  (TIN.DimensionWeights.ByLength c (TIN.PhysicalCode.Full c g₁ g₂) ↔ pass) ∧
+    (TIN.DimensionWeights.ByLength c (TIN.DiagonalSufficiency.Diagonal c g₁ g₂) ↔ pass)
+'TIN.DimensionWeights.theorem_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Operational.achieves_tin {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂)
+  (hp : 0 < c.P₁) (hq : 0 < c.P₂) : c.rate ≤ sSup (TIN.Operational.ratesFor c g₁ g₂)
+'TIN.Operational.achieves_tin' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Operational.outside_disk {u v : ℝ} (a b : Bool) (hu : 0 ≤ u) (hv : 0 ≤ v) (hout : 1 < u ^ 2 + v ^ 2) :
+  TIN.Regions.SomeChannel (fun q t P Q => TIN.TimeDivision.tinRate q t P Q < TIN.Operational.sumCapacity a b q t P Q) u
+    v
+'TIN.Operational.outside_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Operational.exclusion {u v : ℝ} (a b : Bool) (hu : 0 ≤ u) (hv : 0 ≤ v) (hout : ¬TIN.Regions.Possible u v) :
+  TIN.Regions.Every (fun q t P Q => TIN.TimeDivision.tinRate q t P Q < TIN.Operational.sumCapacity a b q t P Q) u v
+'TIN.Operational.exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Operational.gaussian_necessary (a b : Bool) (g : ℝ) :
+  TIN.Symmetric.optimalPowers (TIN.Operational.sumCapacity a b) g ⊆ TIN.Threshold.gaussianPowers g
+'TIN.Operational.gaussian_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.BlockCoding.pair {n : ℕ} {P Q g₁ g₂ ε : ℝ} {μ ν : MeasureTheory.Measure (TIN.PhysicalCode.Space n)}
+  [MeasureTheory.IsProbabilityMeasure μ] [MeasureTheory.IsProbabilityMeasure ν] {R₁ R₂ : ℝ} (hn : 0 < n)
+  (hμ : MeasureTheory.Integrable (fun x => ‖x‖ ^ 2) μ) (hν : MeasureTheory.Integrable (fun x => ‖x‖ ^ 2) ν)
+  (hP : ∫ (x : TIN.PhysicalCode.Space n), ‖x‖ ^ 2 ∂μ < ↑n * P)
+  (hQ : ∫ (x : TIN.PhysicalCode.Space n), ‖x‖ ^ 2 ∂ν < ↑n * Q) (h₁ : R₁ < TIN.BlockCoding.information μ ν g₂)
+  (h₂ : R₂ < TIN.BlockCoding.information ν μ g₁) (he : 0 < ε) : TIN.BlockCoding.Pair n g₁ g₂ R₁ R₂ P Q ε
+'TIN.BlockCoding.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.BlockCoding.boundary_rate {n : ℕ} {g₁ g₂ R : ℝ} {c : TIN.Deficits.Channel}
+  {μ ν : MeasureTheory.Measure (TIN.PhysicalCode.Space n)} [MeasureTheory.IsProbabilityMeasure μ]
+  [MeasureTheory.IsProbabilityMeasure ν] (hp : 0 < c.P₁) (hq : 0 < c.P₂) (hn : 0 < n)
+  (hμ : MeasureTheory.Integrable (fun x => ‖x‖ ^ 2) μ) (hν : MeasureTheory.Integrable (fun x => ‖x‖ ^ 2) ν)
+  (hP : ∫ (x : TIN.PhysicalCode.Space n), ‖x‖ ^ 2 ∂μ ≤ ↑n * c.P₁)
+  (hQ : ∫ (x : TIN.PhysicalCode.Space n), ‖x‖ ^ 2 ∂ν ≤ ↑n * c.P₂) (hR : 0 ≤ R)
+  (hr : R ≤ (TIN.EntropyKL.channelBlock μ ν g₁ g₂).sumI / ↑n) :
+  R ∈ TIN.Encoding.rates (TIN.PhysicalCode.experiment c g₁ g₂) c.P₁ c.P₂
+'TIN.BlockCoding.boundary_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.BlockCoding.full_bound {n : ℕ} {g₁ g₂ : ℝ} {c : TIN.Deficits.Channel} {e : TIN.Deficits.Block} {C : ℝ}
+  (hp : 0 < c.P₁) (hq : 0 < c.P₂) (hn : 0 < n) (hf : TIN.PhysicalCode.Full c g₁ g₂ n e)
+  (hc : IsLUB (TIN.Encoding.rates (TIN.PhysicalCode.experiment c g₁ g₂) c.P₁ c.P₂) C) : e.sumI ≤ ↑n * C
+'TIN.BlockCoding.full_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.BlockCoding.full_rate {n : ℕ} {g₁ g₂ R : ℝ} {c : TIN.Deficits.Channel} {e : TIN.Deficits.Block} (hp : 0 < c.P₁)
+  (hq : 0 < c.P₂) (hn : 0 < n) (hf : TIN.PhysicalCode.Full c g₁ g₂ n e) (hR : 0 ≤ R) (hr : R ≤ e.sumI / ↑n) :
+  R ∈ TIN.Encoding.rates (TIN.PhysicalCode.experiment c g₁ g₂) c.P₁ c.P₂
+'TIN.BlockCoding.full_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.ThresholdInterval.optimal_iff_upper {P : ℝ} (a b : Bool) (g : ℝ) (hP : 0 < P) :
+  P ∈ TIN.Symmetric.optimalPowers (TIN.Operational.sumCapacity a b) g ↔
+    TIN.ThresholdInterval.Upper g (TIN.Operational.gain a (g ^ 2)) (TIN.Operational.gain b (g ^ 2)) P hP
+'TIN.ThresholdInterval.optimal_iff_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.ThresholdInterval.interval {g : ℝ} (a b : Bool) (hg : 0 < g) :
+  TIN.Symmetric.optimalPowers (TIN.Operational.sumCapacity a b) g =
+    Set.Ioc 0 (TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g)
+'TIN.ThresholdInterval.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.ThresholdInterval.attained {a b : Bool} {g : ℝ} (h : 0 < TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g) :
+  IsGreatest (TIN.Symmetric.optimalPowers (TIN.Operational.sumCapacity a b) g)
+    (TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g)
+'TIN.ThresholdInterval.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.ThresholdInterval.strict_above {a b : Bool} {g P : ℝ} (hg : 0 < g) (hP : 0 < P)
+  (hlt : TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g < P) :
+  Real.log (1 + P / TIN.Logarithmic.B P (g ^ 2)) < TIN.Symmetric.capacity (TIN.Operational.sumCapacity a b) g P
+'TIN.ThresholdInterval.strict_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.TwoGap.thresholds {g : ℝ} (a b : Bool) (hg : 0 < g) (hg' : g < 1 / √2) :
+  TIN.Asymptotic.P_W g ≤ TIN.Cost.P_two g ∧
+    TIN.Cost.P_two g ≤ TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g ∧
+      TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g ≤ TIN.Threshold.P_G g ∧
+        TIN.Cost.P_two g < TIN.Threshold.P_G g
+'TIN.TwoGap.thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.TwoGap.strict {g : ℝ} (hg : 0 < g) (hg' : g < 1 / √2) : TIN.Cost.P_two g < TIN.Threshold.P_G g
+'TIN.TwoGap.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.TwoGainCompact.greatest {P : ℝ} (hP : 0 < P) : IsGreatest (TIN.TwoGainCompact.gains P) (TIN.TwoGainCompact.gTwo P)
+'TIN.TwoGainCompact.greatest' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.TwoCompact.attained {g : ℝ} (hg : 0 < g) (hne : (TIN.Cost.powers g).Nonempty) : TIN.Cost.P_two g ∈ TIN.Cost.powers g
+'TIN.TwoCompact.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Cost.uniform_expansion : TIN.Cost.UniformExpansion
+'TIN.Cost.uniform_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Cost.localized : TIN.Cost.Localized
+'TIN.Cost.localized' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Cost.two_level_expansion :
+  Filter.Tendsto (fun g => (g ^ 3 * TIN.Cost.P_two g - TIN.Cost.center g) / TIN.Cost.h g) (nhdsWithin 0 (Set.Ioi 0))
+    (nhds (-Real.exp (-1 / 4)))
+'TIN.Cost.two_level_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Cost.power_advantage :
+  Filter.Tendsto (fun g => g ^ 2 * (TIN.Cost.P_two g - TIN.Asymptotic.P_W g)) (nhdsWithin 0 (Set.Ioi 0)) (nhds (1 / 2))
+'TIN.Cost.power_advantage' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Cost.parameters_near_optimum (P s L : ℝ → ℝ)
+  (hf : ∀ᶠ (g : ℝ) in nhdsWithin 0 (Set.Ioi 0), TIN.Cost.Feasible g (P g) (s g) (L g))
+  (hgap :
+    Filter.Tendsto (fun g => g ^ 3 * (TIN.Cost.P_two g - P g) / TIN.Cost.h g) (nhdsWithin 0 (Set.Ioi 0)) (nhds 0)) :
+  Filter.Tendsto (fun g => s g * √(g * TIN.Cost.Λ g)) (nhdsWithin 0 (Set.Ioi 0)) (nhds (Real.exp (1 / 4))) ∧
+    Filter.Tendsto (fun g => L g / TIN.Cost.h g) (nhdsWithin 0 (Set.Ioi 0)) (nhds (Real.exp (-3 / 4)))
+'TIN.Cost.parameters_near_optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Refinement.gaussian_expansion :
+  (fun g => g ^ 3 * TIN.Threshold.P_G g - (TIN.Refinement.C - 5 * g / 2)) =O[nhdsWithin 0 (Set.Ioi 0)] fun g => g ^ 2
+'TIN.Refinement.gaussian_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Refinement.logarithmic_expansion :
+  (fun g =>
+      g ^ 3 * TIN.Asymptotic.P_W g - (TIN.Refinement.C - g * (TIN.Refinement.Λ g + 2))) =O[nhdsWithin 0 (Set.Ioi 0)]
+    fun g => g ^ 2 * TIN.Refinement.Λ g ^ 2
+'TIN.Refinement.logarithmic_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Refinement.gap_expansion :
+  (fun g =>
+      g ^ 2 * (TIN.Threshold.P_G g - TIN.Asymptotic.P_W g) - (TIN.Refinement.Λ g - 1 / 2)) =O[nhdsWithin 0 (Set.Ioi 0)]
+    fun g => g * TIN.Refinement.Λ g ^ 2
+'TIN.Refinement.gap_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.SharpBracket.bracket {c : ℝ} (hc : 0 < c) (he : TIN.Crossover.criterion c = 0) :
+  (0.4177404 < √(TIN.Crossover.tLog c / (1 + c)) ∧ √(TIN.Crossover.tLog c / (1 + c)) < 0.4177405) ∧
+    6.55527 < c / (TIN.Crossover.tLog c / (1 + c)) ∧ c / (TIN.Crossover.tLog c / (1 + c)) < 6.55528
+'TIN.SharpBracket.bracket' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.FixedPower.thresholds {P : ℝ} (hP : 0 < P) :
+  ∃ gW gG,
+    0 < gW ∧
+      gW < gG ∧
+        gG < 1 / √2 ∧
+          TIN.FixedPower.Crossing (fun g => TIN.Logarithmic.F P (g ^ 2)) gW ∧
+            TIN.FixedPower.Crossing (fun g => TIN.Gaussian.J P (g ^ 2)) gG ∧
+              (∀ (g : ℝ), 0 ≤ g → (TIN.Logarithmic.logarithmic P g ↔ g ≤ gW)) ∧
+                ∀ (g : ℝ), 0 ≤ g → (0 ≤ TIN.Gaussian.J P (g ^ 2) ↔ g ≤ gG)
+'TIN.FixedPower.thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.TableOld.six_decimals :
+  TIN.TableOld.Displayed 1 0.545121 0.569840 ∧
+    TIN.TableOld.Displayed 10 0.334117 0.361788 ∧
+      TIN.TableOld.Displayed 100 0.174623 0.192702 ∧
+        TIN.TableOld.Displayed 1000 85351e-6 95044e-6 ∧ TIN.TableOld.Displayed 10000 40546e-6 45343e-6
+'TIN.TableOld.six_decimals' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.TableGaussian.roundings :
+  TIN.TableGaussian.Entry 1 601799 ∧
+    TIN.TableGaussian.Entry 10 404201 ∧
+      TIN.TableGaussian.Entry 100 222176 ∧ TIN.TableGaussian.Entry 1000 111100 ∧ TIN.TableGaussian.Entry 10000 53315
+'TIN.TableGaussian.roundings' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.TableLogarithmic.roundings :
+  TIN.TableLogarithmic.Entry 1 581035 ∧
+    TIN.TableLogarithmic.Entry 10 380067 ∧
+      TIN.TableLogarithmic.Entry 100 209350 ∧
+        TIN.TableLogarithmic.Entry 1000 106329 ∧ TIN.TableLogarithmic.Entry 10000 51829
+'TIN.TableLogarithmic.roundings' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.TableWitness.gains (a b : Bool) :
+  1 ∈ TIN.Symmetric.optimalPowers (TIN.Operational.sumCapacity a b) 0.581300 ∧
+    10 ∈ TIN.Symmetric.optimalPowers (TIN.Operational.sumCapacity a b) 0.382100 ∧
+      100 ∈ TIN.Symmetric.optimalPowers (TIN.Operational.sumCapacity a b) 0.209700 ∧
+        1000 ∈ TIN.Symmetric.optimalPowers (TIN.Operational.sumCapacity a b) 0.106550 ∧
+          10000 ∈ TIN.Symmetric.optimalPowers (TIN.Operational.sumCapacity a b) 51920e-6
+'TIN.TableWitness.gains' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.TableWitness.logarithmic_margins :
+  TIN.Asymptotic.F 1 (0.581300 ^ 2) < 0 ∧
+    TIN.Asymptotic.F 10 (0.382100 ^ 2) < 0 ∧
+      TIN.Asymptotic.F 100 (0.209700 ^ 2) < 0 ∧
+        TIN.Asymptotic.F 1000 (0.106550 ^ 2) < 0 ∧ TIN.Asymptotic.F 10000 (51920e-6 ^ 2) < 0
+'TIN.TableWitness.logarithmic_margins' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.TableWitness.supplement : TIN.TableWitness.Explicit 1230 0.1
+'TIN.TableWitness.supplement' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.FiniteCost.measure_minimum.{u_1, u_2} {ι : Type u_1} {E : Type u_2} [Fintype ι] [NormedAddCommGroup E]
+  [InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] {α : ι → ℝ} {k : ℝ}
+  (hα : ∀ (i : ι), 0 < α i) (hs : ∑ i, α i = 1) {a R t : ℝ} (ha : 0 < a) (hk : 0 < k) (hR : 0 < R) (ht : 0 < t)
+  (x : ι → E) :
+  have W := (1 + k) / (1 / R + k / t);
+  have ω := k / (1 + k);
+  ∃ p,
+    have u := fun i => TIN.FiniteCost.law W (TIN.Stationary.density α x ω p i);
+    (∀ (q : TIN.Coercive.Params ι E), TIN.Coercive.objective α x W ω p ≤ TIN.Coercive.objective α x W ω q) ∧
+      TIN.FiniteCost.Admissible x u ∧
+        TIN.FiniteCost.measureCost α x a k R t u ≠ ⊤ ∧
+          (TIN.FiniteCost.measureCost α x a k R t u).toReal =
+              a *
+                ∑ i,
+                  α i *
+                    (k * p.1 i - TIN.FiniteCost.logRatio E W R - k * TIN.FiniteCost.logRatio E W t -
+                      k * (1 / (2 * t)) * ‖x i‖ ^ 2) ∧
+            ∀ (Q : ι → MeasureTheory.Measure E),
+              TIN.FiniteCost.Admissible x Q →
+                TIN.FiniteCost.measureCost α x a k R t u ≤ TIN.FiniteCost.measureCost α x a k R t Q
+'TIN.FiniteCost.measure_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Generator.poincare.{u_1, u_2} {E : Type u_1} {J : Type u_2} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  [MeasurableSpace E] [BorelSpace E] [FiniteDimensional ℝ E] {μ : MeasureTheory.Measure E} [μ.IsAddHaarMeasure]
+  [Fintype J] {V f : E → ℝ} (hV : ContDiff ℝ (↑⊤) V) (hf : ContDiff ℝ (↑⊤) f) (e : OrthonormalBasis J ℝ E) {v : ℝ}
+  (hv : 0 < v) (hc : ∀ (x z : E), ‖z‖ ^ 2 / v ≤ ((fderiv ℝ (fderiv ℝ V) x) z) z)
+  (hφ : MeasureTheory.Integrable (fun x => f x * f x * Real.exp (-V x)) μ)
+  (hd :
+    ∀ (i : J), MeasureTheory.Integrable (fun x => TIN.Score.pd (e i) f x * TIN.Score.pd (e i) f x * Real.exp (-V x)) μ)
+  (hmean : ∫ (x : E), f x * Real.exp (-V x) ∂μ = 0) :
+  TIN.Score.pair μ V f f ≤ v * ∑ i, TIN.Score.pair μ V (TIN.Score.pd (e i) f) (TIN.Score.pd (e i) f)
+'TIN.Generator.poincare' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.ActualScores.scores.{u_1, u_2, u_3} {E : Type u_1} {ι : Type u_2} {J : Type u_3} [NormedAddCommGroup E]
+  [InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] [Fintype ι] [Fintype J] {α : J → ℝ}
+  {x : J → E} {p : TIN.Coercive.Params J E} (B : OrthonormalBasis ι ℝ E) (hα : ∀ (j : J), 0 < α j) (ha : ∑ j, α j = 1)
+  {m t k : ℝ} (hm : 0 < m) (ht : 0 < t) (hk : 0 < k)
+  (hp :
+    ∀ (z : TIN.Coercive.Params J E),
+      TIN.Coercive.objective α x (TIN.Sharp.v0 m t k) (k / (1 + k)) p ≤
+        TIN.Coercive.objective α x (TIN.Sharp.v0 m t k) (k / (1 + k)) z) :
+  have W := TIN.Sharp.v0 m t k;
+  have r := TIN.Stationary.density α x (k / (1 + k)) p;
+  have b := fun j i => k * inner ℝ (p.2 j) (B i) - k * inner ℝ (x j) (B i) / t;
+  have g := fun j i => TIN.ScoreStationary.rel W t (x j) (B i) (r j);
+  TIN.Heat.Scores m t k (TIN.ScoreEnergy.meanEnergy α b) (TIN.ScoreEnergy.G (TIN.KernelDPI.white E W) α r g)
+    (TIN.Variational.kl (TIN.KernelDPI.white E W) (TIN.Variational.mix α r)
+      (TIN.Stationary.outRef W (m + t) (TIN.FiniteCost.logRatio E W (m + t))))
+    (∑ j,
+      α j *
+        TIN.Variational.kl (TIN.KernelDPI.white E W) (r j)
+          (TIN.Stationary.condRef x W t (TIN.FiniteCost.logRatio E W t) j))
+'TIN.ActualScores.scores' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.HeatAnalytic.flows.{u_1, u_2, u_3} {ι : Type u_1} {E : Type u_2} {J : Type u_3} [Fintype ι] [NormedAddCommGroup E]
+  [InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] (B : OrthonormalBasis ι ℝ E)
+  {w : ℝ} [Fintype J] {α : J → ℝ} {x : J → E} {ω : ℝ} {p : TIN.Coercive.Params J E} (hw : 0 < w)
+  (hα : ∀ (j : J), 0 < α j) (ha : ∑ j, α j = 1) (hω : 0 < ω) (hω₁ : ω ≤ 1)
+  (hp : ∀ (z : TIN.Coercive.Params J E), TIN.Coercive.objective α x w ω p ≤ TIN.Coercive.objective α x w ω z) {R t : ℝ}
+  (hR : 0 < R) (ht : 0 < t) :
+  have r := TIN.Stationary.density α x ω p;
+  have u := TIN.Variational.mix α r;
+  TIN.Heat.Flow R
+      (TIN.Variational.kl (TIN.KernelDPI.white E w) u (TIN.Stationary.outRef w R (TIN.FiniteCost.logRatio E w R)))
+      (TIN.HeatFlow.predictedNorm B (TIN.HeatFlow.output w α x ω p) (TIN.HeatFlow.densityGradient B w u) R 0) ∧
+    TIN.Heat.Flow t
+      (∑ j,
+        α j *
+          TIN.Variational.kl (TIN.KernelDPI.white E w) (r j)
+            (TIN.Stationary.condRef x w t (TIN.FiniteCost.logRatio E w t) j))
+      fun s =>
+      ∑ j,
+        α j *
+          TIN.HeatFlow.predictedNorm B (TIN.HeatFlow.row w α x ω p j) (TIN.HeatFlow.densityGradient B w (r j)) t (x j) s
+'TIN.HeatAnalytic.flows' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.FiniteEnvelope.envelope_realized.{u_1, u_2} {ι : Type u_1} {E : Type u_2} [Fintype ι] [NormedAddCommGroup E]
+  [InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] {α : ι → ℝ} {x : ι → E} {m τ a : ℝ}
+  {U : ι → MeasureTheory.Measure E} (hα : ∀ (i : ι), 0 < α i) (hs : ∑ i, α i = 1) (hx : Function.Injective x)
+  (hm : 0 < m) (hτ : 0 < τ) (hτ1 : τ < 1) (ha : 1 ≤ a) (hU : TIN.FiniteCost.Admissible x U)
+  (ho : TIN.EnvelopeCost.out α U (m + τ) ≠ ⊤) (hn : TIN.EnvelopeCost.noise α x U τ ≠ ⊤)
+  (hl : TIN.FiniteEnvelope.Local α x m τ a) :
+  TIN.Comparison.EnvelopeRealized ⟨(TIN.FiniteKernel.prior α x).conv (ProbabilityTheory.stdGaussian E), ⋯⟩
+    (TIN.FiniteKernel.G E (1 + m)) m τ a (TIN.EnvelopeCost.out α U (m + τ)).toReal
+    (TIN.EnvelopeCost.noise α x U τ).toReal
+'TIN.FiniteEnvelope.envelope_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.ScoreReceiver.envelopes : TIN.EnvelopeReceiver.Envelopes
+'TIN.ScoreReceiver.envelopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.ScoreReceiver.full_facts {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂) (n : ℕ)
+  (e : TIN.Deficits.Block) (hn : 0 < n) (he : TIN.PhysicalCode.Full c g₁ g₂ n e) : TIN.Chord.BlockFacts c n e
+'TIN.ScoreReceiver.full_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.PartitionKL.physical_cost_le.{u_4, u_5} {E : Type u_4} {Ω : Type u_5} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  [FiniteDimensional ℝ E] [mE : MeasurableSpace E] [BorelSpace E] [StandardBorelSpace E] [MeasurableSpace Ω]
+  {M : MeasureTheory.Measure Ω} [MeasureTheory.IsFiniteMeasure M] {X Y A : Ω → E} {v : ℝ} (hv : 0 < v)
+  (hX : Measurable X) (hiX : MeasureTheory.MemLp X 2 M) (hiY : MeasureTheory.MemLp Y 2 M)
+  (hm : M[Y | MeasurableSpace.comap X mE] =ᵐ[M] X) (hA : Measurable A) (hδ : MeasureTheory.MemLp (A - X) 2 M)
+  (hf : TIN.PartitionKL.cost M X Y v ≠ ⊤) :
+  TIN.PartitionKL.cost M A Y v ≠ ⊤ ∧
+    (TIN.PartitionKL.cost M A Y v).toReal ≤
+      (TIN.PartitionKL.cost M X Y v).toReal + (∫ (w : Ω), ‖A w - X w‖ ^ 2 ∂M) / (2 * v)
+'TIN.PartitionKL.physical_cost_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.DeterministicKL.necessary {n : ℕ} {m t k a : ℝ} (hn : 0 < n) (hm : 0 < m) (ht : 0 < t) (hk : 0 < k) (ha : 0 ≤ a)
+  (h : TIN.DeterministicKL.Universal n m t k a) : TIN.Sharp.scalarTest m t k a
+'TIN.DeterministicKL.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.MatrixBoxes.finite_path.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} [Fintype ι] [Fintype κ] {n : ℕ} {p : ι → ℝ}
+  {q : κ → ℝ} {P Q : ℝ} [Nonempty ι] [Nonempty κ] {q₀ r g : ℝ} (hp : ∀ (i : ι), 0 < p i) (h1 : ∑ i, p i = 1)
+  (hq : ∀ (j : κ), 0 < q j) (h2 : ∑ j, q j = 1) (x : ι → TIN.PhysicalCode.Space n) (y : κ → TIN.PhysicalCode.Space n)
+  (hn : 0 < n) (hP : 0 < P) (hr₁ : 0 < q₀) (hQ : 0 < Q) (hr : 0 < r) (hgain : g ^ 2 = r)
+  (hx : TIN.EntropyKL.Centered (TIN.MatrixKL.law p x) P) (hy : TIN.EntropyKL.Centered (TIN.MatrixKL.law q y) Q)
+  (z : ℕ → TIN.PathIntegral.Vertex) (N : ℕ)
+  (hz : ∀ k ≤ N, TIN.PathIntegral.Admissible (1 / TIN.Scaling.fraction (q₀ * P)) (z k))
+  (ha : ∀ k < N, (z k).a < (z (k + 1)).a) (hb : (z 0).b = 0) (ht1 : 0 < (z N).a)
+  (ht2 : (z N).a ≤ 1 / (TIN.Scaling.fraction (q₀ * P) + TIN.Scaling.rho P q₀ Q r))
+  (htc : (z N).c = TIN.Scaling.rho P q₀ Q r * (z N).a) (htb : (z N).b = √((z N).a * (z N).c)) :
+  ∃ F G,
+    (∀ η ∈ Set.Ico 0 1, F.D η = TIN.ScalarNormalize.value (TIN.MatrixKL.law p x) P η) ∧
+      (∀ η ∈ Set.Ico 0 1, G.D η = TIN.ScalarNormalize.value (TIN.MatrixKL.law q y) Q η) ∧
+        have f := F.normalized (TIN.Scaling.fraction (q₀ * P));
+        have l := G.normalized (TIN.Scaling.fraction (r * Q));
+        f (z 0).a + l (z 0).c +
+            ∑ k ∈ Finset.range N,
+              TIN.PathIntegral.cost (TIN.PathIntegral.profile f) (TIN.PathIntegral.profile l) (z k) (z (k + 1)) ≤
+          TIN.EntropyKL.entropy (ProbabilityTheory.stdGaussian (TIN.PhysicalCode.Space n)) -
+            TIN.Deficits.h n
+              (TIN.EntropyKL.entropy ((TIN.MatrixKL.law p x).conv (TIN.KernelDPI.noisy g (TIN.MatrixKL.law q y))))
+              (P + (1 + r * Q))
+'TIN.MatrixBoxes.finite_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.MatrixBoxes.capacity_one {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂)
+  (hb : TIN.Scaling.Box 1 0.5813 c.P₁ c.P₂ c.q₁ c.q₂) : sSup (TIN.Operational.ratesFor c g₁ g₂) = c.rate
+'TIN.MatrixBoxes.capacity_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.MatrixBoxes.capacity_ten {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂)
+  (hb : TIN.Scaling.Box 10 0.3821 c.P₁ c.P₂ c.q₁ c.q₂) : sSup (TIN.Operational.ratesFor c g₁ g₂) = c.rate
+'TIN.MatrixBoxes.capacity_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.FullQuantize.exists_family.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  [FiniteDimensional ℝ E] [mE : MeasurableSpace E] [BorelSpace E] {μ : MeasureTheory.Measure E} {P : ℝ}
+  [MeasureTheory.IsProbabilityMeasure μ] (h : TIN.EntropyKL.Centered μ P) : Nonempty (TIN.FullQuantize.Family μ P)
+'TIN.FullQuantize.exists_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.SmoothContinuity.entropy_tendsto.{u_1, u_2, u_3} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] {ι : Type u_2} {L : Filter ι} {Ω : Type u_3}
+  [MeasurableSpace Ω] {ρ : MeasureTheory.Measure Ω} {A : ι → Ω → E} {X : Ω → E} [MeasureTheory.IsProbabilityMeasure ρ]
+  [L.IsCountablyGenerated] [L.NeBot] (ha : ∀ (i : ι), Measurable (A i)) (hx : Measurable X)
+  (hA : ∀ (i : ι), MeasureTheory.MemLp (A i) 2 ρ) (hX : MeasureTheory.MemLp X 2 ρ)
+  (hm : Filter.Tendsto (fun i => ∫ (x : Ω), ‖A i x - X x‖ ^ 2 ∂ρ) L (nhds 0)) :
+  Filter.Tendsto
+    (fun i => TIN.EntropyKL.entropy ((MeasureTheory.Measure.map (A i) ρ).conv (ProbabilityTheory.stdGaussian E))) L
+    (nhds (TIN.EntropyKL.entropy ((MeasureTheory.Measure.map X ρ).conv (ProbabilityTheory.stdGaussian E))))
+'TIN.SmoothContinuity.entropy_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.GeneralCurve.curve_exists {n : ℕ} {P : ℝ} {μ : MeasureTheory.Measure (EuclideanSpace ℝ (Fin n))}
+  [MeasureTheory.IsProbabilityMeasure μ] (hn : 0 < n) (hP : 0 < P) (hx : TIN.EntropyKL.Centered μ P) :
+  ∃ F, F.D = TIN.ScalarNormalize.value μ P
+'TIN.GeneralCurve.curve_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.ZeroCurve.at_zero {n : ℕ} {P : ℝ} {μ : MeasureTheory.Measure (EuclideanSpace ℝ (Fin n))}
+  [MeasureTheory.IsProbabilityMeasure μ] (hn : 0 < n) (hP : 0 < P) (hx : TIN.EntropyKL.Centered μ P) :
+  HasDerivWithinAt (TIN.ScalarNormalize.value μ P) 0 (Set.Ici 0) 0
+'TIN.ZeroCurve.at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.CertifiedTails.entries5813 : TIN.GridCoverage.Entries5813
+'TIN.CertifiedTails.entries5813' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.CertifiedTails.entries3821 : TIN.GridCoverage.Entries3821
+'TIN.CertifiedTails.entries3821' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.CertifiedTails.margin5813 : 38e-6 < sInf (TIN.Scaling.cornerValues TIN.Mixture.m5813.A TIN.Mixture.m5813.C)
+'TIN.CertifiedTails.margin5813' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.CertifiedTails.margin3821 : 26e-6 < sInf (TIN.Scaling.cornerValues TIN.Mixture.m3821.A TIN.Mixture.m3821.C)
+'TIN.CertifiedTails.margin3821' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.CertifiedTails.asymmetric5813 {P₁ P₂ q₁ q₂ : ℝ} (hb : TIN.Scaling.Box 1 0.5813 P₁ P₂ q₁ q₂) :
+  TIN.Scaling.Transfer TIN.Mixture.m5813 38e-6 1 0.5813 P₁ P₂ q₁ q₂
+'TIN.CertifiedTails.asymmetric5813' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.CertifiedTails.asymmetric3821 {P₁ P₂ q₁ q₂ : ℝ} (hb : TIN.Scaling.Box 10 0.3821 P₁ P₂ q₁ q₂) :
+  TIN.Scaling.Transfer TIN.Mixture.m3821 26e-6 10 0.3821 P₁ P₂ q₁ q₂
+'TIN.CertifiedTails.asymmetric3821' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.RampPure.fails5813 :
+  TIN.PurePairs.Fails 151 (fun i => (TIN.Mixture.m5813.path i).A) fun i => (TIN.Mixture.m5813.path i).C
+'TIN.RampPure.fails5813' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.RampPure.fails3821 :
+  TIN.PurePairs.Fails 167 (fun i => (TIN.Mixture.m3821.path i).A) fun i => (TIN.Mixture.m3821.path i).C
+'TIN.RampPure.fails3821' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Opening.zero_gain (a b : Bool) :
+  TIN.Symmetric.optimalPowers (TIN.Operational.sumCapacity a b) 0 = Set.Ioi 0 ∧
+    ¬BddAbove (TIN.Symmetric.optimalPowers (TIN.Operational.sumCapacity a b) 0)
+'TIN.Opening.zero_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Opening.previous_limit :
+  Filter.Tendsto (fun g => sSup (TIN.Opening.previousRegion g)) (nhdsWithin 0 (Set.Ioi 0)) (nhds 1)
+'TIN.Opening.previous_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Opening.same_pair_opposite_answers (a b : Bool) :
+  TIN.Examples.reducedPair (9 / 8) (2 / 3) = TIN.Examples.reducedPair 100 (1 / 5) ∧
+    9 / 8 ∉ TIN.Symmetric.optimalPowers (TIN.Operational.sumCapacity a b) (2 / 3) ∧
+      100 ∈ TIN.Symmetric.optimalPowers (TIN.Operational.sumCapacity a b) (1 / 5)
+'TIN.Opening.same_pair_opposite_answers' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.SingleRow.receiver_one {a b g₁ g₂ : ℝ} {c : TIN.Deficits.Channel} (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂)
+  (hp₁ : 0 < c.P₁) (hp₂ : 0 < c.P₂) (hq₁ : 0 < c.q₁) (hq₂ : 0 < c.q₂) (ha : 1 ≤ a) (hb : 0 < b) (ht : c.q₁ * c.B₁ < 1) :
+  have bound :=
+    TIN.Weights.rowBound (TIN.Coordinates.signalFraction c.P₁ c.q₂ c.P₂) (TIN.Coordinates.gainRatio c.q₁ c.q₂ c.P₁ c.P₂)
+      b;
+  ((∀ (n : ℕ) (e : TIN.Deficits.Block),
+        0 < n →
+          TIN.PhysicalCode.Full c g₁ g₂ n e →
+            a * TIN.Deficits.F₁ c n e ≤ TIN.Deficits.E₁ c n e + b * TIN.Deficits.F₂ c n e) ↔
+      a ≤ bound) ∧
+    ((∀ (n : ℕ) (e : TIN.Deficits.Block),
+        0 < n →
+          TIN.DiagonalSufficiency.Diagonal c g₁ g₂ n e →
+            a * TIN.Deficits.F₁ c n e ≤ TIN.Deficits.E₁ c n e + b * TIN.Deficits.F₂ c n e) ↔
+      a ≤ bound)
+'TIN.SingleRow.receiver_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.SingleRow.receiver_two {a b g₁ g₂ : ℝ} {c : TIN.Deficits.Channel} (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂)
+  (hp₁ : 0 < c.P₁) (hp₂ : 0 < c.P₂) (hq₁ : 0 < c.q₁) (hq₂ : 0 < c.q₂) (ha : 1 ≤ a) (hb : 0 < b) (ht : c.q₂ * c.B₂ < 1) :
+  have bound :=
+    TIN.Weights.rowBound (TIN.Coordinates.signalFraction c.P₂ c.q₁ c.P₁) (TIN.Coordinates.gainRatio c.q₂ c.q₁ c.P₂ c.P₁)
+      b;
+  ((∀ (n : ℕ) (e : TIN.Deficits.Block),
+        0 < n →
+          TIN.PhysicalCode.Full c g₁ g₂ n e →
+            a * TIN.Deficits.F₂ c n e ≤ TIN.Deficits.E₂ c n e + b * TIN.Deficits.F₁ c n e) ↔
+      a ≤ bound) ∧
+    ((∀ (n : ℕ) (e : TIN.Deficits.Block),
+        0 < n →
+          TIN.DiagonalSufficiency.Diagonal c g₁ g₂ n e →
+            a * TIN.Deficits.F₂ c n e ≤ TIN.Deficits.E₂ c n e + b * TIN.Deficits.F₁ c n e) ↔
+      a ≤ bound)
+'TIN.SingleRow.receiver_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Cost.uniform_first {cMin cMax K ε : ℝ} (hc : 0 < cMin) (_hK : 0 < K) (he : 0 < ε) :
+  ∀ᶠ (g : ℝ) in nhdsWithin 0 (Set.Ioi 0),
+    ∀ (c a b : ℝ),
+      cMin ≤ c →
+        c ≤ cMax →
+          TIN.Cost.r g ≤ a →
+            a ≤ K →
+              0 ≤ b →
+                b ≤ K →
+                  |(TIN.TwoLevels.margin (c / g) (g ^ 2) (a / TIN.Cost.r g) 1
+                            (TIN.TwoLevels.first (TIN.TwoLevels.ratio (c / g) (g ^ 2)) (b * TIN.Cost.h g)) -
+                          (1 - 2 * Real.log c - 2 * g / c * (Real.log (c / g) + 1) - TIN.Cost.h g * (b + a / c ^ 2))) /
+                        TIN.Cost.h g| <
+                    ε
+'TIN.Cost.uniform_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Cost.uniform_second {cMin cMax K ε : ℝ} (hc : 0 < cMin) (hK : 0 < K) (he : 0 < ε) :
+  ∀ᶠ (g : ℝ) in nhdsWithin 0 (Set.Ioi 0),
+    ∀ (c a b : ℝ),
+      cMin ≤ c →
+        c ≤ cMax →
+          TIN.Cost.r g ≤ a →
+            a ≤ K →
+              0 ≤ b →
+                b ≤ K →
+                  |TIN.TwoLevels.margin (c / g) (g ^ 2) (a / TIN.Cost.r g) (a / TIN.Cost.r g) (b * TIN.Cost.h g) -
+                        (1 + Real.log (a * (b + √(g / TIN.Cost.Λ g)) / c))| <
+                    ε
+'TIN.Cost.uniform_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Cost.parameters_near_optimum_sequence (g P s L : ℕ → ℝ)
+  (hg : Filter.Tendsto g Filter.atTop (nhdsWithin 0 (Set.Ioi 0)))
+  (hf : ∀ᶠ (i : ℕ) in Filter.atTop, TIN.Cost.Feasible (g i) (P i) (s i) (L i))
+  (hgap : (fun i => g i ^ 3 * (TIN.Cost.P_two (g i) - P i)) =o[Filter.atTop] fun i => TIN.Cost.h (g i)) :
+  Filter.Tendsto (fun i => s i * √(g i * TIN.Cost.Λ (g i))) Filter.atTop (nhds (Real.exp (1 / 4))) ∧
+    Filter.Tendsto (fun i => L i / TIN.Cost.h (g i)) Filter.atTop (nhds (Real.exp (-3 / 4)))
+'TIN.Cost.parameters_near_optimum_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.ProbeBounds.lower_probe :
+  TIN.Transition.Psi 1.14394 0.374133 < -(1 / 10 ^ 8) ∧ TIN.Transition.N 1.14394 0.374133 < -(1 / 10 ^ 8)
+'TIN.ProbeBounds.lower_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.ProbeBounds.upper_probe :
+  1 / 10 ^ 7 < TIN.Transition.Psi 1.14395 0.374132 ∧ 1 / 10 ^ 7 < TIN.Transition.N 1.14395 0.374132
+'TIN.ProbeBounds.upper_probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.OneEdge.chord {n : ℕ} {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ}
+  {μ ν : MeasureTheory.Measure (TIN.PhysicalCode.Space n)} [MeasureTheory.IsProbabilityMeasure μ]
+  [MeasureTheory.IsProbabilityMeasure ν] (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂) (hP : 0 < c.P₁) (hq : 0 < c.q₁)
+  (hQ : 0 < c.P₂) (hr : 0 < c.q₂) (ht₁ : c.q₁ * c.B₁ < 1) (hn : 0 < n) (hx : TIN.EntropyKL.Centered μ c.P₁)
+  (hy : TIN.EntropyKL.Centered ν c.P₂) :
+  have e := TIN.EntropyKL.channelBlock μ ν g₁ g₂;
+  have m := c.q₁ * c.P₁;
+  have t := c.q₁ * c.B₁;
+  (1 + m) / (m + t) * TIN.Deficits.F₁ c n e - t / (1 - t) * TIN.Deficits.F₂ c n e ≤ TIN.Deficits.E₁ c n e
+'TIN.OneEdge.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.TwoTails.embedding {s L₂ : ℝ} {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂)
+  (hP : 0 < c.P₁) (hq : 0 < c.q₁) (hP' : c.P₂ = c.P₁) (hq' : c.q₂ = c.q₁) (hs : 1 ≤ s)
+  (ht : c.q₁ * (c.q₁ * c.P₁ + s) < 1) (ha : TIN.TwoLevels.admissible (c.q₁ * c.P₁) c.q₁ s L₂) :
+  have m := c.q₁ * c.P₁;
+  have K := TIN.TwoTails.kernels ⋯ (TIN.TwoTails.density m c.q₁ s);
+  TIN.KernelCapacity.FiniteRows c g₁ g₂ K ∧
+    (TIN.CapacityTail.Feasible K fun x x_1 => 1) ∧ ∀ (r : Fin 2), ∀ t ∈ Set.Ioo 0 1, ∑ i, ∑ l, (K i l r).tail t = 0
+'TIN.TwoTails.embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.DeficitIdentity.proposition4 {n : ℕ} {P Q : ℝ} {μ ν : MeasureTheory.Measure (TIN.PhysicalCode.Space n)}
+  [MeasureTheory.IsProbabilityMeasure μ] [MeasureTheory.IsProbabilityMeasure ν] {q r g : ℝ} (hn : 0 < n) (hP : 0 < P)
+  (hq : 0 < q) (hQ : 0 < Q) (hr : 0 < r) (hg : g ^ 2 = r) (hx : TIN.EntropyKL.Centered μ P)
+  (hy : TIN.EntropyKL.Centered ν Q) (z : ℕ → TIN.PathIntegral.Vertex) (N : ℕ)
+  (hz : ∀ k ≤ N, TIN.PathIntegral.Admissible (1 / TIN.Scaling.fraction (q * P)) (z k))
+  (ha : ∀ k < N, (z k).a < (z (k + 1)).a) (hb : (z 0).b = 0) (ht1 : 0 < (z N).a)
+  (ht2 : (z N).a ≤ 1 / (TIN.Scaling.fraction (q * P) + TIN.Scaling.rho P q Q r))
+  (htc : (z N).c = TIN.Scaling.rho P q Q r * (z N).a) (htb : (z N).b = √((z N).a * (z N).c)) :
+  have f := fun t => TIN.KernelCapacity.deficit μ P (TIN.Scaling.fraction (q * P) * t);
+  have j := fun t => TIN.KernelCapacity.deficit ν Q (TIN.Scaling.fraction (r * Q) * t);
+  f (z 0).a + j (z 0).c +
+      ∑ k ∈ Finset.range N,
+        TIN.PathIntegral.cost (TIN.PathIntegral.profile f) (TIN.PathIntegral.profile j) (z k) (z (k + 1)) ≤
+    TIN.EntropyKL.entropy (ProbabilityTheory.stdGaussian (TIN.PhysicalCode.Space n)) -
+      TIN.Deficits.h n (TIN.EntropyKL.entropy (μ.conv (TIN.KernelDPI.noisy g ν))) (P + (1 + r * Q))
+'TIN.DeficitIdentity.proposition4' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.DeficitIdentity.full_endpoint.{u_1, u_2} {n : ℕ} {P Q : ℝ} {ι : Type u_1} {κ : Type u_2} [Fintype ι] [Fintype κ]
+  [Nonempty ι] [Nonempty κ] {p : ι → ℝ} {w : κ → ℝ} (hp : ∀ (i : ι), 0 < p i) (h1 : ∑ i, p i = 1)
+  (hw : ∀ (j : κ), 0 < w j) (h2 : ∑ j, w j = 1) (x : ι → TIN.PhysicalCode.Space n) (y : κ → TIN.PhysicalCode.Space n)
+  {q r g : ℝ} (hP : 0 < P) (hq : 0 < q) (hQ : 0 < Q) (hr : 0 < r) (hg : g ^ 2 = r) :
+  have a := 1 / (TIN.Scaling.fraction (q * P) + TIN.Scaling.rho P q Q r);
+  have c := TIN.Scaling.rho P q Q r * a;
+  TIN.MatrixContinuity.joint !![TIN.Scaling.fraction (q * P), 0; 0, TIN.Scaling.fraction (r * Q)]
+      (TIN.MatrixDiagonal.weights p w)
+      (TIN.MatrixDiagonal.points (fun i => √(q / (1 + q * P)) • x i) fun j => (g / √(1 + r * Q)) • y j) a (√(a * c)) c =
+    TIN.EntropyKL.entropy (ProbabilityTheory.stdGaussian (TIN.PhysicalCode.Space n)) -
+      TIN.Deficits.h n
+        (TIN.EntropyKL.entropy ((TIN.MatrixKL.law p x).conv (TIN.KernelDPI.noisy g (TIN.MatrixKL.law w y))))
+        (P + (1 + g ^ 2 * Q))
+'TIN.DeficitIdentity.full_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.DeficitIdentity.regularity {n : ℕ} {P : ℝ} {μ : MeasureTheory.Measure (TIN.PhysicalCode.Space n)}
+  [MeasureTheory.IsProbabilityMeasure μ] (hn : 0 < n) (hx : TIN.EntropyKL.Centered μ P) (hP : 0 < P) :
+  TIN.KernelCapacity.slope μ P 0 = 0 ∧
+    ContinuousOn (TIN.KernelCapacity.slope μ P) (Set.Ico 0 1) ∧ MonotoneOn (TIN.KernelCapacity.slope μ P) (Set.Ico 0 1)
+'TIN.DeficitIdentity.regularity' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.FirstTransition.contact_equations {q P Q : ℝ} (hq : 0 ≤ q) (hP : 0 < P) (hQ : 0 < Q)
+  (hc : TIN.FirstTransition.CommonSupport q P Q) :
+  Q = (TIN.Gaussian.B P q * TIN.Gaussian.S P q - 1) / 2 ∧
+    2 * TIN.FirstTransition.tin q P + 2 * (Q - P) / (TIN.Gaussian.B P q * TIN.Gaussian.S P q) - Real.log (1 + 2 * Q) =
+        TIN.Gaussian.J P q ∧
+      TIN.Gaussian.J P q = 0
+'TIN.FirstTransition.contact_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.FirstTransition.identify {P Q g : ℝ} (hg : 0 < g) (hq : g ^ 2 < 1 / 2) (hP : 0 < P) (hQ : 0 < Q)
+  (hc : TIN.FirstTransition.CommonSupport (g ^ 2) P Q) : P = TIN.Threshold.P_G g
+'TIN.FirstTransition.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Expurgate.subset_peak {c : TIN.Deficits.Channel} {g₁ g₂ ε : ℝ} (hp : 0 < c.P₁) (hq : 0 < c.P₂) (he : 0 < ε) :
+  TIN.Operational.ratesFor c g₁ g₂ ⊆ TIN.Expurgate.PeakRates g₁ g₂ (c.P₁ + ε) (c.P₂ + ε)
+'TIN.Expurgate.subset_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Subcode.subcode {P Q ε g₁ g₂ : ℝ} {w : TIN.Encoding.Trial} (hP : 0 ≤ P) (hQ : 0 ≤ Q) (hε : 0 < ε)
+  (hw : TIN.PhysicalCode.Realizes g₁ g₂ w) (hb : w.Budget P Q) :
+  ∃ v,
+    TIN.PhysicalCode.Realizes g₁ g₂ v ∧
+      v.n = w.n ∧
+        TIN.Subcode.Peak v (P + ε) (Q + ε) ∧
+          v.code.error ≤ TIN.Subcode.C P Q ε * w.code.error ∧ w.code.rate - TIN.Subcode.L P Q ε / ↑w.n ≤ v.code.rate
+'TIN.Subcode.subcode' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Asymptotic.tendsto_P_W :
+  Filter.Tendsto (fun g => g ^ 3 * TIN.Asymptotic.P_W g) (nhdsWithin 0 (Set.Ioi 0)) (nhds √(Real.exp 1))
+'TIN.Asymptotic.tendsto_P_W' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.BalanceMargins.eventually_beyond {m t : ℝ} (hm : 0 < m) (ht : 0 < t) (ht1 : t < 1)
+  (hroot : TIN.Transition.Psi m t = 0) (hN : 0 < TIN.Transition.N m t) :
+  ∃ s L₂,
+    1 < s ∧
+      ∀ᶠ (r : ℝ) in nhdsWithin t (Set.Ioi t),
+        t < r ∧
+          r < 1 ∧
+            TIN.Transition.Psi m r < 0 ∧
+              TIN.BalanceMargins.q m r * (m + s) < 1 ∧
+                TIN.TwoLevels.admissible m (TIN.BalanceMargins.q m r) s L₂ ∧
+                  0 <
+                      TIN.TwoLevels.margin m (TIN.BalanceMargins.q m r) s 1
+                        (TIN.TwoLevels.first (TIN.TwoLevels.ratio m (TIN.BalanceMargins.q m r)) L₂) ∧
+                    0 < TIN.TwoLevels.margin m (TIN.BalanceMargins.q m r) s s L₂
+'TIN.BalanceMargins.eventually_beyond' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Balanced.exists_normalized {u v : ℝ} (hu : 0 < u) (hv : 0 < v) (hu' : u ^ 2 < Real.exp 1)
+  (hv' : v ^ 2 < Real.exp 1) :
+  ∃ B,
+    1 < B ∧
+      TIN.Weights.normalized (TIN.Balanced.p u B) (TIN.Balanced.p v B) (TIN.Balanced.z u B) (TIN.Balanced.z v B) 1 1
+'TIN.Balanced.exists_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Chord.all_previous_iff_disk {u₁ u₂ : ℝ} (hu₁ : 0 ≤ u₁) (hu₂ : 0 ≤ u₂) :
+  (∀ (q₁ q₂ P₁ P₂ : ℝ), TIN.TimeDivision.Compatible u₁ u₂ q₁ q₂ P₁ P₂ → TIN.Chord.previous q₁ q₂ P₁ P₂) ↔
+    u₁ ^ 2 + u₂ ^ 2 ≤ 1
+'TIN.Chord.all_previous_iff_disk' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Controls.wrong_pair :
+  TIN.PurePairs.check 151 (TIN.Controls.mislabel TIN.PurePairs.rows5813) = false ∧
+    TIN.PurePairs.check 167 (TIN.Controls.mislabel TIN.PurePairs.rows3821) = false
+'TIN.Controls.wrong_pair' depends on axioms: [propext]
+TIN.Converse.test_iff_scalar_rows {c : TIN.Deficits.Channel} (h₁ : 0 < c.P₁) (h₂ : 0 < c.P₂) :
+  TIN.Coordinates.Test c.q₁ c.q₂ c.P₁ c.P₂ ↔ ∃ a₁ a₂ b₁ b₂, TIN.Converse.ScalarRows c a₁ a₂ b₁ b₂
+'TIN.Converse.test_iff_scalar_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Coordinates.test_iff_sorted {q₁ q₂ P₁ P₂ : ℝ} (hq₁ : 0 < q₁) (hq₂ : 0 < q₂) (hP₁ : 0 < P₁) (hP₂ : 0 < P₂) :
+  TIN.Coordinates.Test q₁ q₂ P₁ P₂ ↔
+    if TIN.Coordinates.signalFraction P₂ q₁ P₁ ≤ TIN.Coordinates.signalFraction P₁ q₂ P₂ then
+      TIN.Weights.closedTest (TIN.Coordinates.signalFraction P₁ q₂ P₂) (TIN.Coordinates.signalFraction P₂ q₁ P₁)
+        (TIN.Coordinates.gainRatio q₁ q₂ P₁ P₂) (TIN.Coordinates.gainRatio q₂ q₁ P₂ P₁)
+    else
+      TIN.Weights.closedTest (TIN.Coordinates.signalFraction P₂ q₁ P₁) (TIN.Coordinates.signalFraction P₁ q₂ P₂)
+        (TIN.Coordinates.gainRatio q₂ q₁ P₂ P₁) (TIN.Coordinates.gainRatio q₁ q₂ P₁ P₂)
+'TIN.Coordinates.test_iff_sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Corner.transfer_one {g : TIN.Knots.Grid} {A C : ℝ → ℝ} {m : TIN.Scaling.Mixture 15 66} {P₁ P₂ q₁ q₂ : ℝ}
+  (hs :
+    TIN.RealKnots.Samples g A C (↑TIN.KnotData.grid) TIN.Corner.unit5813 TIN.KnotData.rows5813 TIN.KnotData.zeroA5813
+      TIN.KnotData.zeroCp5813 TIN.KnotData.zeroCm5813)
+  (hi : TIN.Corner.Interpolation g A C m) (hm : m.Bounded) (hb : TIN.Scaling.Box 1 0.5813 P₁ P₂ q₁ q₂) :
+  TIN.Scaling.Transfer m 38e-6 1 0.5813 P₁ P₂ q₁ q₂
+'TIN.Corner.transfer_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Corner.transfer_ten {g : TIN.Knots.Grid} {A C : ℝ → ℝ} {m : TIN.Scaling.Mixture 15 66} {P₁ P₂ q₁ q₂ : ℝ}
+  (hs :
+    TIN.RealKnots.Samples g A C (↑TIN.KnotData.grid) TIN.Corner.unit3821 TIN.KnotData.rows3821 TIN.KnotData.zeroA3821
+      TIN.KnotData.zeroCp3821 TIN.KnotData.zeroCm3821)
+  (hi : TIN.Corner.Interpolation g A C m) (hm : m.Bounded) (hb : TIN.Scaling.Box 10 0.3821 P₁ P₂ q₁ q₂) :
+  TIN.Scaling.Transfer m 26e-6 10 0.3821 P₁ P₂ q₁ q₂
+'TIN.Corner.transfer_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Covariance.opposite_maximizes_both.{u_1} {n : Type u_1} [LinearOrder n] {a c : n → ℝ} [Fintype n] {q : ℝ}
+  (hq : 0 ≤ q) (ha : Monotone a) (hc : Antitone c) (ha0 : ∀ (i : n), 0 ≤ a i) (hc0 : ∀ (i : n), 0 ≤ c i)
+  (σ : Equiv.Perm n) :
+  (TIN.Covariance.output q (Matrix.diagonal a) (Matrix.diagonal (c ∘ ⇑σ))).det ≤
+      (TIN.Covariance.output q (Matrix.diagonal a) (Matrix.diagonal c)).det ∧
+    (TIN.Covariance.output q (Matrix.diagonal (c ∘ ⇑σ)) (Matrix.diagonal a)).det ≤
+      (TIN.Covariance.output q (Matrix.diagonal c) (Matrix.diagonal a)).det
+'TIN.Covariance.opposite_maximizes_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Covariance.exists_commuting_max_logdet.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] {A C : Matrix n n ℝ} {q : ℝ}
+  (hq : 0 < q) (hA : A.PosSemidef) (hC : C.PosSemidef) :
+  ∃ U,
+    U * U.transpose = 1 ∧
+      A * (U * C * U.transpose) = U * C * U.transpose * A ∧
+        ∀ (V : Matrix n n ℝ),
+          V * V.transpose = 1 →
+            Real.log (TIN.Covariance.output q A (V * C * V.transpose)).det ≤
+              Real.log (TIN.Covariance.output q A (U * C * U.transpose)).det
+'TIN.Covariance.exists_commuting_max_logdet' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Deficits.weighted_capacity_bound (c : TIN.Deficits.Channel) {admissible full : ℕ → TIN.Deficits.Block → Prop}
+  (pad : TIN.Deficits.Padding c admissible full)
+  (positive :
+    ∀ (n : ℕ) (e : TIN.Deficits.Block), 0 < n → full n e → 0 ≤ TIN.Deficits.F₁ c n e ∧ 0 ≤ TIN.Deficits.F₂ c n e)
+  {a₁ a₂ b₁ b₂ : ℝ} (rows : ∀ (n : ℕ) (e : TIN.Deficits.Block), 0 < n → full n e → TIN.Deficits.Rows c n e a₁ a₂ b₁ b₂)
+  {rates : Set ℝ} {C : ℝ} (capacity : IsLUB rates C) (codes : ∀ R ∈ rates, TIN.Deficits.Supported admissible R) :
+  C ≤ c.rate
+'TIN.Deficits.weighted_capacity_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Edges.correction_isLeast {a b c : ℝ} (ha : 0 < a) :
+  IsLeast {k | 0 ≤ k ∧ TIN.Edges.PSD a b (c + k)} (TIN.Edges.K a b c)
+'TIN.Edges.correction_isLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Examples.two_level_examples_fail :
+  ¬TIN.Examples.logTest 100 (20970 / 100000) ∧
+    ¬TIN.Examples.logTest 1000 (10655 / 100000) ∧ ¬TIN.Examples.logTest 10000 (5192 / 100000)
+'TIN.Examples.two_level_examples_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Exclusion.axis_support_violation {q₁ q₂ P₁ P₂ B₁ B₂ : ℝ} (hq₁ : 0 < q₁) (hq₂ : 0 < q₂) (hP₁ : 0 < P₁) (hP₂ : 0 < P₂)
+  (hb₁ : B₁ = 1 + q₂ * P₂) (hb₂ : B₂ = 1 + q₁ * P₁) (hu₁ : Real.exp 1 ≤ q₁ * B₁ ^ 2) (hu₂ : 1 ≤ q₂ * B₂ ^ 2) :
+  have S₁ := P₁ + B₁;
+  have S₂ := P₂ + B₂;
+  have d₁ := 1 / S₁ - q₁ * P₂ / (B₂ * S₂);
+  have d₂ := 1 / S₂ - q₂ * P₁ / (B₁ * S₁);
+  ∃ Q, 0 < Q ∧ Real.log (S₁ / B₁) + Real.log (S₂ / B₂) + d₁ * (0 - P₁) + d₂ * (Q - P₂) < Real.log (1 + Q)
+'TIN.Exclusion.axis_support_violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Fano.finite_fano {M : ℕ} (d : TIN.Fano.Joint M) : (1 - d.error) * Real.log ↑M ≤ d.information + Real.log 2
+'TIN.Fano.finite_fano' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Fibres.same_projections {cap : TIN.Model.Bound} {u v : ℝ} (d : TIN.Fibres.Data cap u v) (hu : 0 ≤ u) (hv : 0 ≤ v) :
+  (TIN.Regions.Every (TIN.Fibres.Passes d) u v ↔ TIN.Regions.Every (TIN.Model.Optimal cap) u v) ∧
+    (TIN.Regions.SomeChannel (TIN.Fibres.Passes d) u v ↔ TIN.Regions.SomeChannel (TIN.Model.Optimal cap) u v)
+'TIN.Fibres.same_projections' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Gaussian.diagonal_bound_iff {P q : ℝ} (hP : 0 < P) (hq : 0 ≤ q) :
+  TIN.Gaussian.DiagonalBound P q ↔ 0 ≤ TIN.Gaussian.J P q
+'TIN.Gaussian.diagonal_bound_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.KernelDPI.axis_deficit_sum_nonneg.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] (μ ν : MeasureTheory.Measure E)
+  [MeasureTheory.IsProbabilityMeasure μ] [MeasureTheory.IsProbabilityMeasure ν] {c : ℝ} (P Q : NNReal) (hc : c ^ 2 ≤ 1)
+  (hi : InformationTheory.klDiv (μ.conv (TIN.KernelDPI.noisy c ν)) (TIN.KernelDPI.white E (↑P + (1 + c ^ 2 * ↑Q))) ≠ ⊤)
+  (hj : InformationTheory.klDiv (TIN.KernelDPI.noisy 1 ν) (TIN.KernelDPI.white E (1 + ↑Q)) ≠ ⊤) :
+  have Ei := InformationTheory.klDiv (μ.conv (TIN.KernelDPI.noisy c ν)) (TIN.KernelDPI.white E (↑P + (1 + c ^ 2 * ↑Q)));
+  have Fi := InformationTheory.klDiv (TIN.KernelDPI.noisy 0 μ) (TIN.KernelDPI.white E 1);
+  have Ej := InformationTheory.klDiv (TIN.KernelDPI.noisy 1 ν) (TIN.KernelDPI.white E (1 + ↑Q));
+  have Fj := InformationTheory.klDiv (TIN.KernelDPI.noisy c ν) (TIN.KernelDPI.white E (1 + c ^ 2 * ↑Q));
+  Ei ≠ ⊤ ∧ Fi = 0 ∧ Ej ≠ ⊤ ∧ Fj ≠ ⊤ ∧ Fj.toReal ≤ Ej.toReal ∧ 0 ≤ Ei.toReal - Fi.toReal + (Ej.toReal - Fj.toReal)
+'TIN.KernelDPI.axis_deficit_sum_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.KnotData.bounds5813 : TIN.Suffix.Bounds TIN.KnotData.margin5813 TIN.KnotData.rows5813
+'TIN.KnotData.bounds5813' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.KnotData.bounds3821 : TIN.Suffix.Bounds TIN.KnotData.margin3821 TIN.KnotData.rows3821
+'TIN.KnotData.bounds3821' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Knots.box_iff {g : TIN.Knots.Grid} {A C : ℝ → ℝ} (hA : TIN.Knots.Pieces g A A) (hC : TIN.Knots.Pieces g C C) :
+  (0 ≤ A 0 ∧ 0 ≤ A 0 + C 0 ∧ ∀ x ∈ g.knots, 0 < x → 0 ≤ A x + x * TIN.Knots.scan g C x) ↔
+    ∀ (x v : ℝ), 0 < x → x ≤ v → v ≤ 1 → 0 ≤ A x ∧ 0 ≤ v * A x + x * C v
+'TIN.Knots.box_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Gaussian.F_threshold {q : ℝ} (hq : 0 < q) (hq' : q < 1 / 2) :
+  ∃ r,
+    0 < r ∧
+      TIN.Gaussian.F r q = 0 ∧
+        (∀ (P : ℝ), 0 < P → P < r → 0 < TIN.Gaussian.F P q) ∧ ∀ (P : ℝ), r < P → TIN.Gaussian.F P q < 0
+'TIN.Gaussian.F_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Logarithmic.symmetric_specialization {P g : ℝ} (hP : 0 < P) (hg : g ≠ 0) :
+  TIN.Logarithmic.comparison (P / TIN.Logarithmic.S P (g ^ 2))
+      (g ^ 2 * TIN.Logarithmic.S P (g ^ 2) / TIN.Logarithmic.B P (g ^ 2)) ↔
+    TIN.Logarithmic.logarithmic P g
+'TIN.Logarithmic.symmetric_specialization' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.MeasureTails.nonnegative_tails.{u_1, u_2} {c : ℝ} {R : Type u_1} [Fintype R] {L : R → Type u_2}
+  [(i : R) → Fintype (L i)] (hc : c ∈ Set.Ico 0 1) (gap : R → ℝ) (f : R → ℝ → ℝ)
+  (K : (i : R) → L i → R → TIN.MeasureTails.Kernel c) (w : (i : R) → L i → ℝ)
+  (hm : ∀ (r : R), MonotoneOn (f r) (Set.Ico 0 1)) (hcont : ∀ (r : R), ContinuousOn (f r) (Set.Ico 0 1))
+  (h0 : ∀ (r : R), f r 0 = 0) (hw : ∀ (i : R) (l : L i), 0 ≤ w i l) (hs : ∀ (i : R), ∑ l, w i l = 1)
+  (hrow : ∀ (i : R) (l : L i), ∑ r, (K i l r).pair (f r) ≤ gap i)
+  (ht : ∀ (r : R), ∀ τ ∈ Set.Ioo 0 1, 0 ≤ ∑ i, ∑ l, w i l * (K i l r).tail τ) : 0 ≤ ∑ i, gap i
+'TIN.MeasureTails.nonnegative_tails' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Model.theorem_one {cap : TIN.Model.Bound} {u v : ℝ} (hu : 0 < u) (hv : 0 < v) (d : TIN.Model.Family cap u v) :
+  (TIN.Regions.Every (TIN.Model.Optimal cap) u v ↔ u ^ 2 + v ^ 2 ≤ 1) ∧
+    (TIN.Regions.SomeChannel (TIN.Model.Optimal cap) u v ↔ min u v < 1 ∨ max u v < √(Real.exp 1))
+'TIN.Model.theorem_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Model.axis {cap : TIN.Model.Bound} {u v : ℝ} (hu : 0 ≤ u) (hv : 0 ≤ v) (hz : u = 0 ∨ v = 0)
+  (d : TIN.Model.Family cap u v) :
+  (TIN.Regions.Every (TIN.Model.Optimal cap) u v ↔ max u v ≤ 1) ∧
+    (TIN.Regions.SomeChannel (TIN.Model.Optimal cap) u v ↔ max u v ≤ 1)
+'TIN.Model.axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Necessity.closed_of_diagonal {c : TIN.Deficits.Channel} {a₁ a₂ b₁ b₂ : ℝ} (h₁ : 0 < c.P₁) (h₂ : 0 < c.P₂)
+  (hq₁ : 0 < c.q₁) (hq₂ : 0 < c.q₂) (h : TIN.Necessity.DiagonalRows c a₁ a₂ b₁ b₂)
+  (hord : TIN.Coordinates.signalFraction c.P₂ c.q₁ c.P₁ ≤ TIN.Coordinates.signalFraction c.P₁ c.q₂ c.P₂) :
+  TIN.Weights.closedTest (TIN.Coordinates.signalFraction c.P₁ c.q₂ c.P₂) (TIN.Coordinates.signalFraction c.P₂ c.q₁ c.P₁)
+    (TIN.Coordinates.gainRatio c.q₁ c.q₂ c.P₁ c.P₂) (TIN.Coordinates.gainRatio c.q₂ c.q₁ c.P₂ c.P₁)
+'TIN.Necessity.closed_of_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.PathCheck.geometry5813 (p : TIN.PathData.Path) :
+  p ∈ TIN.PathData.paths5813 → TIN.PathCheck.ValidPath TIN.PathData.corner5813 p
+'TIN.PathCheck.geometry5813' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.PathCheck.geometry3821 (p : TIN.PathData.Path) :
+  p ∈ TIN.PathData.paths3821 → TIN.PathCheck.ValidPath TIN.PathData.corner3821 p
+'TIN.PathCheck.geometry3821' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Projection.test_witness {u v : ℝ} (hu : 0 < u) (hv : 0 < v) (h : min u v < 1 ∨ max u v < √(Real.exp 1)) :
+  TIN.Regions.SomeChannel TIN.Coordinates.Test u v
+'TIN.Projection.test_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Projection.excluded_improvement {u v : ℝ} (hu : 0 ≤ u) (hv : 0 ≤ v) (hn : ¬TIN.Regions.Possible u v) :
+  TIN.Regions.Every TIN.Support.Improvable u v
+'TIN.Projection.excluded_improvement' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Projection.classification {u v : ℝ} {C : TIN.Regions.Property} (hu : 0 ≤ u) (hv : 0 ≤ v)
+  (b : TIN.Projection.Bridges C u v) :
+  (TIN.Regions.Every C u v ↔ TIN.Regions.Disk u v) ∧ (TIN.Regions.SomeChannel C u v ↔ TIN.Regions.Possible u v)
+'TIN.Projection.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.PurePairs.fails5813 {A C : Fin 15 → ℝ → ℝ} (h : TIN.PurePairs.UpperBounds TIN.PurePairs.rows5813 A C) :
+  TIN.PurePairs.Fails 151 A C
+'TIN.PurePairs.fails5813' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.PurePairs.fails3821 {A C : Fin 15 → ℝ → ℝ} (h : TIN.PurePairs.UpperBounds TIN.PurePairs.rows3821 A C) :
+  TIN.PurePairs.Fails 167 A C
+'TIN.PurePairs.fails3821' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.RealKnots.mixture_inf_strict {rows : List TIN.Suffix.Row} {margin a₀ cp₀ cm₀ : ℕ} {G D : ℝ} {g : TIN.Knots.Grid}
+  {A C : ℝ → ℝ} {L N : ℕ} {m : TIN.Scaling.Mixture L N} (hG : 1 ≤ G) (hD : 0 < D) (hb : TIN.Suffix.Bounds margin rows)
+  (hz : margin < a₀ ∧ margin + cm₀ < a₀ + cp₀) (hs : TIN.RealKnots.Samples g A C G D rows a₀ cp₀ cm₀)
+  (hA : TIN.Knots.Pieces g A A) (hC : TIN.Knots.Pieces g C C)
+  (he : ∀ (t : ℝ), 0 < t → t ≤ 1 → A t = m.A t ∧ C t = m.C t) : ↑margin / D < sInf (TIN.Scaling.cornerValues m.A m.C)
+'TIN.RealKnots.mixture_inf_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Regions.diagonal {u : ℝ} (hu : 0 ≤ u) :
+  (TIN.Regions.Disk u u ↔ u ≤ 1 / √2) ∧ (TIN.Regions.Possible u u ↔ u < √(Real.exp 1))
+'TIN.Regions.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Scaling.box_transfer {δ : ℝ} {N L : ℕ} {m : TIN.Scaling.Mixture L N} {P₀ g₀ P₁ P₂ q₁ q₂ : ℝ} (hm : m.Bounded)
+  (hδ : 0 ≤ δ) (h95 : δ < sInf (TIN.Scaling.cornerValues m.A m.C)) (hg : 0 < g₀)
+  (hcorner : TIN.Scaling.fraction (P₀ * g₀ ^ 2) + g₀ ^ 2 < 1) (hb : TIN.Scaling.Box P₀ g₀ P₁ P₂ q₁ q₂) :
+  TIN.Scaling.Transfer m δ P₀ g₀ P₁ P₂ q₁ q₂
+'TIN.Scaling.box_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Sharp.deterministic_iff {m t k a : ℝ} (hm : 0 < m) (ht : 0 < t) (hk : 0 < k) {n : ℕ} (hn : 0 < n) :
+  (∀ (e d : ℝ),
+      0 ≤ e →
+        0 ≤ d →
+          a * (↑n / 2 * TIN.Sharp.h0 m + e / (2 * (1 + m))) ≤
+            (1 + k) * d + ↑n / 2 * TIN.Sharp.H m t k + e / (2 * (m + t))) ↔
+    TIN.Sharp.scalarTest m t k a
+'TIN.Sharp.deterministic_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Sharp.smooth_interpolation {m τ a k : ℝ} (hm : 0 < m) (hτ : 0 < τ) (hτ1 : τ < 1) (hk : 0 < k) (ha : 1 ≤ a)
+  (h : TIN.Sharp.scalarTest m τ k a) :
+  ∃ K,
+    (∀ t ∈ Set.Ico τ 1, 0 < K t ∧ TIN.Sharp.weight τ a t * TIN.Sharp.H m t (K t) = a * TIN.Sharp.h0 m) ∧
+      K τ ≤ k ∧
+        ContDiffOn ℝ (↑⊤) K (Set.Ico τ 1) ∧
+          ContDiffOn ℝ (↑⊤) (fun t => TIN.Sharp.weight τ a t * K t) (Set.Ico τ 1) ∧
+            ContDiffOn ℝ (↑⊤) (fun t => t + t / K t) (Set.Ico τ 1) ∧
+              StrictMonoOn K (Set.Ico τ 1) ∧
+                StrictMonoOn (fun t => TIN.Sharp.weight τ a t * K t) (Set.Ico τ 1) ∧
+                  StrictAntiOn (fun t => t + t / K t) (Set.Ico τ 1) ∧
+                    Filter.Tendsto K (nhdsWithin 1 (Set.Iio 1)) Filter.atTop ∧
+                      Filter.Tendsto (fun t => TIN.Sharp.weight τ a t * K t) (nhdsWithin 1 (Set.Iio 1)) Filter.atTop ∧
+                        Filter.Tendsto (fun t => t + t / K t) (nhdsWithin 1 (Set.Iio 1)) (nhds 1)
+'TIN.Sharp.smooth_interpolation' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Suffix.sound {grid margin : ℕ} {rows : List TIN.Suffix.Row} (hg : 0 < grid)
+  (h : TIN.Suffix.check grid margin rows = true) : TIN.Suffix.Bounds margin rows
+'TIN.Suffix.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Support.supports_iff_not_improvable {q₁ q₂ P₁ P₂ : ℝ} (hq₁ : 0 ≤ q₁) (hq₂ : 0 ≤ q₂) (h₁ : 0 < P₁) (h₂ : 0 < P₂) :
+  TIN.Support.Supports q₁ q₂ P₁ P₂ ↔ ¬TIN.Support.Improvable q₁ q₂ P₁ P₂
+'TIN.Support.supports_iff_not_improvable' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Symmetric.theorem_two {cap : TIN.Model.Bound} (d : TIN.Symmetric.Family cap) :
+  (∀ (g P : ℝ),
+      0 ≤ g →
+        0 < P →
+          TIN.Logarithmic.logarithmic P g →
+            TIN.Symmetric.capacity cap g P = Real.log (1 + P / TIN.Logarithmic.B P (g ^ 2))) ∧
+    Filter.Tendsto (fun g => g ^ 3 * TIN.Asymptotic.P_W g) (nhdsWithin 0 (Set.Ioi 0)) (nhds √(Real.exp 1)) ∧
+      Filter.Tendsto (fun g => g ^ 3 * TIN.Symmetric.P_star cap g) (nhdsWithin 0 (Set.Ioi 0)) (nhds √(Real.exp 1))
+'TIN.Symmetric.theorem_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Tails.atomic_duality (s : Finset ℝ) (k : ℝ → ℝ) (hs : ∀ η ∈ s, η ∈ Set.Ico 0 1) :
+  (∀ τ ∈ s, 0 < τ → 0 ≤ TIN.Tails.tail s k τ) ↔
+    ∀ (d : ℝ → ℝ), d 0 = 0 → MonotoneOn d (Set.Ico 0 1) → 0 ≤ ∑ η ∈ s, k η * d η
+'TIN.Tails.atomic_duality' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Tangent.beyond_iff {m t : ℝ} (hm : 0 < m) (ht : 0 < t) (ht₁ : t < 1) (hPsi : TIN.Transition.Psi m t = 0) :
+  (∃ r s L₂, t < r ∧ r < 1 ∧ 1 ≤ s ∧ r / (1 + m) * (m + s) < 1 ∧ TIN.TwoLevels.admissible m (r / (1 + m)) s L₂) ↔
+    0 < TIN.Transition.N m t
+'TIN.Tangent.beyond_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Threshold.strict_thresholds {g : ℝ} (hg : 0 < g) (hg' : g < 1 / √2) :
+  0 < TIN.Asymptotic.P_W g ∧
+    TIN.Asymptotic.P_W g < TIN.Threshold.P_G g ∧
+      g + g ^ 3 * TIN.Threshold.P_G g < √(Real.exp 1) ∧
+        TIN.Asymptotic.F (TIN.Asymptotic.P_W g) (g ^ 2) = 0 ∧ TIN.Gaussian.J (TIN.Threshold.P_G g) (g ^ 2) = 0
+'TIN.Threshold.strict_thresholds' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Threshold.tendsto_P_W_div_P_G :
+  Filter.Tendsto (fun g => TIN.Asymptotic.P_W g / TIN.Threshold.P_G g) (nhdsWithin 0 (Set.Ioi 0)) (nhds 1)
+'TIN.Threshold.tendsto_P_W_div_P_G' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.TimeDivision.exists_strict_td_gain_iff {u₁ u₂ : ℝ} (hu₁ : 0 ≤ u₁) (hu₂ : 0 ≤ u₂) :
+  (∃ q₁ q₂ P₁ P₂,
+      TIN.TimeDivision.Compatible u₁ u₂ q₁ q₂ P₁ P₂ ∧
+        TIN.TimeDivision.tinRate q₁ q₂ P₁ P₂ < TIN.TimeDivision.tdRate P₁ P₂) ↔
+    1 < u₁ ^ 2 + u₂ ^ 2
+'TIN.TimeDivision.exists_strict_td_gain_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Transition.jensen {m t s L₂ : ℝ} (hm : 0 < m) (ht : 0 < t) (ht1 : t < 1) (hs : 0 < s) (hL : 0 < L₂) (hL1 : L₂ < 1) :
+  have q := t / (1 + m);
+  have x := TIN.TwoLevels.ratio m q;
+  (m + q * (m + s)) *
+      ((1 - TIN.TwoLevels.alpha x) * TIN.TwoLevels.margin m q s 1 (TIN.TwoLevels.first x L₂) +
+        TIN.TwoLevels.alpha x * TIN.TwoLevels.margin m q s s L₂) ≤
+    TIN.Transition.Gamma m t s
+'TIN.Transition.jensen' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.TwoLevels.feasible_iff {m q s : ℝ} (hm : 0 < m) (hq : 0 < q) (hs : 1 ≤ s) (hτ : q * (m + s) < 1) :
+  (∃ L₂, TIN.TwoLevels.admissible m q s L₂) ↔
+    TIN.TwoLevels.Lmin m q s s ≤ 1 - TIN.TwoLevels.Lmin m q s 1 / (TIN.TwoLevels.ratio m q - 1)
+'TIN.TwoLevels.feasible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Unbalanced.exists_normalized {u₁ u₂ : ℝ} (hu₁ : 0 < u₁) (hu₂ : 0 < u₂) (hu₂' : u₂ < 1) :
+  ∃ B,
+    1 < B ∧
+      ∃ r₁,
+        TIN.Weights.normalized ((1 + 1 / B - 1) / (1 + 1 / B - 1 + u₁ ^ 2 / B))
+          ((B - 1) / (B - 1 + u₂ ^ 2 / (1 + 1 / B))) ((1 + 1 / B - 1 + u₁ ^ 2 / B) / (1 + 1 / B))
+          ((B - 1 + u₂ ^ 2 / (1 + 1 / B)) / B) r₁ 1
+'TIN.Unbalanced.exists_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Weights.coefficients_iff {p₁ p₂ z₁ z₂ : ℝ} (h₂ : 0 < p₂) (hord : p₂ ≤ p₁) (h₁ : p₁ < 1) (hz₁ : 0 < z₁)
+  (hz₂ : 0 < z₂) :
+  (∃ a₁ a₂ b₁ b₂, TIN.Weights.coefficients p₁ p₂ z₁ z₂ a₁ a₂ b₁ b₂) ↔ TIN.Weights.closedTest p₁ p₂ z₁ z₂
+'TIN.Weights.coefficients_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Weighted.theorem_three {c : TIN.Deficits.Channel} {full : ℕ → TIN.Deficits.Block → Prop} (h₁ : 0 < c.P₁)
+  (h₂ : 0 < c.P₂) (hq₁ : 0 < c.q₁) (hq₂ : 0 < c.q₂)
+  (hord : TIN.Coordinates.signalFraction c.P₂ c.q₁ c.P₁ ≤ TIN.Coordinates.signalFraction c.P₁ c.q₂ c.P₂)
+  (facts : ∀ (n : ℕ) (e : TIN.Deficits.Block), 0 < n → full n e → TIN.Chord.BlockFacts c n e)
+  (diag : TIN.Weighted.ContainsDiagonal c full) :
+  TIN.Weighted.W c full ↔
+    TIN.Weights.closedTest (TIN.Coordinates.signalFraction c.P₁ c.q₂ c.P₂)
+      (TIN.Coordinates.signalFraction c.P₂ c.q₁ c.P₁) (TIN.Coordinates.gainRatio c.q₁ c.q₂ c.P₁ c.P₂)
+      (TIN.Coordinates.gainRatio c.q₂ c.q₁ c.P₂ c.P₁)
+'TIN.Weighted.theorem_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.AdditiveMI.mutualInfo_eq.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E]
+  [MeasurableSpace E] [BorelSpace E] {μ V : MeasureTheory.Measure E} [MeasureTheory.IsProbabilityMeasure μ]
+  [MeasureTheory.IsProbabilityMeasure V] (hv : V.AbsolutelyContinuous MeasureTheory.volume)
+  (hy : (μ.conv V).AbsolutelyContinuous MeasureTheory.volume)
+  (hvi : MeasureTheory.Integrable (MeasureTheory.llr V MeasureTheory.volume) V)
+  (hyi : MeasureTheory.Integrable (MeasureTheory.llr (μ.conv V) MeasureTheory.volume) (μ.conv V)) :
+  TIN.AdditiveMI.mutualInfo μ V ≠ ⊤ ∧
+    (TIN.AdditiveMI.mutualInfo μ V).toReal = TIN.EntropyKL.entropy (μ.conv V) - TIN.EntropyKL.entropy V
+'TIN.AdditiveMI.mutualInfo_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.BlockBooks.one_shot {n M N : ℕ} {p q : MeasureTheory.Measure (TIN.PhysicalCode.Space n)} {P Q ε : ℝ}
+  [MeasureTheory.IsProbabilityMeasure p] [MeasureTheory.IsProbabilityMeasure q] (g₁ g₂ : ℝ) {T₁ T₂ β : ℝ}
+  {R₁ R₂ : TIN.PhysicalCode.Space n × TIN.PhysicalCode.Space n → ℝ} (h₁ : TIN.BlockBooks.Test p q g₂ R₁)
+  (h₂ : TIN.BlockBooks.Test q p g₁ R₂) (hn : 0 < n) (hm : 0 < M) (hk : 0 < N) (ht₁ : 0 < T₁) (ht₂ : 0 < T₂) (he : 0 < ε)
+  (hb :
+    (TIN.BlockBooks.law n M N p q).real
+        {ω | ¬(∑ i, ∑ t, (ω.1 i).ofLp t ^ 2 ≤ ↑M * (↑n * P) ∧ ∑ j, ∑ t, (ω.2 j).ofLp t ^ 2 ≤ ↑N * (↑n * Q))} ≤
+      β)
+  (hslack :
+    TIN.BlockBooks.miss n p q g₂ R₁ T₁ + ↑(M - 1) * (1 / T₁) +
+        (TIN.BlockBooks.miss n q p g₁ R₂ T₂ + ↑(N - 1) * (1 / T₂)) <
+      ε * (1 - β)) :
+  ∃ w,
+    TIN.PhysicalCode.Realizes g₁ g₂ w ∧
+      w.Budget P Q ∧ w.n = n ∧ w.code.error ≤ ε ∧ w.code.rate = (Real.log ↑M + Real.log ↑N) / ↑n ∧ w.M = M ∧ w.N = N
+'TIN.BlockBooks.one_shot' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.BlockBudget.budget {n : ℕ} {μ ν : MeasureTheory.Measure (TIN.PhysicalCode.Space n)}
+  [MeasureTheory.IsProbabilityMeasure μ] [MeasureTheory.IsProbabilityMeasure ν] {P Q ε : ℝ}
+  (hμ : MeasureTheory.Integrable (fun x => ‖x‖ ^ 2) μ) (hν : MeasureTheory.Integrable (fun x => ‖x‖ ^ 2) ν)
+  (hP : ∫ (x : TIN.PhysicalCode.Space n), ‖x‖ ^ 2 ∂μ < ↑n * P)
+  (hQ : ∫ (x : TIN.PhysicalCode.Space n), ‖x‖ ^ 2 ∂ν < ↑n * Q) (he : 0 < ε) :
+  ∀ᶠ (L : ℕ) in Filter.atTop,
+    ∀ (M N : ℕ),
+      0 < M →
+        0 < N →
+          (TIN.BlockBooks.law (L * n) M N (TIN.BlockFlatten.repeatLaw μ L) (TIN.BlockFlatten.repeatLaw ν L)).real
+              {ω |
+                ¬(∑ i, ∑ t, (ω.1 i).ofLp t ^ 2 ≤ ↑M * (↑(L * n) * P) ∧
+                    ∑ j, ∑ t, (ω.2 j).ofLp t ^ 2 ≤ ↑N * (↑(L * n) * Q))} ≤
+            ε
+'TIN.BlockBudget.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.BlockFlatten.unnoise (n L : ℕ) :
+  MeasureTheory.Measure.map (⇑(TIN.BlockFlatten.flat n L).symm)
+      (ProbabilityTheory.stdGaussian (TIN.Padding.Space (L * n))) =
+    MeasureTheory.Measure.pi fun x => ProbabilityTheory.stdGaussian (TIN.Padding.Space n)
+'TIN.BlockFlatten.unnoise' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.BlockInfo.moment {n : ℕ} (μ ν : MeasureTheory.Measure (TIN.PhysicalCode.Space n))
+  [MeasureTheory.IsProbabilityMeasure μ] [MeasureTheory.IsProbabilityMeasure ν] (g : ℝ) (x : TIN.PhysicalCode.Space n) :
+  MeasureTheory.Integrable (fun y => TIN.BlockInfo.score μ ν g (x, y))
+      (MeasureTheory.Measure.map (TIN.CodeAchieve.received g)
+        (μ.prod (ν.prod (ProbabilityTheory.stdGaussian (TIN.PhysicalCode.Space n))))) ∧
+    ∫ (y : TIN.PhysicalCode.Space n),
+        TIN.BlockInfo.score μ ν g
+          (x,
+            y) ∂MeasureTheory.Measure.map (TIN.CodeAchieve.received g)
+          (μ.prod (ν.prod (ProbabilityTheory.stdGaussian (TIN.PhysicalCode.Space n)))) =
+      1
+'TIN.BlockInfo.moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.BlockLLN.upper.{u_1} {E : Type u_1} [MeasurableSpace E] {μ : MeasureTheory.Measure E}
+  [MeasureTheory.IsProbabilityMeasure μ] {f : E → ℝ} (hm : Measurable f) (hi : MeasureTheory.Integrable f μ) {T ε : ℝ}
+  (ht : ∫ (x : E), f x ∂μ < T) (he : 0 < ε) :
+  ∀ᶠ (L : ℕ) in Filter.atTop, (MeasureTheory.Measure.pi fun x => μ).real {x | ↑L * T < ∑ i, f (x i)} ≤ ε
+'TIN.BlockLLN.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.BlockMean.entropy_difference_nonneg {n : ℕ} {μ ν : MeasureTheory.Measure (TIN.PhysicalCode.Space n)}
+  [MeasureTheory.IsProbabilityMeasure μ] [MeasureTheory.IsProbabilityMeasure ν]
+  (hμ : MeasureTheory.Integrable (fun x => ‖x‖ ^ 2) μ) (hν : MeasureTheory.Integrable (fun x => ‖x‖ ^ 2) ν) (g : ℝ) :
+  0 ≤ TIN.EntropyKL.entropy (μ.conv (TIN.KernelDPI.noisy g ν)) - TIN.EntropyKL.entropy (TIN.KernelDPI.noisy g ν)
+'TIN.BlockMean.entropy_difference_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.BlockScore.miss_tendsto {n : ℕ} {R : TIN.PhysicalCode.Space n × TIN.PhysicalCode.Space n → ℝ}
+  {μ ν : MeasureTheory.Measure (TIN.PhysicalCode.Space n)} [MeasureTheory.IsProbabilityMeasure μ]
+  [MeasureTheory.IsProbabilityMeasure ν] {g : ℝ} (hR : Measurable R)
+  (hp : ∀ (z : TIN.PhysicalCode.Space n × TIN.PhysicalCode.Space n), 0 < R z)
+  (hi :
+    MeasureTheory.Integrable (fun t => Real.log (R (t.1, TIN.CodeAchieve.received g t))) (TIN.BlockBooks.sent n μ ν))
+  {T : ℝ}
+  (ht :
+    T <
+      ∫ (t : TIN.PhysicalCode.Space n × TIN.PhysicalCode.Space n × TIN.PhysicalCode.Space n),
+        Real.log (R (t.1, TIN.CodeAchieve.received g t)) ∂TIN.BlockBooks.sent n μ ν) :
+  Filter.Tendsto
+    (fun L =>
+      TIN.BlockBooks.miss (L * n) (TIN.BlockFlatten.repeatLaw μ L) (TIN.BlockFlatten.repeatLaw ν L) g
+        (TIN.BlockScore.score R L) (Real.exp (↑L * T)))
+    Filter.atTop (nhds 0)
+'TIN.BlockScore.miss_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Boxes.capacity_ten {c : TIN.Deficits.Channel} {C : ℝ} (d : TIN.Boxes.Coding c C) (h : TIN.GridCoverage.Entries3821)
+  (hb : TIN.Scaling.Box 10 0.3821 c.P₁ c.P₂ c.q₁ c.q₂)
+  (hd :
+    ∀ (n : ℕ) (e : TIN.Deficits.Block), 0 < n → d.full n e → TIN.Boxes.BlockData c n e TIN.PathData.corner3821 0.3821) :
+  C = c.rate
+'TIN.Boxes.capacity_ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.BridgeDecoder.error_eq {M N n : ℕ} {g : ℝ} {d : TIN.Encoding.Decoder M N} {x : Fin M → TIN.PhysicalCode.Space n}
+  {y : Fin N → TIN.PhysicalCode.Space n} {f : TIN.PhysicalCode.Space n → Fin M} {f' : TIN.PhysicalCode.Space n → Fin N}
+  (hM : 0 < M) (hN : 0 < N) (hf : Measurable f) (hf' : Measurable f')
+  (h :
+    ∀ (i : Fin M) (k : Fin N) (j : Fin M),
+      d.prob i k j =
+        (MeasureTheory.Measure.map (fun z => f (x i + (g • y k + z)))
+              (ProbabilityTheory.stdGaussian (TIN.PhysicalCode.Space n))).real
+          {j}) :
+  (TIN.BridgeDecoder.user hM x f hf).error (TIN.BridgeDecoder.user hN y f' hf') g = (d.table hM hN).error
+'TIN.BridgeDecoder.error_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.BridgeSupport.commonSupport {q α p s : ℝ} (hq : 0 < q) (hα : 0 < α) (hp : 0 < p) (hs : 0 < s)
+  (hstat : α * q * ((1 + q) * p + q) * (1 + p) = 1) (hsingle : s = 1 / α - q ^ 2)
+  (hprice : 2 * (Real.log (((1 + q) * p + q) / (1 + p)) - α * q * p) = Real.log (s + q ^ 2) - α * s) :
+  TIN.FirstTransition.CommonSupport q (p / q) (s / (2 * q ^ 2))
+'TIN.BridgeSupport.commonSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.CapacityTail.inputs_capacity_eq.{u_1} {b : ℝ} {L : Fin 2 → Type u_1} [(i : Fin 2) → Fintype (L i)]
+  {c : TIN.Deficits.Channel} {C : ℝ} {K : (i : Fin 2) → L i → Fin 2 → TIN.MeasureTails.Kernel b}
+  {w : (i : Fin 2) → L i → ℝ} (d : TIN.Model.Inputs c C) (h : TIN.CapacityTail.Feasible K w)
+  (rows : ∀ (n : ℕ) (e : TIN.Deficits.Block), 0 < n → d.full n e → TIN.CapacityTail.Comparisons c n e K) : C = c.rate
+'TIN.CapacityTail.inputs_capacity_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.ChannelLaw.centered_block_bound.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] {μ : MeasureTheory.Measure E}
+  [MeasureTheory.IsProbabilityMeasure μ] {ν : MeasureTheory.Measure E} [MeasureTheory.IsProbabilityMeasure ν]
+  {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} (hu : TIN.Chord.Uniform c) (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂)
+  (hμ : TIN.EntropyKL.Centered μ c.P₁) (hν : TIN.EntropyKL.Centered ν c.P₂)
+  (h : TIN.ChannelLaw.Approximations μ ν c g₁ g₂) :
+  (TIN.EntropyKL.channelBlock μ ν g₁ g₂).sumI ≤ ↑(Module.finrank ℝ E) * c.rate
+'TIN.ChannelLaw.centered_block_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.CodeAchieve.sharing {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂)
+  (hp : 0 < c.P₁) (hq : 0 < c.P₂) :
+  TIN.Model.Sharing c (TIN.Encoding.rates (TIN.PhysicalCode.experiment c g₁ g₂) c.P₁ c.P₂)
+'TIN.CodeAchieve.sharing' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.CodeBooks.map_triple_swap {n M N : ℕ} (p q : ℝ) (i : Fin M) (k : Fin N) :
+  MeasureTheory.Measure.map (fun ω => (TIN.CodeBooks.W k ω, TIN.CodeBooks.X i ω, TIN.CodeBooks.Z ω))
+      (TIN.CodeBooks.sample n M N p q) =
+    (TIN.KernelDPI.white (TIN.PhysicalCode.Space n) q).prod
+      ((TIN.KernelDPI.white (TIN.PhysicalCode.Space n) p).prod
+        (ProbabilityTheory.stdGaussian (TIN.PhysicalCode.Space n)))
+'TIN.CodeBooks.map_triple_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.CodeBudget.budget {p q P Q ε : ℝ} (hp : 0 < p) (hq : 0 < q) (hp' : p < P) (hq' : q < Q) (he : 0 < ε) :
+  ∀ᶠ (n : ℕ) in Filter.atTop,
+    ∀ (M N : ℕ),
+      0 < M →
+        0 < N →
+          (TIN.CodeBooks.law n M N p q).real
+              {ω | ¬(∑ i, ∑ t, (ω.1 i).ofLp t ^ 2 ≤ ↑M * (↑n * P) ∧ ∑ j, ∑ t, (ω.2 j).ofLp t ^ 2 ≤ ↑N * (↑n * Q))} ≤
+            ε
+'TIN.CodeBudget.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.CodeConcat.concat {g₁ g₂ : ℝ} {w v : TIN.Encoding.Trial} {P Q X Y : ℝ} (hw : TIN.PhysicalCode.Realizes g₁ g₂ w)
+  (hv : TIN.PhysicalCode.Realizes g₁ g₂ v) (hbw : w.Budget P Q) (hbv : v.Budget X Y) :
+  ∃ t,
+    TIN.PhysicalCode.Realizes g₁ g₂ t ∧
+      t.n = w.n + v.n ∧
+        t.code.error ≤ w.code.error + v.code.error ∧
+          t.code.rate = (↑w.n * w.code.rate + ↑v.n * v.code.rate) / (↑w.n + ↑v.n) ∧
+            ∀ (A B : ℝ),
+              ↑w.n * P + ↑v.n * X ≤ (↑w.n + ↑v.n) * A → ↑w.n * Q + ↑v.n * Y ≤ (↑w.n + ↑v.n) * B → t.Budget A B
+'TIN.CodeConcat.concat' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.CodeMiss.miss {p q : ℝ} (hp : 0 < p) (hq : 0 < q) (g : ℝ) {δ ε : ℝ} (hd : 0 < δ) (he : 0 < ε) :
+  ∀ᶠ (n : ℕ) in Filter.atTop,
+    have b := 1 + g ^ 2 * q;
+    ((TIN.KernelDPI.white (TIN.PhysicalCode.Space n) p).prod
+            ((TIN.KernelDPI.white (TIN.PhysicalCode.Space n) q).prod
+              (ProbabilityTheory.stdGaussian (TIN.PhysicalCode.Space n)))).real
+        {z |
+          TIN.CodeScore.score p b (z.1, z.1 + (g • z.2.1 + z.2.2)) < Real.exp (↑n * (Real.log (1 + p / b) / 2 - δ))} ≤
+      ε
+'TIN.CodeMiss.miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.CodeScore.unit_moment (n : ℕ) {p b : ℝ} (hp : 0 < p) (hb : 0 < b) :
+  have μ :=
+    (TIN.KernelDPI.white (TIN.PhysicalCode.Space n) p).prod (TIN.KernelDPI.white (TIN.PhysicalCode.Space n) (p + b));
+  MeasureTheory.Integrable (TIN.CodeScore.score p b) μ ∧
+    ∫ (z : TIN.PhysicalCode.Space n × TIN.PhysicalCode.Space n), TIN.CodeScore.score p b z ∂μ ≤ 1
+'TIN.CodeScore.unit_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.CodeShare.sharing {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂) (hp : 0 < c.P₁)
+  (hq : 0 < c.P₂)
+  (single :
+    ∀ {P Q ε : ℝ},
+      0 < P →
+        0 < Q →
+          0 < ε →
+            ∀ᶠ (n : ℕ) in Filter.atTop,
+              ∃ w,
+                TIN.PhysicalCode.Realizes g₁ g₂ w ∧
+                  w.Budget P Q ∧
+                    w.n = n ∧ w.code.error ≤ ε ∧ TIN.TimeDivision.tinRate (g₁ ^ 2) (g₂ ^ 2) P Q - ε ≤ w.code.rate)
+  (concat :
+    ∀ {P Q X Y : ℝ} {w v : TIN.Encoding.Trial},
+      TIN.PhysicalCode.Realizes g₁ g₂ w →
+        TIN.PhysicalCode.Realizes g₁ g₂ v →
+          w.Budget P Q →
+            v.Budget X Y →
+              ∃ t,
+                TIN.PhysicalCode.Realizes g₁ g₂ t ∧
+                  t.n = w.n + v.n ∧
+                    t.code.error ≤ w.code.error + v.code.error ∧
+                      t.code.rate = (↑w.n * w.code.rate + ↑v.n * v.code.rate) / (↑w.n + ↑v.n) ∧
+                        ∀ (A B : ℝ),
+                          ↑w.n * P + ↑v.n * X ≤ (↑w.n + ↑v.n) * A →
+                            ↑w.n * Q + ↑v.n * Y ≤ (↑w.n + ↑v.n) * B → t.Budget A B) :
+  TIN.Model.Sharing c (TIN.Encoding.rates (TIN.PhysicalCode.experiment c g₁ g₂) c.P₁ c.P₂)
+'TIN.CodeShare.sharing' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Coercive.comparison_minimum.{u_1, u_2} {ι : Type u_1} {E : Type u_2} [Fintype ι] [NormedAddCommGroup E]
+  [InnerProductSpace ℝ E] {α : ι → ℝ} [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E]
+  (hα : ∀ (i : ι), 0 < α i) (hs : ∑ i, α i = 1) {m t k : ℝ} (hm : 0 < m) (ht : 0 < t) (hk : 0 < k) (x : ι → E) :
+  have v₀ := (1 + k) / (1 / (m + t) + k / t);
+  have ω := k / (1 + k);
+  ∃ p, ∀ (z : TIN.Coercive.Params ι E), TIN.Coercive.objective α x v₀ ω p ≤ TIN.Coercive.objective α x v₀ ω z
+'TIN.Coercive.comparison_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.CompactDensity.approx.{u_1} {E : Type u_1} [NormedAddCommGroup E] [NormedSpace ℝ E] [FiniteDimensional ℝ E]
+  [MeasurableSpace E] [BorelSpace E] {μ : MeasureTheory.Measure E} [MeasureTheory.IsFiniteMeasureOnCompacts μ]
+  {f : E → ℝ} (hf : MeasureTheory.MemLp f 2 μ) (ε : ℝ) (hε : 0 < ε) :
+  ∃ g, ContDiff ℝ (↑⊤) g ∧ HasCompactSupport g ∧ ∫ (x : E), (f x - g x) ^ 2 ∂μ ≤ ε
+'TIN.CompactDensity.approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Comparison.receiver_of_paths.{u_1, u_2} {Ω : Type u_1} {E : Type u_2} [MeasurableSpace Ω] [NormedAddCommGroup E]
+  [MeasurableSpace E] [BorelSpace E] [SecondCountableTopology E] {m τ out noise : ℝ}
+  {Q : MeasureTheory.ProbabilityMeasure E} (M : MeasureTheory.ProbabilityMeasure Ω) {X Z : Ω → E} (hz : Measurable Z)
+  (p : TIN.Comparison.Approximation M X Z Q m τ out noise) (ho : 0 ≤ out) (hn : 0 ≤ noise) :
+  TIN.Chord.Comparison m τ out (TIN.Endpoint.D (M.map (X + Z), Q)).toReal noise
+'TIN.Comparison.receiver_of_paths' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Competitor.physical_mse.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] {Ω : Type u_2} [MeasurableSpace Ω] {X : Ω → E} {A : E → E}
+  (M : MeasureTheory.Measure Ω) (hX : Measurable X) (hA : Measurable A) :
+  ∫ (x : E), ‖x - A x‖ ^ 2 ∂MeasureTheory.Measure.map X M = ∫ (w : Ω), ‖A (X w) - X w‖ ^ 2 ∂M
+'TIN.Competitor.physical_mse' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Contraction.condExp_bounds.{u_2, u_3, u_4} {D : Type u_2} {ι : Type u_3} [NormedAddCommGroup D]
+  [InnerProductSpace ℝ D] {s v : ℝ} {Ω : Type u_4} {mX mY m : MeasurableSpace Ω} {μ : MeasureTheory.Measure Ω}
+  [Fintype ι] {A R B : Submodule ℝ ↥(MeasureTheory.Lp ℝ 2 μ)} [A.HasOrthogonalProjection] [R.HasOrthogonalProjection]
+  {U : ι → D →ₗᵢ[ℝ] ↥(MeasureTheory.Lp ℝ 2 μ)} (h : TIN.Contraction.SmoothTests A R U v s) (hv : 0 ≤ v) (hs : 0 < s)
+  (hBA : B ≤ Aᗮ) (hBR : B ≤ Rᗮ) (hY : mY ≤ mX) (hX : mX ≤ m) (hsplit : MeasureTheory.lpMeas ℝ ℝ mX 2 μ = B ⊔ R)
+  {b u : ↥(MeasureTheory.Lp ℝ 2 μ)} (hb : b ∈ B) (hu : u ∈ A) (k : ℝ) :
+  ‖(MeasureTheory.condExpL2 ℝ ℝ hX) u‖ ^ 2 ≤ v / (v + s) * ‖u‖ ^ 2 ∧
+    ‖(MeasureTheory.condExpL2 ℝ ℝ ⋯) (b - k • u)‖ ^ 2 ≤ ‖b‖ ^ 2 + k ^ 2 * (v / (v + s)) * ‖u‖ ^ 2
+'TIN.Contraction.condExp_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Cost.half_gain (he : TIN.Cost.UniformExpansion) (hl : TIN.Cost.Localized) :
+  Filter.Tendsto (fun g => g ^ 2 * (TIN.Cost.P_two g - TIN.Asymptotic.P_W g)) (nhdsWithin 0 (Set.Ioi 0)) (nhds (1 / 2))
+'TIN.Cost.half_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Cost.base_limit {g P : ℕ → ℝ} {K : ℝ} (hg : Filter.Tendsto g Filter.atTop (nhdsWithin 0 (Set.Ioi 0)))
+  (hb : ∀ᶠ (i : ℕ) in Filter.atTop, |TIN.Cost.d (g i) (P i)| ≤ K) :
+  have c := fun i => g i ^ 3 * P i;
+  Filter.Tendsto
+    (fun i =>
+      (c i * (1 - 2 * Real.log (c i)) - 2 * g i * (Real.log (c i / g i) + 1)) / (2 * TIN.Cost.h (g i)) +
+        TIN.Cost.d (g i) (P i))
+    Filter.atTop (nhds 0)
+'TIN.Cost.base_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Cost.first_sequence (K : ℝ) (_hK : 0 < K) (g P s L : ℕ → ℝ)
+  (hg : Filter.Tendsto g Filter.atTop (nhdsWithin 0 (Set.Ioi 0)))
+  (hb :
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      TIN.Cost.Domain (g n) (P n) (s n) (L n) ∧
+        |TIN.Cost.d (g n) (P n)| ≤ K ∧ TIN.Cost.u (g n) (s n) ≤ K ∧ TIN.Cost.v (g n) (L n) ≤ K) :
+  Filter.Tendsto
+    (fun n =>
+      TIN.Cost.F (g n) (P n) (s n) (L n) + TIN.Cost.d (g n) (P n) +
+        (TIN.Cost.u (g n) (s n) + TIN.Cost.v (g n) (L n)) / 2)
+    Filter.atTop (nhds 0)
+'TIN.Cost.first_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Cost.localized_of_uniform (he : TIN.Cost.UniformExpansion) : TIN.Cost.Localized
+'TIN.Cost.localized_of_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Cost.M_limit {g c t : ℕ → ℝ} {a : ℝ} (hg : Filter.Tendsto g Filter.atTop (nhdsWithin 0 (Set.Ioi 0)))
+  (hg' : Filter.Tendsto (fun i => g i / TIN.Cost.r (g i)) Filter.atTop (nhds 0))
+  (hc : Filter.Tendsto c Filter.atTop (nhds TIN.Cost.C)) (ht : Filter.Tendsto t Filter.atTop (nhds a))
+  (htp : ∀ᶠ (i : ℕ) in Filter.atTop, 0 < t i) :
+  have m := fun i => c i / g i;
+  Filter.Tendsto
+    (fun i =>
+      (TIN.TwoLevels.M (m i) (t i) -
+          (m i * (Real.log (m i) - Real.log (t i) - 1) + t i * (Real.log (m i) - Real.log (t i) + 1))) /
+        TIN.Cost.r (g i))
+    Filter.atTop (nhds 0)
+'TIN.Cost.M_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.CostMono.power_down {s L P P' g : ℝ} (hg : 0 < g) (hg' : g ≤ 1 / 40) (hP : P' < P)
+  (hc : Real.exp (1 / 2) / 2 ≤ g ^ 3 * P') (hs : 1 ≤ s) (hτ : g ^ 2 * (g ^ 2 * P + s) < 1) (hL : 0 ≤ L) (hL1 : L < 1)
+  (h :
+    0 ≤
+      TIN.TwoLevels.margin (g ^ 2 * P) (g ^ 2) s 1 (TIN.TwoLevels.first (TIN.TwoLevels.ratio (g ^ 2 * P) (g ^ 2)) L)) :
+  0 < TIN.TwoLevels.margin (g ^ 2 * P') (g ^ 2) s 1 (TIN.TwoLevels.first (TIN.TwoLevels.ratio (g ^ 2 * P') (g ^ 2)) L)
+'TIN.CostMono.power_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Cost.scale_remainder :
+  Filter.Tendsto (fun g => g ^ 2 * TIN.Cost.Λ g ^ 2 / TIN.Cost.h g) (nhdsWithin 0 (Set.Ioi 0)) (nhds 0)
+'TIN.Cost.scale_remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Cost.second_expansion (K : ℝ) (hK : 0 < K) (g P s L : ℕ → ℝ)
+  (hg : Filter.Tendsto g Filter.atTop (nhdsWithin 0 (Set.Ioi 0)))
+  (hb :
+    ∀ᶠ (n : ℕ) in Filter.atTop,
+      TIN.Cost.Domain (g n) (P n) (s n) (L n) ∧
+        |TIN.Cost.d (g n) (P n)| ≤ K ∧ TIN.Cost.u (g n) (s n) ≤ K ∧ TIN.Cost.v (g n) (L n) ≤ K) :
+  Filter.Tendsto (fun n => TIN.Cost.G (g n) (P n) (s n) (L n) - TIN.Cost.u (g n) (s n) * TIN.Cost.v (g n) (L n))
+    Filter.atTop (nhds 0)
+'TIN.Cost.second_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Cost.uniform_of_sequences
+  (hF :
+    ∀ (K : ℝ),
+      0 < K →
+        ∀ (g P s L : ℕ → ℝ),
+          Filter.Tendsto g Filter.atTop (nhdsWithin 0 (Set.Ioi 0)) →
+            (∀ᶠ (n : ℕ) in Filter.atTop,
+                TIN.Cost.Domain (g n) (P n) (s n) (L n) ∧
+                  |TIN.Cost.d (g n) (P n)| ≤ K ∧ TIN.Cost.u (g n) (s n) ≤ K ∧ TIN.Cost.v (g n) (L n) ≤ K) →
+              Filter.Tendsto
+                (fun n =>
+                  TIN.Cost.F (g n) (P n) (s n) (L n) + TIN.Cost.d (g n) (P n) +
+                    (TIN.Cost.u (g n) (s n) + TIN.Cost.v (g n) (L n)) / 2)
+                Filter.atTop (nhds 0))
+  (hG :
+    ∀ (K : ℝ),
+      0 < K →
+        ∀ (g P s L : ℕ → ℝ),
+          Filter.Tendsto g Filter.atTop (nhdsWithin 0 (Set.Ioi 0)) →
+            (∀ᶠ (n : ℕ) in Filter.atTop,
+                TIN.Cost.Domain (g n) (P n) (s n) (L n) ∧
+                  |TIN.Cost.d (g n) (P n)| ≤ K ∧ TIN.Cost.u (g n) (s n) ≤ K ∧ TIN.Cost.v (g n) (L n) ≤ K) →
+              Filter.Tendsto
+                (fun n => TIN.Cost.G (g n) (P n) (s n) (L n) - TIN.Cost.u (g n) (s n) * TIN.Cost.v (g n) (L n))
+                Filter.atTop (nhds 0)) :
+  TIN.Cost.UniformExpansion
+'TIN.Cost.uniform_of_sequences' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Cost.Z_limit {g c L : ℕ → ℝ} (hg : Filter.Tendsto g Filter.atTop (nhdsWithin 0 (Set.Ioi 0)))
+  (hr : Filter.Tendsto (fun i => TIN.Cost.r (g i)) Filter.atTop (nhds 0))
+  (hgr : Filter.Tendsto (fun i => g i / TIN.Cost.r (g i)) Filter.atTop (nhds 0))
+  (hp : ∀ᶠ (i : ℕ) in Filter.atTop, 0 < TIN.Cost.r (g i)) (hc : Filter.Tendsto c Filter.atTop (nhds TIN.Cost.C))
+  (hL : (fun i => L i / TIN.Cost.h (g i)) =O[Filter.atTop] fun x => 1) :
+  have z := fun i => TIN.Cost.Z (g i) (c i) (L i);
+  Filter.Tendsto z Filter.atTop (nhds 1) ∧
+    ((fun i => (z i - 1) / TIN.Cost.h (g i)) =O[Filter.atTop] fun x => 1) ∧
+      Filter.Tendsto (fun i => (Real.log (z i) + L i) / TIN.Cost.h (g i)) Filter.atTop (nhds 0)
+'TIN.Cost.Z_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Crossover.crossover :
+  ∃ c,
+    1.14394 < c ∧
+      c < 1.14395 ∧
+        TIN.Transition.N c (TIN.Crossover.tLog c) = 0 ∧
+          ∀ (m : ℝ),
+            0 < m →
+              ((∃ r s L₂,
+                  TIN.Crossover.tLog m < r ∧
+                    r < 1 ∧ 1 ≤ s ∧ r / (1 + m) * (m + s) < 1 ∧ TIN.TwoLevels.admissible m (r / (1 + m)) s L₂) ↔
+                c < m)
+'TIN.Crossover.crossover' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.DecoderDPI.processing {g₁ g₂ : ℝ} {w : TIN.Encoding.Trial} (hw : TIN.PhysicalCode.Realizes g₁ g₂ w) : w.DPI
+'TIN.DecoderDPI.processing' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.DiagonalSufficiency.theorem_three {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂)
+  (h₁ : 0 < c.P₁) (h₂ : 0 < c.P₂) (hq₁ : 0 < c.q₁) (hq₂ : 0 < c.q₂)
+  (hord : TIN.Coordinates.signalFraction c.P₂ c.q₁ c.P₁ ≤ TIN.Coordinates.signalFraction c.P₁ c.q₂ c.P₂) :
+  TIN.Weighted.W c (TIN.DiagonalSufficiency.Diagonal c g₁ g₂) ↔
+    TIN.Weights.closedTest (TIN.Coordinates.signalFraction c.P₁ c.q₂ c.P₂)
+      (TIN.Coordinates.signalFraction c.P₂ c.q₁ c.P₁) (TIN.Coordinates.gainRatio c.q₁ c.q₂ c.P₁ c.P₂)
+      (TIN.Coordinates.gainRatio c.q₂ c.q₁ c.P₂ c.P₁)
+'TIN.DiagonalSufficiency.theorem_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Dual.log_stationarity.{u_1} {ι : Type u_1} [Fintype ι] [Nonempty ι] {α : ι → ℝ} (hα : ∀ (i : ι), 0 < α i)
+  (ℓ : ι → ℝ) {g k : ℝ} (hg : 0 < g) (hk : 0 < k) (i : ι) :
+  have ω := k / (1 + k);
+  Real.log (TIN.Dual.output α ℓ g ω / g) + k * Real.log (TIN.Dual.component α ℓ g ω i / g) = k * ℓ i
+'TIN.Dual.log_stationarity' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Encoding.theorem_two {f : TIN.Encoding.Family} (h : TIN.Encoding.OnSymmetric f) :
+  (∀ (g P : ℝ),
+      0 ≤ g →
+        0 < P →
+          TIN.Logarithmic.logarithmic P g →
+            TIN.Symmetric.capacity (TIN.Encoding.capacity f) g P = Real.log (1 + P / TIN.Logarithmic.B P (g ^ 2))) ∧
+    (∀ (g : ℝ), 0 < g → g < 1 / √2 → IsGreatest {P | 0 < P ∧ TIN.Logarithmic.logarithmic P g} (TIN.Asymptotic.P_W g)) ∧
+      Filter.Tendsto (fun g => g ^ 3 * TIN.Asymptotic.P_W g) (nhdsWithin 0 (Set.Ioi 0)) (nhds √(Real.exp 1)) ∧
+        Filter.Tendsto (fun g => g ^ 3 * TIN.Symmetric.P_star (TIN.Encoding.capacity f) g) (nhdsWithin 0 (Set.Ioi 0))
+          (nhds √(Real.exp 1))
+'TIN.Encoding.theorem_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Endpoint.arbitrary_input.{u_1, u_2, u_3} {ι : Type u_1} {E : Type u_2} {L : Filter ι} [MeasurableSpace E]
+  {Ω : Type u_3} [MeasurableSpace Ω] [NormedAddCommGroup E] [BorelSpace E] [SecondCountableTopology E]
+  [L.IsCountablyGenerated] [L.NeBot] (M : MeasureTheory.ProbabilityMeasure Ω) {A : ι → Ω → E} {X Z : Ω → E}
+  {Q : MeasureTheory.ProbabilityMeasure E} (hA : ∀ (i : ι), Measurable (A i)) (hZ : Measurable Z)
+  (h₂ : ∀ (i : ι), MeasureTheory.MemLp (A i - X) 2 ↑M)
+  (hlim : Filter.Tendsto (fun i => ∫ (x : Ω), ‖A i x - X x‖ ^ 2 ∂↑M) L (nhds 0)) {a k τ out cond : ℝ} {cost : ι → ℝ}
+  (ha : 0 < a) (hk : 0 ≤ k) (hτ : 0 < τ) (hout : 0 ≤ out) (hc : 0 ≤ cond)
+  (hfinite :
+    ∀ (i : ι),
+      TIN.Endpoint.D (M.map (A i + Z), Q) ≠ ⊤ ∧ a * (TIN.Endpoint.D (M.map (A i + Z), Q)).toReal ≤ out + k * cost i)
+  (hchange : ∀ (i : ι), cost i ≤ cond + (∫ (x : Ω), ‖A i x - X x‖ ^ 2 ∂↑M) / (2 * τ))
+  (hlsc : LowerSemicontinuousAt TIN.Endpoint.D (M.map (X + Z), Q)) :
+  TIN.Endpoint.D (M.map (X + Z), Q) ≠ ⊤ ∧ a * (TIN.Endpoint.D (M.map (X + Z), Q)).toReal ≤ out + k * cond
+'TIN.Endpoint.arbitrary_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.EntropyKL.axis_block_bound.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] {μ : MeasureTheory.Measure E}
+  [MeasureTheory.IsProbabilityMeasure μ] {c : TIN.Deficits.Channel} {ν : MeasureTheory.Measure E}
+  [MeasureTheory.IsProbabilityMeasure ν] {g₁ g₂ : ℝ} (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂)
+  (hμ : TIN.EntropyKL.Centered μ c.P₁) (hν : TIN.EntropyKL.Centered ν c.P₂) (hz : c.q₁ = 0 ∨ c.q₂ = 0)
+  (hle : c.q₁ + c.q₂ ≤ 1) : (TIN.EntropyKL.channelBlock μ ν g₁ g₂).sumI ≤ ↑(Module.finrank ℝ E) * c.rate
+'TIN.EntropyKL.axis_block_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Comparison.receiver_of_envelopes.{u_1, u_2} {Ω : Type u_1} {E : Type u_2} [MeasurableSpace Ω] [NormedAddCommGroup E]
+  [MeasurableSpace E] [BorelSpace E] [SecondCountableTopology E] {m τ out noise : ℝ}
+  {Q : MeasureTheory.ProbabilityMeasure E} (M : MeasureTheory.ProbabilityMeasure Ω) {X Z : Ω → E} (hz : Measurable Z)
+  {A : ℕ → Ω → E} {cost : ℕ → ℝ} (meas : ∀ (i : ℕ), Measurable (A i))
+  (lp : ∀ (i : ℕ), MeasureTheory.MemLp (A i - X) 2 ↑M)
+  (mse : Filter.Tendsto (fun i => ∫ (x : Ω), ‖A i x - X x‖ ^ 2 ∂↑M) Filter.atTop (nhds 0))
+  (nonneg : ∀ (i : ℕ), 0 ≤ cost i) (change : ∀ (i : ℕ), cost i ≤ noise + (∫ (x : Ω), ‖A i x - X x‖ ^ 2 ∂↑M) / (2 * τ))
+  (path :
+    ∀ (i : ℕ) (b : ℝ),
+      1 ≤ b → b ≤ (1 + m) / (m + τ) → TIN.Comparison.EnvelopeRealized (M.map (A i + Z)) Q m τ b out (cost i))
+  (ho : 0 ≤ out) (hn : 0 ≤ noise) : TIN.Chord.Comparison m τ out (TIN.Endpoint.D (M.map (X + Z), Q)).toReal noise
+'TIN.Comparison.receiver_of_envelopes' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.EnvelopeCost.regularity.{u_1, u_2} {ι : Type u_1} {E : Type u_2} [Fintype ι] [NormedAddCommGroup E]
+  [InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] {α : ι → ℝ} {x : ι → E} {m τ a : ℝ}
+  {K : ℝ → ℝ} {Q : ℝ → ι → MeasureTheory.Measure E} (hα : ∀ (i : ι), 0 < α i) (hs : ∑ i, α i = 1) (hm : 0 < m)
+  (hτ : 0 < τ) (hτ1 : τ < 1) (ha : 1 ≤ a)
+  (he : ∀ y ∈ Set.Ico τ 1, 0 < K y ∧ TIN.Sharp.weight τ a y * TIN.Sharp.H m y (K y) = a * TIN.Sharp.h0 m)
+  (hopt : TIN.EnvelopeCost.Optimal α x m τ a K Q) :
+  LowerSemicontinuousOn (TIN.EnvelopeCost.value α x m τ a K Q) (Set.Ico τ 1) ∧
+    TIN.Envelope.Initial (TIN.EnvelopeCost.value α x m τ a K Q) τ
+'TIN.EnvelopeCost.regularity' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.EnvelopeReceiver.full_facts {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂)
+  (hp : TIN.EnvelopeReceiver.Envelopes) (n : ℕ) (e : TIN.Deficits.Block) (hn : 0 < n)
+  (he : TIN.PhysicalCode.Full c g₁ g₂ n e) : TIN.Chord.BlockFacts c n e
+'TIN.EnvelopeReceiver.full_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.FiniteInput.represent.{u_1, u_2} {E : Type u_1} {Ω : Type u_2} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  [FiniteDimensional ℝ E] [mE : MeasurableSpace E] [BorelSpace E] [StandardBorelSpace E] [MeasurableSpace Ω]
+  {M : MeasureTheory.Measure Ω} [MeasureTheory.IsProbabilityMeasure M] {X Y : Ω → E} (hX : Measurable X)
+  (hf : (Set.range X).Finite) (hY : Measurable Y) (hiY : MeasureTheory.MemLp Y 2 M)
+  (hm : M[Y | MeasurableSpace.comap X mE] =ᵐ[M] X) :
+  ∃ n,
+    0 < n ∧
+      ∃ α x Q,
+        (∀ (i : Fin n), 0 < α i) ∧
+          ∑ i, α i = 1 ∧
+            Function.Injective x ∧
+              TIN.FiniteCost.Admissible x Q ∧
+                MeasureTheory.Measure.map X M = ∑ i, ENNReal.ofReal (α i) • MeasureTheory.Measure.dirac (x i) ∧
+                  MeasureTheory.Measure.map Y M = ∑ i, ENNReal.ofReal (α i) • Q i ∧
+                    (∀ (v : ℝ),
+                        TIN.PartitionKL.cost M X Y v =
+                          ∑ i,
+                            ENNReal.ofReal (α i) *
+                              InformationTheory.klDiv (MeasureTheory.Measure.map (fun y => y - x i) (Q i))
+                                (TIN.KernelDPI.white E v)) ∧
+                      ∀ (a k R t : ℝ),
+                        TIN.FiniteCost.measureCost α x a k R t Q =
+                          ENNReal.ofReal a *
+                              InformationTheory.klDiv (MeasureTheory.Measure.map Y M) (TIN.KernelDPI.white E R) +
+                            ENNReal.ofReal (a * k) * TIN.PartitionKL.cost M X Y t
+'TIN.FiniteInput.represent' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.FiniteKernel.weakReference.{u_2} (E : Type u_2) [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] (m : ℝ) :
+  Filter.Tendsto (fun t => TIN.FiniteKernel.G E (m + t)) (nhdsWithin 1 (Set.Iio 1))
+    (nhds (TIN.FiniteKernel.G E (1 + m)))
+'TIN.FiniteKernel.weakReference' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.FinitePadding.capacity_le {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂)
+  (h : ∀ (n : ℕ) (e : TIN.Deficits.Block), 0 < n → TIN.FinitePadding.Full c g₁ g₂ n e → e.sumI ≤ ↑n * c.rate) :
+  sSup (TIN.Encoding.rates (TIN.PhysicalCode.experiment c g₁ g₂) c.P₁ c.P₂) ≤ c.rate
+'TIN.FinitePadding.capacity_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.FiniteReceiver.centered_block_bound.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  [FiniteDimensional ℝ E] [mE : MeasurableSpace E] [BorelSpace E] {μ : MeasureTheory.Measure E}
+  [MeasureTheory.IsProbabilityMeasure μ] [StandardBorelSpace E] {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ}
+  {ν : MeasureTheory.Measure E} [MeasureTheory.IsProbabilityMeasure ν] (hu : TIN.Chord.Uniform c) (hg₁ : g₁ ^ 2 = c.q₁)
+  (hg₂ : g₂ ^ 2 = c.q₂) (hμ : TIN.EntropyKL.Centered μ c.P₁) (hν : TIN.EntropyKL.Centered ν c.P₂)
+  (hp : ∀ (m v : ℝ), 0 < m → 0 < v → v < 1 → TIN.FiniteReceiver.FinitePaths E m v) :
+  (TIN.EntropyKL.channelBlock μ ν g₁ g₂).sumI ≤ ↑(Module.finrank ℝ E) * c.rate
+'TIN.FiniteReceiver.centered_block_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.GaussianDet.entropy_bound_iff {P g₁ g₂ : ℝ} (hP : 0 < P) (hg : g₂ ^ 2 = g₁ ^ 2) :
+  TIN.GaussianDet.EntropyBound P g₁ g₂ ↔ 0 ≤ TIN.Gaussian.J P (g₁ ^ 2)
+'TIN.GaussianDet.entropy_bound_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.GaussianTest.stein.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E] [MeasurableSpace E]
+  [BorelSpace E] [FiniteDimensional ℝ E] {f : E → ℝ} (hf : ContDiff ℝ (↑⊤) f) (cf : HasCompactSupport f) (c : ℝ)
+  (x b : E) :
+  c * TIN.Score.pd b (TIN.GaussianTest.T c f) x =
+    ∫ (z : E), inner ℝ b z * f (x + c • z) ∂ProbabilityTheory.stdGaussian E
+'TIN.GaussianTest.stein' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Gram.observation_pairing.{u_1} {n : Type u_1} [Fintype n] [DecidableEq n] (A X S : Matrix n n ℝ)
+  (hs : S.IsHermitian) : 2 * TIN.Gram.pairing (A * S) X = TIN.Gram.pairing S (X.transpose * A + A.transpose * X)
+'TIN.Gram.observation_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.GridCoverage.transfer3821 {P₁ P₂ q₁ q₂ : ℝ} (hl : TIN.GridCoverage.Entries3821)
+  (hb : TIN.Scaling.Box 10 0.3821 P₁ P₂ q₁ q₂) : TIN.Scaling.Transfer TIN.Mixture.m3821 26e-6 10 0.3821 P₁ P₂ q₁ q₂
+'TIN.GridCoverage.transfer3821' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Heat.value_antitoneOn {m a τ : ℝ} (hm : 0 < m) (hτ : 0 < τ) (ha : 1 ≤ a) (hu : a ≤ (1 + m) / (m + τ)) {K V : ℝ → ℝ}
+  (he : ∀ x ∈ Set.Ico τ 1, 0 < K x ∧ TIN.Sharp.weight τ a x * TIN.Sharp.H m x (K x) = a * TIN.Sharp.h0 m)
+  (hc : ContinuousOn V (Set.Ico τ 1)) (hd : DifferentiableOn ℝ V (Set.Ioo τ 1))
+  (hdata : ∀ t ∈ Set.Ioo τ 1, TIN.Heat.LocalData m τ a K V t) : AntitoneOn V (Set.Ico τ 1)
+'TIN.Heat.value_antitoneOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.HeatBoundary.weighted_integrable.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] {f : E → ℝ} {ι : Type u_2} [Fintype ι]
+  (B : OrthonormalBasis ι ℝ E) (hf : MeasureTheory.Integrable f MeasureTheory.volume) (hm : Measurable f)
+  (hp : ∀ (y : E), 0 < f y) (hprob : MeasureTheory.IsProbabilityMeasure (TIN.HeatBoundary.law f))
+  (h₂ : MeasureTheory.Integrable (fun y => f y * ‖y‖ ^ 2) MeasureTheory.volume) {s : ℝ} (hs : 0 < s) :
+  MeasureTheory.Integrable (fun x => (TIN.HeatFlow.smooth B f).p s x * (1 + ‖x‖ ^ 2)) MeasureTheory.volume
+'TIN.HeatBoundary.weighted_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.HeatBounds.uniform_log.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E] {ι : Type u_2}
+  [Fintype ι] [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] (B : OrthonormalBasis ι ℝ E) {f : E → ℝ}
+  (hf : MeasureTheory.Integrable f MeasureTheory.volume) (hm : Measurable f) (hp : ∀ (y : E), 0 < f y)
+  (hprob : MeasureTheory.IsProbabilityMeasure (TIN.HeatBoundary.law f))
+  (h₂ : MeasureTheory.Integrable (fun y => f y * ‖y‖ ^ 2) MeasureTheory.volume) {v : ℝ} (hv : 0 < v) (c : E) {s : ℝ}
+  (hs : 0 < s) :
+  ∃ K,
+    0 < K ∧
+      ∀ t ∈ Set.Ioo (s / 2) (2 * s),
+        ∀ (x : E),
+          ‖1 + Real.log ((TIN.HeatFlow.smooth B f).p t x / (TIN.HeatFlow.normal B v c).p t x)‖ ≤ K * (1 + ‖x‖ ^ 2)
+'TIN.HeatBounds.uniform_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.HeatEstimates.domination.{u_1, u_2} {ι : Type u_1} {E : Type u_2} [Fintype ι] [NormedAddCommGroup E]
+  [InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] (B : OrthonormalBasis ι ℝ E)
+  {f : E → ℝ} {v : ℝ} (hf : MeasureTheory.Integrable f MeasureTheory.volume) (hm : Measurable f)
+  (hp : ∀ (y : E), 0 < f y) (hprob : MeasureTheory.IsProbabilityMeasure (TIN.HeatBoundary.law f))
+  (h₂ : MeasureTheory.Integrable (fun y => f y * ‖y‖ ^ 2) MeasureTheory.volume) (hv : 0 < v) (c : E) (s : ℝ) :
+  0 < s →
+    ∃ U ∈ nhds s,
+      ∃ g,
+        MeasureTheory.Integrable g MeasureTheory.volume ∧
+          ∀ᵐ (x : E), ∀ t ∈ U, ‖TIN.HeatFlow.rate (TIN.HeatFlow.smooth B f) (TIN.HeatFlow.normal B v c) t x‖ ≤ g x
+'TIN.HeatEstimates.domination' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.HeatFlow.canonical_flows.{u_1, u_2, u_3} {ι : Type u_1} {E : Type u_2} [Fintype ι] [NormedAddCommGroup E]
+  [InnerProductSpace ℝ E] {B : OrthonormalBasis ι ℝ E} [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E]
+  {J : Type u_3} [Fintype J] {α : J → ℝ} {x : J → E} {ω w : ℝ} {p : TIN.Coercive.Params J E} (hw : 0 < w)
+  (hα : ∀ (j : J), 0 < α j) (ha : ∑ j, α j = 1) (hω : 0 < ω) (hω₁ : ω ≤ 1)
+  (hp : ∀ (z : TIN.Coercive.Params J E), TIN.Coercive.objective α x w ω p ≤ TIN.Coercive.objective α x w ω z) {R t : ℝ}
+  (hR : 0 < R) (ht : 0 < t) (ho : TIN.HeatFlow.Analytic B (TIN.HeatFlow.output w α x ω p) R 0)
+  (hc : ∀ (j : J), TIN.HeatFlow.Analytic B (TIN.HeatFlow.row w α x ω p j) t (x j))
+  (hd : ∀ (j : J) (i : ι) (y : E), LineDifferentiableAt ℝ (TIN.Stationary.density α x ω p j) y (B i))
+  (hi :
+    ∀ (j : J) (i : ι),
+      MeasureTheory.Integrable (fun y => lineDeriv ℝ (TIN.Stationary.density α x ω p j) y (B i))
+        (TIN.KernelDPI.white E w)) :
+  have r := TIN.Stationary.density α x ω p;
+  have u := TIN.Variational.mix α r;
+  TIN.Heat.Flow R
+      (TIN.Variational.kl (TIN.KernelDPI.white E w) u (TIN.Stationary.outRef w R (TIN.FiniteCost.logRatio E w R)))
+      (TIN.HeatFlow.predictedNorm B (TIN.HeatFlow.output w α x ω p) (TIN.HeatFlow.densityGradient B w u) R 0) ∧
+    TIN.Heat.Flow t
+      (∑ j,
+        α j *
+          TIN.Variational.kl (TIN.KernelDPI.white E w) (r j)
+            (TIN.Stationary.condRef x w t (TIN.FiniteCost.logRatio E w t) j))
+      fun s =>
+      ∑ j,
+        α j *
+          TIN.HeatFlow.predictedNorm B (TIN.HeatFlow.row w α x ω p j) (TIN.HeatFlow.densityGradient B w (r j)) t (x j) s
+'TIN.HeatFlow.canonical_flows' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.HeatFlux.flux_pair.{u_1, u_2} {ι : Type u_1} {E : Type u_2} [Fintype ι] [NormedAddCommGroup E]
+  [InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] {s v : ℝ} {f : E → ℝ}
+  (B : OrthonormalBasis ι ℝ E) (hf : MeasureTheory.Integrable f MeasureTheory.volume) (hm : Measurable f)
+  (hp : ∀ (y : E), 0 < f y) (hprob : MeasureTheory.IsProbabilityMeasure (TIN.HeatBoundary.law f))
+  (h₂ : MeasureTheory.Integrable (fun y => f y * ‖y‖ ^ 2) MeasureTheory.volume) (hv : 0 < v) (c : E) (hs : 0 < s) :
+  (∀ (i : ι),
+      MeasureTheory.Integrable (TIN.HeatFlow.flux (TIN.HeatFlow.smooth B f) (TIN.HeatFlow.normal B v c) s i)
+        MeasureTheory.volume) ∧
+    ∀ (i : ι),
+      MeasureTheory.Integrable (TIN.HeatFlow.fluxDeriv (TIN.HeatFlow.smooth B f) (TIN.HeatFlow.normal B v c) s i)
+        MeasureTheory.volume
+'TIN.HeatFlux.flux_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.HeatLimit.final_white.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E]
+  [MeasurableSpace E] [BorelSpace E] (μ : MeasureTheory.Measure E) [MeasureTheory.IsProbabilityMeasure μ] {v : ℝ}
+  (hv : 0 ≤ v) (hμ : MeasureTheory.Integrable (fun x => ‖x‖ ^ 2) μ) :
+  Filter.Tendsto
+    (fun s => (InformationTheory.klDiv (μ.conv (TIN.KernelDPI.white E s)) (TIN.KernelDPI.white E (v + s))).toReal)
+    Filter.atTop (nhds 0)
+'TIN.HeatLimit.final_white' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.HeatPrediction.predictedNorm_project.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] {s : ℝ} {f : E → ℝ} {ι : Type u_2} [Fintype ι]
+  (B : OrthonormalBasis ι ℝ E) [MeasureTheory.IsProbabilityMeasure (TIN.HeatBoundary.law f)] {df : ι → E → ℝ} {v : ℝ}
+  {c : E} (hf : MeasureTheory.Integrable f MeasureTheory.volume) (hm : Measurable f) (hp : ∀ (y : E), 0 < f y)
+  (hs : 0 < s)
+  (hz : ∀ (i : ι), MeasureTheory.MemLp (TIN.HeatPrediction.initial B f df v c i) 2 (TIN.HeatBoundary.law f)) :
+  TIN.HeatFlow.predictedNorm B f df v c s = ∑ i, ‖TIN.HeatPrediction.projected (TIN.HeatBoundary.law f) s ⋯‖ ^ 2
+'TIN.HeatPrediction.predictedNorm_project' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Hessian.minimizer_unique.{u_1, u_2} {ι : Type u_1} {E : Type u_2} [Fintype ι] [NormedAddCommGroup E]
+  [InnerProductSpace ℝ E] {v ω : ℝ} {α : ι → ℝ} [Nonempty ι] [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E]
+  (hα : ∀ (i : ι), 0 < α i) (hs : ∑ i, α i = 1) (hv : 0 < v) (hω : 0 < ω) (hω₁ : ω ≤ 1) {x : ι → E}
+  {p r : TIN.Coercive.Params ι E}
+  (hp : ∀ (z : TIN.Coercive.Params ι E), TIN.Coercive.objective α x v ω p ≤ TIN.Coercive.objective α x v ω z)
+  (hr : ∀ (z : TIN.Coercive.Params ι E), TIN.Coercive.objective α x v ω r ≤ TIN.Coercive.objective α x v ω z) : p = r
+'TIN.Hessian.minimizer_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.InteriorCurve.interior {P : ℝ} {n : ℕ} {η : ℝ} {ρ : MeasureTheory.Measure (EuclideanSpace ℝ (Fin n))}
+  [MeasureTheory.IsProbabilityMeasure ρ] (_hn : 0 < n) (hP : 0 < P) (hx : TIN.EntropyKL.Centered ρ P)
+  (hη : η ∈ Set.Ioo 0 1) : DifferentiableAt ℝ (TIN.ScalarNormalize.value ρ P) η
+'TIN.InteriorCurve.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Interpolation.transfer3821 {P₁ P₂ q₁ q₂ : ℝ} (hs : TIN.Interpolation.Samples3821)
+  (hb : TIN.Scaling.Box 10 0.3821 P₁ P₂ q₁ q₂) : TIN.Scaling.Transfer TIN.Mixture.m3821 26e-6 10 0.3821 P₁ P₂ q₁ q₂
+'TIN.Interpolation.transfer3821' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.LocalData.local_of_scores.{u_1, u_2, u_3} {ι : Type u_1} {J : Type u_2} {E : Type u_3} [Fintype ι] [Fintype J]
+  [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] {m τ a : ℝ}
+  {α : J → ℝ} {x : J → E} (B : OrthonormalBasis ι ℝ E) (hα : ∀ (j : J), 0 < α j) (hs : ∑ j, α j = 1) (hm : 0 < m)
+  (hτ : 0 < τ) (hτ1 : τ < 1) (ha : 1 ≤ a) (hscores : TIN.LocalData.Estimates B α x m) :
+  TIN.FiniteEnvelope.Local α x m τ a
+'TIN.LocalData.local_of_scores' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.LocalReceiver.full_facts {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂)
+  (h : TIN.LocalReceiver.LocalData) (n : ℕ) (e : TIN.Deficits.Block) (hn : 0 < n)
+  (he : TIN.PhysicalCode.Full c g₁ g₂ n e) : TIN.Chord.BlockFacts c n e
+'TIN.LocalReceiver.full_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.LogCoordinates.power_iff {P c g : ℝ} (hc : 0 < c) (hP : 0 < P) (hg : 0 < g) (hF : TIN.Asymptotic.F P (g ^ 2) = 0) :
+  TIN.LogCoordinates.pLog c < P ↔ c < g ^ 2 * P
+'TIN.LogCoordinates.power_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Endpoint.lowerSemicontinuous_D.{u_1} {E : Type u_1} [MeasurableSpace E] [TopologicalSpace E] [BorelSpace E]
+  [TopologicalSpace.PseudoMetrizableSpace E] : LowerSemicontinuous TIN.Endpoint.D
+'TIN.Endpoint.lowerSemicontinuous_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.MainResults.theorem_three {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} (h : TIN.EnvelopeReceiver.Envelopes)
+  (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂) (hp : 0 < c.P₁) (hq : 0 < c.P₂) (h₁ : 0 < c.q₁) (h₂ : 0 < c.q₂)
+  (ho : TIN.Coordinates.signalFraction c.P₂ c.q₁ c.P₁ ≤ TIN.Coordinates.signalFraction c.P₁ c.q₂ c.P₂) :
+  have pass :=
+    TIN.Weights.closedTest (TIN.Coordinates.signalFraction c.P₁ c.q₂ c.P₂)
+      (TIN.Coordinates.signalFraction c.P₂ c.q₁ c.P₁) (TIN.Coordinates.gainRatio c.q₁ c.q₂ c.P₁ c.P₂)
+      (TIN.Coordinates.gainRatio c.q₂ c.q₁ c.P₂ c.P₁);
+  (TIN.Weighted.W c (TIN.PhysicalCode.Full c g₁ g₂) ↔ pass) ∧
+    (TIN.Weighted.W c (TIN.DiagonalSufficiency.Diagonal c g₁ g₂) ↔ pass) ∧
+      (pass → sSup (TIN.Operational.ratesFor c g₁ g₂) = c.rate)
+'TIN.MainResults.theorem_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Martingale.gradient_increment.{u_1, u_2, u_3} {I : Type u_1} {E : Type u_2} {Ω : Type u_3} [NormedAddCommGroup E]
+  [InnerProductSpace ℝ E] {m m' m₀ : MeasurableSpace Ω} {μ : MeasureTheory.Measure Ω} [CompleteSpace E] [Fintype I]
+  (hm : m ≤ m₀) (hm' : m' ≤ m₀) (P H H' G G' : Matrix I I ℝ) (T R R' N : I → ↥(MeasureTheory.Lp E 2 μ))
+  (hR : ∀ (i : I), MeasureTheory.AEStronglyMeasurable (↑↑(R i)) μ) (hN : TIN.Martingale.posterior hm N = 0)
+  (hc : R' = R + TIN.Martingale.act (H' - H) T + N) (hs : TIN.Martingale.posterior ⋯ T = TIN.Martingale.posterior hm' T)
+  (hg : 2 • G = Matrix.gram ℝ (TIN.Martingale.estimate P H (TIN.Martingale.posterior hm T) R))
+  (hg' : 2 • G' = Matrix.gram ℝ (TIN.Martingale.estimate P H' (TIN.Martingale.posterior hm' T) R')) :
+  2 • (G' - G) =
+      Matrix.gram ℝ
+        (TIN.Martingale.estimate P H' (TIN.Martingale.posterior hm' T) R' -
+          TIN.Martingale.estimate P H (TIN.Martingale.posterior hm T) R) ∧
+    G ≤ G'
+'TIN.Martingale.gradient_increment' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.MatrixContinuity.boundary.{u_1} {P : TIN.Gram.Mat2} {L R : ℝ} {ι : Type u_1} [Fintype ι] [Nonempty ι] {p : ι → ℝ}
+  {n : ℕ} (hP : Matrix.PosDef P) (hdiag : P⁻¹ = !![L, 0; 0, R]) (hp : ∀ (i : ι), 0 < p i) (h1 : ∑ i, p i = 1)
+  (x : ι → Fin 2 × Fin n → ℝ) (v : TIN.PathIntegral.Vertex) :
+  TIN.Edges.PSD v.a v.b v.c →
+    TIN.Edges.PD (L - v.a) (-v.b) (R - v.c) →
+      Filter.Tendsto (fun ε => TIN.PathIntegral.regular (TIN.MatrixContinuity.joint P p x) ε v)
+        (nhdsWithin 0 (Set.Ioi 0)) (nhds (TIN.MatrixContinuity.joint P p x v.a v.b v.c))
+'TIN.MatrixContinuity.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.MatrixCurve.chain.{u_1} {ι : Type u_1} [Fintype ι] {p : ι → ℝ} {n : ℕ} {P : TIN.Gram.Mat2} [Nonempty ι] {L R : ℝ}
+  (hP : Matrix.PosDef P) (hdiag : P⁻¹ = !![L, 0; 0, R]) (hp : ∀ (i : ι), 0 < p i) (h1 : ∑ i, p i = 1)
+  (x : ι → Fin 2 × Fin n → ℝ) {a b c : ℝ → ℝ} {u da db dc : ℝ} (hi : TIN.PathIntegral.interior L R (a u) (b u) (c u))
+  (ha : HasDerivAt a da u) (hb : HasDerivAt b db u) (hc : HasDerivAt c dc u) :
+  have g := TIN.MatrixCurve.gradient P p x (a u) (b u) (c u);
+  HasDerivAt (fun t => TIN.MatrixContinuity.joint P p x (a t) (b t) (c t)) (da * g.a + 2 * db * g.b + dc * g.c) u
+'TIN.MatrixCurve.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.MatrixDiagonal.offdiag.{u_1, u_2} {ι : Type u_1} {κ : Type u_2} {n : ℕ} [Fintype ι] [Fintype κ] (p : ι → ℝ)
+  (q : κ → ℝ) (x : ι → TIN.MatrixDiagonal.Vec n) (y : κ → TIN.MatrixDiagonal.Vec n) {A B : ℝ} (hA : 0 < A) (hB : 0 < B)
+  {a c : ℝ} (ha : a ∈ Set.Ioo 0 (1 / A)) (hc : c ∈ Set.Ioo 0 (1 / B)) :
+  (TIN.MatrixCurve.gradient !![A, 0; 0, B] (TIN.MatrixDiagonal.weights p q) (TIN.MatrixDiagonal.points x y) a 0 c).b = 0
+'TIN.MatrixDiagonal.offdiag' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.MatrixKL.gram_path.{u_1, u_4} {ι : Type u_1} [Fintype ι] {p : ι → ℝ} [Nonempty ι] {n : Type u_4} [Fintype n]
+  (hp : ∀ (i : ι), 0 < p i) (h1 : ∑ i, p i = 1) (x : ι → n → ℝ) {A : ℝ → Matrix n n ℝ} {B : Matrix n n ℝ} {t : ℝ}
+  (ha : HasDerivAt A B t) :
+  HasDerivAt (fun s => (TIN.MatrixKL.matrixMutualInfo p x (A s)).toReal)
+    (TIN.Gram.pairing (TIN.MatrixMI.errorMatrix p (A t) x) (B.transpose * A t + (A t).transpose * B) / 2) t
+'TIN.MatrixKL.gram_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.MatrixMI.gram_path_within.{u_1, u_4} {ι : Type u_1} [Fintype ι] {p : ι → ℝ} [Nonempty ι] {n : Type u_4} [Fintype n]
+  (hp : ∀ (i : ι), 0 < p i) (h1 : ∑ i, p i = 1) (x : ι → n → ℝ) {A : ℝ → Matrix n n ℝ} {B : Matrix n n ℝ} {t : ℝ}
+  {s : Set ℝ} (ha : HasDerivWithinAt A B s t) :
+  HasDerivWithinAt (fun u => TIN.MatrixMI.matrixInfo p x (A u))
+    (TIN.Gram.pairing (TIN.MatrixMI.errorMatrix p (A t) x) (B.transpose * A t + (A t).transpose * B) / 2) s t
+'TIN.MatrixMI.gram_path_within' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.MatrixMono.mono.{u_1} {ι : Type u_1} [Fintype ι] {n : ℕ} {p : ι → ℝ} {P : TIN.Gram.Mat2} {L R : ℝ} [Nonempty ι]
+  (hP : Matrix.PosDef P) (hdiag : P⁻¹ = !![L, 0; 0, R]) (hp : ∀ (i : ι), 0 < p i) (h1 : ∑ i, p i = 1)
+  (x : ι → Fin 2 × Fin n → ℝ) (hm : ∀ (k l : Fin 2), ∑ i, p i * ∑ j, x i (k, j) * x i (l, j) = ↑n * P k l)
+  {a b c a' b' c' : ℝ} (hi : TIN.PathIntegral.interior L R a b c) (hi' : TIN.PathIntegral.interior L R a' b' c')
+  (hle : TIN.Edges.PSD (a' - a) (b' - b) (c' - c)) :
+  have g := TIN.MatrixCurve.gradient P p x a b c;
+  have g' := TIN.MatrixCurve.gradient P p x a' b' c';
+  TIN.Edges.PSD (g'.a - g.a) (g'.b - g.b) (g'.c - g.c)
+'TIN.MatrixMono.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.MatrixProductLaw.add.{u_1, u_2, u_3} {ι : Type u_1} {κ : Type u_2} {E : Type u_3} [Fintype ι] [Fintype κ]
+  [AddMonoid E] [MeasurableSpace E] [MeasurableAdd₂ E] (p : ι → ℝ) (q : κ → ℝ) (x : ι → E) (y : κ → E)
+  (hp : ∀ (i : ι), 0 ≤ p i) (_hq : ∀ (j : κ), 0 ≤ q j) :
+  (TIN.MatrixKL.law (TIN.MatrixDiagonal.weights p q) fun ij => x ij.1 + y ij.2) =
+    (TIN.MatrixKL.law p x).conv (TIN.MatrixKL.law q y)
+'TIN.MatrixProductLaw.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.MatrixTerminal.terminal.{u_1, u_2} {ι : Type u_1} [Fintype ι] {p : ι → ℝ} {n : ℕ} [Nonempty ι] {κ : Type u_2}
+  [Fintype κ] [Nonempty κ] {q : κ → ℝ} (hp : ∀ (i : ι), 0 < p i) (h1 : ∑ i, p i = 1) (hq : ∀ (j : κ), 0 < q j)
+  (h2 : ∑ j, q j = 1) (x : ι → EuclideanSpace ℝ (Fin n)) (y : κ → EuclideanSpace ℝ (Fin n)) {P q₀ Q r a g : ℝ}
+  (hP : 0 < P) (hr₁ : 0 < q₀) (hQ : 0 < Q) (hr : 0 < r) (hg : g ^ 2 = r)
+  (hx : TIN.EntropyKL.Centered (TIN.MatrixKL.law p x) P) (hy : TIN.EntropyKL.Centered (TIN.MatrixKL.law q y) Q)
+  (ha : 0 < a) (hax : a ≤ 1 / (TIN.Scaling.fraction (q₀ * P) + TIN.Scaling.rho P q₀ Q r)) :
+  have c := TIN.Scaling.rho P q₀ Q r * a;
+  TIN.MatrixContinuity.joint !![TIN.Scaling.fraction (q₀ * P), 0; 0, TIN.Scaling.fraction (r * Q)]
+      (TIN.MatrixDiagonal.weights p q)
+      (TIN.MatrixDiagonal.points (fun i => √(q₀ / (1 + q₀ * P)) • x i) fun j => (g / √(1 + r * Q)) • y j) a (√(a * c))
+      c ≤
+    TIN.EntropyKL.entropy (ProbabilityTheory.stdGaussian (EuclideanSpace ℝ (Fin n))) -
+      TIN.Deficits.h n
+        (TIN.EntropyKL.entropy ((TIN.MatrixKL.law p x).conv (TIN.KernelDPI.noisy g (TIN.MatrixKL.law q y))))
+        (P + (1 + r * Q))
+'TIN.MatrixTerminal.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.MessageCount.exists_counts {P Q ε : ℝ} (hp : 0 < P) (hq : 0 < Q) (he : 0 < ε) (g₁ g₂ : ℝ) :
+  ∃ p q δ,
+    0 < p ∧
+      0 < q ∧
+        p < P ∧
+          q < Q ∧
+            0 < δ ∧
+              ∀ᶠ (n : ℕ) in Filter.atTop,
+                ∃ M N,
+                  0 < M ∧
+                    0 < N ∧
+                      TIN.TimeDivision.tinRate (g₁ ^ 2) (g₂ ^ 2) P Q - ε ≤ (Real.log ↑M + Real.log ↑N) / ↑n ∧
+                        ↑(M - 1) * (1 / Real.exp (↑n * (Real.log (1 + p / (1 + g₂ ^ 2 * q)) / 2 - δ))) ≤ ε / 8 ∧
+                          ↑(N - 1) * (1 / Real.exp (↑n * (Real.log (1 + q / (1 + g₁ ^ 2 * p)) / 2 - δ))) ≤ ε / 8
+'TIN.MessageCount.exists_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Mixture.noAtoms3821 (i : Fin 15) (k : Fin 66) :
+  have e := (TIN.Mixture.m3821.path i).edge k;
+  (e.d₀ = e.d₁ → e.d₀ = 0) ∧ (e.s₀ = e.s₁ → e.s₀ = 0) ∧ (e.u₀ = e.u₁ → e.u₀ = 0 ∨ e.K = 0)
+'TIN.Mixture.noAtoms3821' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Mollify.approximate.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E] [MeasurableSpace E]
+  [BorelSpace E] [FiniteDimensional ℝ E] {μ : MeasureTheory.Measure E} [μ.IsAddHaarMeasure] {f W : E → ℝ}
+  (hf : MeasureTheory.MemLp f 2 μ) (hW : Continuous W) (K : Set E) (hK : IsCompact K) (ε : ℝ) (hε : 0 < ε) :
+  ∃ φ,
+    ContDiff ℝ (↑⊤) φ ∧
+      HasCompactSupport φ ∧
+        ∫ (x : E) in K, (f x - MeasureTheory.convolution f φ (ContinuousLinearMap.lsmul ℝ ℝ) μ x) ^ 2 ∂μ ≤ ε ∧
+          ∫ (x : E) in K, (W x * f x - MeasureTheory.convolution (W * f) φ (ContinuousLinearMap.lsmul ℝ ℝ) μ x) ^ 2 ∂μ ≤
+            ε
+'TIN.Mollify.approximate' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.NormMoments.centered_moment.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] {v : ℝ} (hv : 0 < v) :
+  ∫ (x : E), (‖x‖ ^ 2 - ↑(Module.finrank ℝ E) * v) ^ 2 ∂TIN.KernelDPI.white E v = 2 * ↑(Module.finrank ℝ E) * v ^ 2
+'TIN.NormMoments.centered_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Observation.finite_input_second.{u_1, u_2} {ι : Type u_1} [Fintype ι] {K : Type u_2} [Fintype K] [MeasurableSpace K]
+  [MeasurableSingletonClass K] (ρ : MeasureTheory.Measure K) [MeasureTheory.IsProbabilityMeasure ρ]
+  (x : K → EuclideanSpace ℝ ι) (i k : ι) :
+  ∫ (y : EuclideanSpace ℝ ι), y.ofLp i * y.ofLp k ∂MeasureTheory.Measure.map x ρ =
+    ∑ a, ρ.real {a} * ((x a).ofLp i * (x a).ofLp k)
+'TIN.Observation.finite_input_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Operational.axis_pair {u v : ℝ} (a b : Bool) (hz : u = 0 ∨ v = 0)
+  (hs :
+    ∀ ⦃q t P Q : ℝ⦄ (hc : TIN.TimeDivision.Compatible u v q t P Q),
+      TIN.Model.Sharing (TIN.Model.channel hc)
+        (TIN.Operational.ratesFor (TIN.Model.channel hc) (TIN.Operational.gain a q) (TIN.Operational.gain b t))) :
+  TIN.Encoding.OnPair (TIN.Operational.family a b) u v
+'TIN.Operational.axis_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Padding.padding {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂) :
+  TIN.Deficits.Padding c (TIN.Padding.Admissible c g₁ g₂) (TIN.Padding.Full c g₁ g₂)
+'TIN.Padding.padding' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.PathIntegral.mixture_bound {L R : ℝ} {G : ℝ → ℝ → ℝ → ℝ} {D : ℝ → ℝ → ℝ → TIN.PathIntegral.Gradient}
+  {C : TIN.PathData.Corner} {f g : ℝ → ℝ} {κ : ℝ} {total : ℕ} {ps : List TIN.PathData.Path}
+  (hm : TIN.PathCheck.Mixture C total ps) (hκ : κ ∈ Set.Icc 0 1) (hL : TIN.PathCheck.phys C C.L ≤ L)
+  (h : TIN.PathIntegral.Calculus L R G D (TIN.PathIntegral.profile f) (TIN.PathIntegral.profile g))
+  (hdiag : ∀ x ∈ Set.Ico 0 L, ∀ y ∈ Set.Ico 0 R, G x 0 y = f x + g y) :
+  TIN.PathIntegral.mixturePayoff f g ((TIN.Mixture.fromLibrary hm).scale κ) ≤ TIN.PathIntegral.scaledEndpoint G C κ
+'TIN.PathIntegral.mixture_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.PhysicalCode.trial_realizes {M N n : ℕ} (hn : 0 < n) (hM : 0 < M) (hN : 0 < N) (x : Fin M → Fin n → ℝ)
+  (y : Fin N → Fin n → ℝ) (g₁ g₂ : ℝ) (f₁ : TIN.PhysicalCode.Space n → Fin M) (f₂ : TIN.PhysicalCode.Space n → Fin N)
+  (hf₁ : Measurable f₁) (hf₂ : Measurable f₂) :
+  TIN.PhysicalCode.Realizes g₁ g₂ (TIN.PhysicalCode.trial hn hM hN x y g₁ g₂ f₁ f₂ hf₁ hf₂)
+'TIN.PhysicalCode.trial_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.PhysicalDiagonal.theorem_three {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂)
+  (h₁ : 0 < c.P₁) (h₂ : 0 < c.P₂) (hq₁ : 0 < c.q₁) (hq₂ : 0 < c.q₂)
+  (hord : TIN.Coordinates.signalFraction c.P₂ c.q₁ c.P₁ ≤ TIN.Coordinates.signalFraction c.P₁ c.q₂ c.P₂)
+  (hp : TIN.PhysicalCode.Paths c g₁ g₂) :
+  TIN.Weighted.W c (TIN.PhysicalCode.Full c g₁ g₂) ↔
+    TIN.Weights.closedTest (TIN.Coordinates.signalFraction c.P₁ c.q₂ c.P₂)
+      (TIN.Coordinates.signalFraction c.P₂ c.q₁ c.P₁) (TIN.Coordinates.gainRatio c.q₁ c.q₂ c.P₁ c.P₂)
+      (TIN.Coordinates.gainRatio c.q₂ c.q₁ c.P₂ c.P₁)
+'TIN.PhysicalDiagonal.theorem_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Pinsker.endpoint.{u_1} {E : Type u_1} [MeasurableSpace E] [TopologicalSpace E] [OpensMeasurableSpace E] [Add E]
+  [MeasurableAdd₂ E] {τ a m : ℝ} {K V : ℝ → ℝ} {J R : ℝ → MeasureTheory.ProbabilityMeasure (E × E)}
+  {G : ℝ → MeasureTheory.ProbabilityMeasure E} {P Q : MeasureTheory.ProbabilityMeasure E} (hm : 0 < m) (hτ : 0 < τ)
+  (hτ1 : τ < 1) (ha : 1 ≤ a)
+  (hK : ∀ t ∈ Set.Ico τ 1, 0 < K t ∧ TIN.Sharp.weight τ a t * TIN.Sharp.H m t (K t) = a * TIN.Sharp.h0 m)
+  (hV : AntitoneOn V (Set.Ico τ 1))
+  (hcost :
+    ∀ t ∈ Set.Ico τ 1,
+      TIN.Endpoint.D (TIN.Endpoint.output (J t), G t) ≠ ⊤ ∧
+        TIN.Endpoint.D (J t, R t) ≠ ⊤ ∧
+          V t =
+            TIN.Sharp.weight τ a t * (TIN.Endpoint.D (TIN.Endpoint.output (J t), G t)).toReal +
+              TIN.Sharp.weight τ a t * K t * (TIN.Endpoint.D (J t, R t)).toReal)
+  (hN : Filter.Tendsto (fun t => TIN.Endpoint.output (R t)) (nhdsWithin 1 (Set.Iio 1)) (nhds P))
+  (hG : Filter.Tendsto G (nhdsWithin 1 (Set.Iio 1)) (nhds Q)) (hlsc : LowerSemicontinuousAt TIN.Endpoint.D (P, Q)) :
+  TIN.Endpoint.D (P, Q) ≠ ⊤ ∧ a * (TIN.Endpoint.D (P, Q)).toReal ≤ V τ
+'TIN.Pinsker.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Posterior.block_mmse_order.{u_3, u_4} {I : Type u_3} {J : Type u_4} [Fintype I] [Fintype J] [DecidableEq I]
+  [DecidableEq J] (ν : MeasureTheory.Measure (TIN.Posterior.Vec (I × J))) [MeasureTheory.IsProbabilityMeasure ν]
+  (hν : MeasureTheory.MemLp id 2 ν) {P A A' : Matrix I I ℝ} (hP : P.PosDef) (hA : A.PosSemidef) (hle : A ≤ A')
+  (T : I → ↥(MeasureTheory.Lp (TIN.Posterior.Vec J) 2 (TIN.Posterior.pairLaw ν A A')))
+  (hT : ∀ (i : I), ↑↑(T i) =ᵐ[TIN.Posterior.pairLaw ν A A'] fun p => (TIN.Observation.blockProj J i) p.1)
+  (hm :
+    ∀ (i k : I), ∑ j, ∫ (x : TIN.Posterior.Vec (I × J)), x.ofLp (i, j) * x.ofLp (k, j) ∂ν = ↑(Fintype.card J) * P i k) :
+  (1 + P * A) * (↑(Fintype.card J) • (P⁻¹ + A)⁻¹ - Matrix.gram ℝ (T - TIN.Martingale.posterior ⋯ T)) * (1 + A * P) ≤
+    (1 + P * A') * (↑(Fintype.card J) • (P⁻¹ + A')⁻¹ - Matrix.gram ℝ (T - TIN.Martingale.posterior ⋯ T)) * (1 + A' * P)
+'TIN.Posterior.block_mmse_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Profiles.deficit3821 {E₁ E₂ P₁ P₂ q₁ q₂ : ℝ} (F G : TIN.Profiles.Curve) (hs : TIN.Interpolation.Samples3821)
+  (hb : TIN.Scaling.Box 10 0.3821 P₁ P₂ q₁ q₂) (hq₁ : 0 < q₁) (hq₂ : 0 < q₂)
+  (hr : TIN.Profiles.ChannelRows TIN.PathData.corner3821 0.3821 P₁ P₂ q₁ q₂ F G E₁ E₂) :
+  F.D (TIN.Scaling.fraction (q₁ * P₁)) + G.D (TIN.Scaling.fraction (q₂ * P₂)) ≤ E₁ + E₂
+'TIN.Profiles.deficit3821' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Quantize.receiver_of_finite.{u_1, u_2} {Ω : Type u_1} {E : Type u_2} [mΩ : MeasurableSpace Ω] [NormedAddCommGroup E]
+  [mE : MeasurableSpace E] [BorelSpace E] [SecondCountableTopology E] {X Y : Ω → E} [NormedSpace ℝ E] [CompleteSpace E]
+  (M : MeasureTheory.ProbabilityMeasure Ω) {Z : Ω → E} {Q : MeasureTheory.ProbabilityMeasure E} {m τ out noise : ℝ}
+  (hX : Measurable X) (h₂ : MeasureTheory.MemLp X 2 ↑M) (hY : (↑M)[Y | MeasurableSpace.comap X mE] =ᵐ[↑M] X)
+  (hZ : Measurable Z) (ho : 0 ≤ out) (hn : 0 ≤ noise)
+  (hf :
+    ∀ (B : Ω → E),
+      Measurable B →
+        (Set.range B).Finite →
+          MeasureTheory.MemLp B 2 ↑M →
+            (↑M)[Y | MeasurableSpace.comap B mE] =ᵐ[↑M] B →
+              ∃ c,
+                0 ≤ c ∧
+                  c ≤ noise + (∫ (x : Ω), ‖B x - X x‖ ^ 2 ∂↑M) / (2 * τ) ∧
+                    ∀ (a : ℝ), 1 ≤ a → a ≤ (1 + m) / (m + τ) → TIN.Comparison.Realized (M.map (B + Z)) Q m τ a out c) :
+  TIN.Chord.Comparison m τ out (TIN.Endpoint.D (M.map (X + Z), Q)).toReal noise
+'TIN.Quantize.receiver_of_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.RampData.lower_entries {C : TIN.PathData.Corner} {ps : List TIN.PathData.Path} {n : ℕ}
+  (hm : TIN.PathCheck.Mixture C n ps) (hh : 0 < C.mult) (hn : 0 < n) (rows : List TIN.Suffix.Row) (a₀ cp₀ cm₀ : ℕ)
+  (hl :
+    ∀ (own : Bool),
+      ∀ i ∈ (0, a₀, cp₀, cm₀, 0) :: rows,
+        (if own = true then ↑(TIN.Suffix.a i) else ↑(TIN.Suffix.cp i) - ↑(TIN.Suffix.cm i)) * ↑TIN.RampData.scale *
+            ↑(TIN.PathCheck.unitDen C) ≤
+          TIN.RampData.total (TIN.RampData.library C own ps) (TIN.Suffix.z i * C.mult) * 10 ^ 40) :
+  TIN.GridCoverage.LowerEntries (TIN.Mixture.fromLibrary hm) (↑n * 10 ^ 40) rows a₀ cp₀ cm₀
+'TIN.RampData.lower_entries' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.RampData.library_bound {C : TIN.PathData.Corner} {ps : List TIN.PathData.Path} {n : ℕ}
+  (hm : TIN.PathCheck.Mixture C n ps) (hh : 0 < TIN.PathCheck.unitDen C) (hn : 0 < n) (own : Bool) (z : ℕ) :
+  TIN.RampData.total (TIN.RampData.library C own ps) z ≤
+    ↑n * ↑TIN.RampData.scale * ↑(TIN.PathCheck.unitDen C) *
+      if own = true then TIN.Interpolation.own (TIN.Mixture.fromLibrary hm) (TIN.PathCheck.phys C z)
+      else TIN.Interpolation.cross (TIN.Mixture.fromLibrary hm) (TIN.PathCheck.phys C z)
+'TIN.RampData.library_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.RampData.path_bound (C : TIN.PathData.Corner) (hh : 0 < TIN.PathCheck.unitDen C) (upper own : Bool) (b : ℕ)
+  (p : TIN.PathData.Path) (hp : TIN.PathCheck.ValidPath C p) (z : ℕ) :
+  have v := ↑b * ↑TIN.RampData.scale * ↑(TIN.PathCheck.unitDen C) * TIN.RampData.profile C own p z;
+  have w := TIN.RampData.total (TIN.RampData.events C upper own b p) z;
+  if upper = true then v ≤ w else w ≤ v
+'TIN.RampData.path_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.RampData.segment_bound (C : TIN.PathData.Corner) (hh : 0 < TIN.PathCheck.unitDen C) (upper neg : Bool)
+  (b n d a c z : ℕ) (hd : 0 < d) :
+  have v :=
+    ↑b * ↑TIN.RampData.scale * ↑(TIN.PathCheck.unitDen C) *
+      TIN.Interpolation.bar (if neg = true then -(TIN.PathCheck.phys C n / ↑d) else TIN.PathCheck.phys C n / ↑d)
+        (TIN.PathCheck.phys C a) (TIN.PathCheck.phys C c) (TIN.PathCheck.phys C z);
+  have w := TIN.RampData.total (TIN.RampData.segment upper neg b n d a c) z;
+  if upper = true then v ≤ w else w ≤ v
+'TIN.RampData.segment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.RampData.sorted_sound {es : List TIN.RampData.Event} (hs : TIN.RampData.sorted es = true) :
+  List.Pairwise (fun e f => f.t ≤ e.t) es
+'TIN.RampData.sorted_sound' depends on axioms: [propext, Quot.sound]
+TIN.RampData.from_sweep (C : TIN.PathData.Corner) (own : Bool) (es : List TIN.RampData.Event) (rs : List TIN.Suffix.Row)
+  (hs : List.Pairwise (fun e f => f.t ≤ e.t) es)
+  (hw : TIN.RampData.walkRows C own 8000 (TIN.PathCheck.unitDen C) TIN.RampData.empty es rs.reverse = true)
+  (i : TIN.Suffix.Row) : i ∈ rs → TIN.RampData.target C own es i
+'TIN.RampData.from_sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.RampData.cross3821 :
+  TIN.RampData.verifyColumn TIN.PathData.corner3821 false TIN.PathData.paths3821 TIN.RampData.data3821 = true
+'TIN.RampData.cross3821' depends on axioms: [propext]
+TIN.RandomCode.deterministic.{u_1} {Ω : Type u_1} [MeasurableSpace Ω] {μ : MeasureTheory.Measure Ω}
+  [MeasureTheory.IsProbabilityMeasure μ] (w : Ω → TIN.Encoding.Trial) {P Q ε β δ₁ δ₂ : ℝ} (hε : 0 < ε)
+  (hbudget : μ.real {ω | ¬(w ω).Budget P Q} ≤ β)
+  (h₁ : MeasureTheory.Integrable (fun ω => (w ω).first.error) μ ∧ ∫ (ω : Ω), (w ω).first.error ∂μ ≤ δ₁)
+  (h₂ : MeasureTheory.Integrable (fun ω => (w ω).second.error) μ ∧ ∫ (ω : Ω), (w ω).second.error ∂μ ≤ δ₂)
+  (hslack : δ₁ + δ₂ < ε * (1 - β)) : ∃ ω, (w ω).Budget P Q ∧ (w ω).code.error ≤ ε
+'TIN.RandomCode.deterministic' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.RankOne.full_endpoint {P q Q r : ℝ} (hP : 0 < P) (hq : 0 < q) (hQ : 0 < Q) (hr : 0 ≤ r) :
+  have S := P + (1 + r * Q);
+  have x := 1 / (TIN.Scaling.fraction (q * P) + TIN.Scaling.rho P q Q r);
+  have y := TIN.Scaling.rho P q Q r * x;
+  have v := ![√x, √y];
+  have D := !![TIN.Scaling.fraction (q * P), 0; 0, TIN.Scaling.fraction (r * Q)];
+  v ⬝ᵥ Matrix.mulVec D v = 1 - 1 / S ∧ TIN.Gram.gram D (Matrix.vecMulVec v v) = S • Matrix.vecMulVec v v
+'TIN.RankOne.full_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.RateBound.axis_capacity_le {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} (hg₁ : g₁ ^ 2 = c.q₁) (hg₂ : g₂ ^ 2 = c.q₂)
+  (hz : c.q₁ = 0 ∨ c.q₂ = 0) (hle : c.q₁ + c.q₂ ≤ 1) :
+  sSup (TIN.Encoding.rates (TIN.PhysicalCode.experiment c g₁ g₂) c.P₁ c.P₂) ≤ c.rate
+'TIN.RateBound.axis_capacity_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.RatePair.split {R g₁ g₂ P Q : ℝ} (hr : R ∈ TIN.Expurgate.PeakRates g₁ g₂ P Q) :
+  ∃ r₁ r₂,
+    0 ≤ r₁ ∧
+      0 ≤ r₂ ∧
+        r₁ + r₂ = R ∧
+          ∀ (k : ℕ) (δ : ℝ),
+            0 < δ →
+              ∃ w,
+                TIN.PhysicalCode.Realizes g₁ g₂ w ∧
+                  TIN.Subcode.Peak w P Q ∧
+                    k ≤ w.n ∧ w.code.error ≤ δ ∧ r₁ - δ ≤ Real.log ↑w.M / ↑w.n ∧ r₂ - δ ≤ Real.log ↑w.N / ↑w.n
+'TIN.RatePair.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Rescale.transition {m t : ℝ} (hm : 0 < m) (ht : 0 < t) (hΨ : TIN.Transition.Psi m t = 0) :
+  ∃ T,
+    TIN.Rescale.region m = Set.Ioc 0 T ∧ t ≤ T ∧ (t = T ↔ TIN.Transition.N m t ≤ 0) ∧ (t < T ↔ 0 < TIN.Transition.N m t)
+'TIN.Rescale.transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.ResidualGram.block_gram.{u_1, u_2, u_4, u_5} {Ω : Type u_1} [MeasurableSpace Ω] {μ : MeasureTheory.Measure Ω}
+  [MeasureTheory.IsProbabilityMeasure μ] {K : Type u_2} [Fintype K] [Nonempty K] [MeasurableSpace K]
+  [MeasurableSingletonClass K] {ρ : MeasureTheory.Measure K} [MeasureTheory.IsProbabilityMeasure ρ] {I : Type u_4}
+  {J : Type u_5} [Fintype I] [Fintype J] [DecidableEq I] [DecidableEq J] (hp : ∀ (i : K), 0 < ρ.real {i})
+  (t : K → TIN.Posterior.Vec (I × J)) {H : Matrix I I ℝ} (hH : H.PosSemidef) (X Y : Ω → TIN.Posterior.Vec (I × J))
+  (hX : Measurable X) (hY : Measurable Y)
+  (hlaw :
+    MeasureTheory.Measure.map (fun w => (X w, Y w)) μ =
+      MeasureTheory.Measure.map (fun z => (z.1, TIN.Observation.read (TIN.Observation.block J H) z.1 z.2))
+        ((MeasureTheory.Measure.map t ρ).prod (ProbabilityTheory.multivariateGaussian 0 (TIN.Observation.block J H))))
+  (T : I → ↥(MeasureTheory.Lp (TIN.Posterior.Vec J) 2 μ))
+  (hT : ∀ (i : I), ↑↑(T i) =ᵐ[μ] fun w => (TIN.Observation.blockProj J i) (X w)) :
+  Matrix.gram ℝ (T - TIN.Martingale.posterior ⋯ T) =
+    TIN.Observation.blockTrace
+      (TIN.MatrixMI.errorMatrix (fun i => ρ.real {i}) (TIN.Observation.block J (CFC.sqrt H)) fun i => (t i).ofLp)
+'TIN.ResidualGram.block_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.RestrictDecoder.exists_decoder {n M N m k : ℕ} {x : Fin M → TIN.PhysicalCode.Space n}
+  {y : Fin N → TIN.PhysicalCode.Space n} {d : TIN.Encoding.Decoder M N} {g : ℝ} (hd : TIN.PhysicalCode.Decodes d x y g)
+  (hm : 0 < m) (u : Fin m ↪ Fin M) (v : Fin k ↪ Fin N) :
+  ∃ d',
+    TIN.PhysicalCode.Decodes d' (fun i => x (u i)) (fun j => y (v j)) g ∧
+      ∀ (i : Fin m) (j : Fin k), d.prob (u i) (v j) (u i) ≤ d'.prob i j i
+'TIN.RestrictDecoder.exists_decoder' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Reveal.bound.{u_1, u_2, u_3} {J : Type u_1} {ι : Type u_2} {E : Type u_3} [Fintype J] [Fintype ι]
+  [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] {s k : ℝ}
+  {α : J → ℝ} {f : J → E → ℝ} {u Z : E → ℝ} {g : J → E → ℝ} {b : J → ℝ} (B : OrthonormalBasis ι ℝ E) (hs : 0 < s)
+  (hα : ∀ (j : J), 0 < α j) [∀ (j : J), MeasureTheory.IsProbabilityMeasure (TIN.HeatBoundary.law (f j))]
+  [MeasureTheory.IsProbabilityMeasure (TIN.HeatBoundary.law u)] (hmix : ∀ (y : E), u y = ∑ j, α j * f j y)
+  (hi : ∀ (j : J), MeasureTheory.Integrable (f j) MeasureTheory.volume) (hm : ∀ (j : J), Measurable (f j))
+  (hp : ∀ (j : J) (y : E), 0 < f j y) (hZ : MeasureTheory.MemLp Z 2 (TIN.HeatBoundary.law u))
+  (hg : ∀ (j : J), MeasureTheory.MemLp (g j) 2 (TIN.HeatBoundary.law (f j)))
+  (hz : ∀ (j : J), ∫ (y : E), g j y ∂TIN.HeatBoundary.law (f j) = 0)
+  (hstat : ∀ (j : J) (y : E), Z y + k * g j y = b j) :
+  ∫ (y : E), TIN.HeatPrediction.posterior B u Z s y ^ 2 ∂(TIN.HeatBoundary.law u).conv (TIN.KernelDPI.white E s) ≤
+    ∑ j, α j * b j ^ 2 +
+      k ^ 2 *
+        ∑ j,
+          α j *
+            ∫ (y : E),
+              TIN.HeatPrediction.posterior B (f j) (g j) s y ^
+                2 ∂(TIN.HeatBoundary.law (f j)).conv (TIN.KernelDPI.white E s)
+'TIN.Reveal.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.ScalarMMSE.smoothing.{u_1, u_2} {ι : Type u_1} {E : Type u_2} [Fintype ι] [NormedAddCommGroup E]
+  [InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] [Nonempty ι] {p : ι → ℝ}
+  (hp : ∀ (i : ι), 0 < p i) (h1 : ∑ i, p i = 1) (hn : 0 < ↑(Module.finrank ℝ E)) (x : ι → E) {R Rs η : ℝ} (hR : 0 < R)
+  (hs : R ≤ Rs) (hη : η ∈ Set.Ico 0 1) : Rs / R * TIN.ScalarMMSE.deficit p x (R / Rs * η) ≤ TIN.ScalarMMSE.deficit p x η
+'TIN.ScalarMMSE.smoothing' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.ScalarNormalize.curve_entropy.{u_1} {n : ℕ} {ι : Type u_1} [Fintype ι] {p : ι → ℝ} [Nonempty ι]
+  (hp : ∀ (i : ι), 0 < p i) (h1 : ∑ i, p i = 1) (hn : 0 < n) (x : ι → EuclideanSpace ℝ (Fin n)) {P : ℝ} (hP : 0 < P)
+  (hx : TIN.EntropyKL.Centered (TIN.MatrixKL.law p x) P) :
+  ∃ F,
+    (∀ η ∈ Set.Ico 0 1, F.D η = TIN.ScalarNormalize.value (TIN.MatrixKL.law p x) P η) ∧
+      ∀ (R : ℝ),
+        0 < R →
+          ∀ (d : ℝ),
+            d ^ 2 * P = R → ∀ a ∈ Set.Ico 0 (1 / R), TIN.ScalarNormalize.raw R p (fun i => d • x i) a = F.normalized R a
+'TIN.ScalarNormalize.curve_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.GroundState.caccioppoli.{u_1, u_2} {E : Type u_1} {J : Type u_2} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  [Fintype J] {V g χ : E → ℝ} [MeasurableSpace E] [BorelSpace E] [FiniteDimensional ℝ E] {μ : MeasureTheory.Measure E}
+  [μ.IsAddHaarMeasure] (hV : ContDiff ℝ (↑⊤) V) (hg : ContDiff ℝ (↑⊤) g) (hχ : ContDiff ℝ (↑⊤) χ)
+  (cχ : HasCompactSupport χ) (e : J → E) :
+  ∑ i, ∫ (x : E), TIN.GroundState.grad V (e i) (χ * g) x ^ 2 ∂μ =
+    ∫ (x : E), χ x ^ 2 * g x * (TIN.GroundState.W V e x * g x - ∑ i, TIN.Score.pd (e i) (TIN.Score.pd (e i) g) x) ∂μ +
+      ∑ i, ∫ (x : E), TIN.Score.pd (e i) χ x ^ 2 * g x ^ 2 ∂μ
+'TIN.GroundState.caccioppoli' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.ScoreAlgebra.weighted.{u_1, u_2} {Ω : Type u_1} {ι : Type u_2} [MeasurableSpace Ω] {μ : MeasureTheory.Measure Ω}
+  [MeasureTheory.IsProbabilityMeasure μ] {k R t : ℝ} [Fintype ι] {α b : ι → ℝ} {q f Y : Ω → ℝ} {r g N : ι → Ω → ℝ}
+  (hq : MeasureTheory.MemLp q 2 μ) (hr : ∀ (i : ι), MeasureTheory.MemLp (r i) 2 μ) (hY : MeasureTheory.MemLp Y 4 μ)
+  (hN : ∀ (i : ι), MeasureTheory.MemLp (N i) 4 μ) (hf : MeasureTheory.MemLp f 4 μ)
+  (hg : ∀ (i : ι), MeasureTheory.MemLp (g i) 4 μ) (hs : ∑ i, α i = 1) (hmix : ∀ (y : Ω), q y = ∑ i, α i * r i y)
+  (hpost : ∀ (y : Ω), q y * (f y - Y y / R) = ∑ i, α i * (r i y * (g i y - N i y / t)))
+  (ha : ∀ (i : ι) (y : Ω), f y + k * g i y = b i) (hmass : ∀ (i : ι), ∫ (y : Ω), r i y ∂μ = 1)
+  (hcg : ∀ (i : ι), ∫ (y : Ω), r i y * g i y ∂μ = 0) (hzero : ∀ (i : ι), ∫ (y : Ω), r i y * (g i y - N i y / t) ∂μ = 0)
+  (hout : ∫ (y : Ω), Y y * (q y * (f y - Y y / R)) ∂μ = -1)
+  (hnoise : ∀ (i : ι), ∫ (y : Ω), N i y * (r i y * (g i y - N i y / t)) ∂μ = -1) :
+  ∫ (y : Ω), q y * f y ^ 2 ∂μ + k * ∑ i, α i * ∫ (y : Ω), r i y * g i y ^ 2 ∂μ =
+      (∫ (y : Ω), q y * Y y ^ 2 ∂μ) / R ^ 2 - 1 / R +
+        k * ((∑ i, α i * ∫ (y : Ω), r i y * N i y ^ 2 ∂μ) / t ^ 2 - 1 / t) ∧
+    ∫ (y : Ω), q y * f y ^ 2 ∂μ = ∑ i, α i * b i ^ 2 + k ^ 2 * ∑ i, α i * ∫ (y : Ω), r i y * g i y ^ 2 ∂μ
+'TIN.ScoreAlgebra.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.ScoreEnergy.weighted.{u_1, u_2, u_3} {ι : Type u_1} {J : Type u_2} {E : Type u_3} [Fintype ι] [Fintype J]
+  [NormedAddCommGroup E] [InnerProductSpace ℝ E] [MeasurableSpace E] [BorelSpace E] [FiniteDimensional ℝ E]
+  (B : OrthonormalBasis ι ℝ E) {α : J → ℝ} {W R t k : ℝ} {q : E → ℝ} {r : J → E → ℝ} {x : J → E}
+  (hq : MeasureTheory.MemLp q 2 (TIN.KernelDPI.white E W))
+  (hr : ∀ (j : J), MeasureTheory.MemLp (r j) 2 (TIN.KernelDPI.white E W)) (ha : ∑ j, α j = 1) {f : ι → E → ℝ}
+  {g : J → ι → E → ℝ} {b : J → ι → ℝ}
+  (h :
+    ∀ (i : ι),
+      have μ := TIN.KernelDPI.white E W;
+      ∫ (y : E), q y * f i y ^ 2 ∂μ + k * ∑ j, α j * ∫ (y : E), r j y * g j i y ^ 2 ∂μ =
+          (∫ (y : E), q y * inner ℝ (y - 0) (B i) ^ 2 ∂μ) / R ^ 2 - 1 / R +
+            k * ((∑ j, α j * ∫ (y : E), r j y * inner ℝ (y - x j) (B i) ^ 2 ∂μ) / t ^ 2 - 1 / t) ∧
+        ∫ (y : E), q y * f i y ^ 2 ∂μ = ∑ j, α j * b j i ^ 2 + k ^ 2 * ∑ j, α j * ∫ (y : E), r j y * g j i y ^ 2 ∂μ) :
+  have μ := TIN.KernelDPI.white E W;
+  TIN.ScoreEnergy.F μ q f + k * TIN.ScoreEnergy.G μ α r g =
+      TIN.ScoreEnergy.shift W q 0 R + k * ∑ j, α j * TIN.ScoreEnergy.shift W (r j) (x j) t ∧
+    TIN.ScoreEnergy.F μ q f = TIN.ScoreEnergy.meanEnergy α b + k ^ 2 * TIN.ScoreEnergy.G μ α r g
+'TIN.ScoreEnergy.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.ScoreStationary.scalar.{u_1, u_2} {ι : Type u_1} {E : Type u_2} [Fintype ι] [NormedAddCommGroup E]
+  [InnerProductSpace ℝ E] {α : ι → ℝ} {W R t k ω : ℝ} {x : ι → E} {p : TIN.Coercive.Params ι E} {e : E}
+  [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] (hα : ∀ (i : ι), 0 < α i) (hs : ∑ i, α i = 1) (hω : 0 < ω)
+  (hω₁ : ω ≤ 1)
+  (hp : ∀ (z : TIN.Coercive.Params ι E), TIN.Coercive.objective α x W ω p ≤ TIN.Coercive.objective α x W ω z)
+  (hW : 0 < W) (he : ‖e‖ = 1) (hωk : ω + k * (ω - 1) = 0) (hw : (1 + k) / W = 1 / R + k / t) :
+  have μ := TIN.KernelDPI.white E W;
+  have q := TIN.Coercive.integrand α x ω p;
+  have r := TIN.Stationary.density α x ω p;
+  have f := TIN.ScoreStationary.rel W R 0 e q;
+  have g := fun i => TIN.ScoreStationary.rel W t (x i) e (r i);
+  have b := fun i => k * inner ℝ (p.2 i) e - k * inner ℝ (x i) e / t;
+  have Y := fun y => inner ℝ (y - 0) e;
+  have N := fun i y => inner ℝ (y - x i) e;
+  ∫ (y : E), q y * f y ^ 2 ∂μ + k * ∑ i, α i * ∫ (y : E), r i y * g i y ^ 2 ∂μ =
+      (∫ (y : E), q y * Y y ^ 2 ∂μ) / R ^ 2 - 1 / R +
+        k * ((∑ i, α i * ∫ (y : E), r i y * N i y ^ 2 ∂μ) / t ^ 2 - 1 / t) ∧
+    ∫ (y : E), q y * f y ^ 2 ∂μ = ∑ i, α i * b i ^ 2 + k ^ 2 * ∑ i, α i * ∫ (y : E), r i y * g i y ^ 2 ∂μ
+'TIN.ScoreStationary.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Separation.ten_no_admissible :
+  have q := (3821 / 10000) ^ 2;
+  ¬∃ s L₂, 1 ≤ s ∧ TIN.TwoLevels.admissible (q * 10) q s L₂
+'TIN.Separation.ten_no_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Smoothing.convex_of_mmse {D u : ℝ → ℝ} {n : ℝ} (hn : 0 ≤ n) (hu : ContinuousOn u (Set.Ico 0 1))
+  (hd : ∀ x ∈ Set.Ioo 0 1, ∃ d, HasDerivAt u d x ∧ d ≤ -(u x / (1 - x)) ^ 2) (hcont : ContinuousOn D (Set.Ico 0 1))
+  (hD : ∀ x ∈ Set.Ioo 0 1, HasDerivAt D (TIN.Smoothing.mmseSlope n u x) x) :
+  MonotoneOn (TIN.Smoothing.mmseSlope n u) (Set.Ico 0 1) ∧ ConvexOn ℝ (Set.Ico 0 1) D
+'TIN.Smoothing.convex_of_mmse' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Spectrum.covariance_threshold {q : ℝ} (hq : 0 < q) (hq' : q < 1 / 2) :
+  ∃ r,
+    0 < r ∧
+      TIN.Gaussian.J r q = 0 ∧
+        (∀ (x : ℝ), 0 < x → (TIN.Spectrum.CovarianceBound x q ↔ x ≤ r)) ∧
+          ∀ (x : ℝ), 0 < x → 0 ≤ TIN.Gaussian.F x q → x < r
+'TIN.Spectrum.covariance_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Stationary.minimizes.{u_1, u_2, u_3} {ι : Type u_1} {E : Type u_2} [Fintype ι] [NormedAddCommGroup E]
+  [InnerProductSpace ℝ E] {α : ι → ℝ} [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] {κ : Type u_3}
+  [Fintype κ] {k : ℝ} (hα : ∀ (i : ι), 0 < α i) (hs : ∑ i, α i = 1) {a R t : ℝ} (ha : 0 ≤ a) (hk : 0 < k) (hR : 0 < R)
+  (ht : 0 < t) (C D : ℝ) (x : ι → E) (B : OrthonormalBasis κ ℝ E) :
+  have W := (1 + k) / (1 / R + k / t);
+  have ω := k / (1 + k);
+  have μ := TIN.KernelDPI.white E W;
+  have z := fun i j y => inner ℝ (B j) (y - x i);
+  have F := TIN.Stationary.outRef W R C;
+  have G := TIN.Stationary.condRef x W t D;
+  ∃ p,
+    (∀ (q : TIN.Coercive.Params ι E), TIN.Coercive.objective α x W ω p ≤ TIN.Coercive.objective α x W ω q) ∧
+      TIN.Variational.Feasible μ z (TIN.Stationary.density α x ω p) ∧
+        (TIN.Variational.FiniteCost μ α (TIN.Stationary.density α x ω p) F G →
+          ∀ (q : ι → E → ℝ),
+            TIN.Variational.Feasible μ z q →
+              TIN.Variational.FiniteCost μ α q F G →
+                TIN.Variational.cost μ α a k (TIN.Stationary.density α x ω p) F G ≤ TIN.Variational.cost μ α a k q F G)
+'TIN.Stationary.minimizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Stein.second.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E]
+  [MeasurableSpace E] [BorelSpace E] {W : ℝ} {e : E} {f df : E → ℝ} (hW : 0 < W) (he : ‖e‖ = 1)
+  (hf : MeasureTheory.MemLp f 2 (TIN.KernelDPI.white E W)) (hdf : MeasureTheory.MemLp df 2 (TIN.KernelDPI.white E W))
+  (hd : ∀ (y : E), HasDerivAt (fun t => f (y + t • e)) (df y) 0) :
+  ∫ (y : E), inner ℝ e y * (df y - inner ℝ e y / W * f y) ∂TIN.KernelDPI.white E W =
+    -∫ (y : E), f y ∂TIN.KernelDPI.white E W
+'TIN.Stein.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.TableLog.log_upper {x u : ℝ} (k : ℕ) (hk : 2 ^ k ≤ x) (h : TIN.TableLog.upper k x ≤ u) : Real.log x ≤ u
+'TIN.TableLog.log_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.TestDensity.posterior_component.{u_1, u_2, u_3} {E : Type u_1} {J : Type u_2} [NormedAddCommGroup E]
+  [InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] {u : E → ℝ} {s v : ℝ} [Fintype J]
+  {I : Type u_3} [Fintype I] {α : I → ℝ} {x : I → E} {p : TIN.Coercive.Params I E} {η : ℝ} (e : OrthonormalBasis J ℝ E)
+  (hv : 0 < v) (hs : 0 < s) (hα : ∀ (i : I), 0 < α i) (hη : η ≤ 1) (r : I)
+  (hprob : MeasureTheory.IsProbabilityMeasure (TIN.HeatBoundary.law (TIN.HeatFlow.row v α x η p r)))
+  (hu : MeasureTheory.MemLp u 2 (TIN.HeatBoundary.law (TIN.HeatFlow.row v α x η p r)))
+  (hu0 : ∫ (y : E), u y ∂TIN.HeatBoundary.law (TIN.HeatFlow.row v α x η p r) = 0) :
+  have ρ := TIN.HeatFlow.row v α x η p r;
+  ∫ (y : E), TIN.HeatPrediction.posterior e ρ u s y ^ 2 ∂(TIN.HeatBoundary.law ρ).conv (TIN.KernelDPI.white E s) ≤
+    v / (v + s) * ∫ (y : E), u y ^ 2 ∂TIN.HeatBoundary.law ρ
+'TIN.TestDensity.posterior_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.ThresholdDecoder.trial_realizes {M N n : ℕ} (hn : 0 < n) (hm : 0 < M) (hk : 0 < N)
+  (x : Fin M → TIN.PhysicalCode.Space n) (y : Fin N → TIN.PhysicalCode.Space n) (g₁ g₂ T₁ T₂ : ℝ)
+  {score₁ score₂ : TIN.PhysicalCode.Space n × TIN.PhysicalCode.Space n → ℝ} (hs₁ : Measurable score₁)
+  (hs₂ : Measurable score₂) :
+  TIN.PhysicalCode.Realizes g₁ g₂ (TIN.ThresholdDecoder.trial hn hm hk x y g₁ g₂ score₁ score₂ T₁ T₂)
+'TIN.ThresholdDecoder.trial_realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.ThresholdShift.admissible_downward {P Q g g₁ g₂ : ℝ} (hg₁ : g₁ ^ 2 = g ^ 2) (hg₂ : g₂ ^ 2 = g ^ 2) (hP : 0 < P)
+  (hPQ : P < Q)
+  (hu :
+    ∀ (n : ℕ) (e : TIN.Deficits.Block),
+      0 < n →
+        TIN.PhysicalCode.Admissible (TIN.Symmetric.channel g Q ⋯) g₁ g₂ n e →
+          e.sumI ≤ ↑n * (TIN.Symmetric.channel g Q ⋯).rate)
+  (n : ℕ) (e : TIN.Deficits.Block) :
+  0 < n →
+    TIN.PhysicalCode.Admissible (TIN.Symmetric.channel g P hP) g₁ g₂ n e →
+      e.sumI ≤ ↑n * (TIN.Symmetric.channel g P hP).rate
+'TIN.ThresholdShift.admissible_downward' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.TwoComparison.capacity_of_lower_endpoint {s : ℝ} {c : TIN.Deficits.Channel}
+  {allowed full : ℕ → TIN.Deficits.Block → Prop} {rates : Set ℝ} {C : ℝ} (hP : 0 < c.P₁) (hq : 0 < c.q₁)
+  (hsymP : c.P₂ = c.P₁) (hsymq : c.q₂ = c.q₁) (hs : 1 ≤ s) (hτ : c.q₁ * (c.q₁ * c.P₁ + s) < 1)
+  (test :
+    have m := c.q₁ * c.P₁;
+    have L := TIN.TwoLevels.Lmin m c.q₁ s s;
+    L < 1 ∧ 0 ≤ TIN.TwoLevels.margin m c.q₁ s 1 (TIN.TwoLevels.first (TIN.TwoLevels.ratio m c.q₁) L))
+  (pad : TIN.Deficits.Padding c allowed full)
+  (facts : ∀ (n : ℕ) (e : TIN.Deficits.Block), 0 < n → full n e → TIN.TwoComparison.BlockFacts c s n e)
+  (capacity : IsLUB rates C) (codes : ∀ r ∈ rates, TIN.Deficits.Supported allowed r)
+  (achieve : ∀ (ε : ℝ), 0 < ε → ∃ r ∈ rates, c.rate - ε ≤ r) : C = c.rate
+'TIN.TwoComparison.capacity_of_lower_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.TwoDown.log_down {m M q Q : ℝ} (hm : 0 < m) (hmM : m < M) (hq : 0 < q) (hQ : q ≤ Q)
+  (h : 0 ≤ TIN.Transition.Psi M (Q * (1 + M))) : 0 < TIN.Transition.Psi m (q * (1 + m))
+'TIN.TwoDown.log_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.TwoOpen.gain {g P : ℝ} (hg : 0 < g) (hP : 0 < P)
+  (hs :
+    ∃ s L,
+      1 ≤ s ∧
+        g ^ 2 * (g ^ 2 * P + s) < 1 ∧
+          0 < L ∧
+            L < 1 ∧
+              0 <
+                  TIN.TwoLevels.margin (g ^ 2 * P) (g ^ 2) s 1
+                    (TIN.TwoLevels.first (TIN.TwoLevels.ratio (g ^ 2 * P) (g ^ 2)) L) ∧
+                0 < TIN.TwoLevels.margin (g ^ 2 * P) (g ^ 2) s s L) :
+  ∃ h, g < h ∧ P ∈ TIN.Cost.powers h
+'TIN.TwoOpen.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.TwoOutput.profile_eq.{u_1, u_2} {ι : Type u_1} {E : Type u_2} [Fintype ι] [NormedAddCommGroup E]
+  [InnerProductSpace ℝ E] [FiniteDimensional ℝ E] [MeasurableSpace E] [BorelSpace E] {p : ι → ℝ} {x : ι → E} {P s : ℝ}
+  [Nonempty ι] (hp : ∀ (i : ι), 0 < p i) (h1 : ∑ i, p i = 1) (hμ : TIN.EntropyKL.Centered (TIN.MatrixKL.law p x) P)
+  (hP : 0 < P) (hs : 0 < s) :
+  TIN.TwoOutput.profile P p x (P / (P + s)) =
+    TIN.EntropyKL.divWhite ((TIN.MatrixKL.law p x).conv (TIN.KernelDPI.white E s)) (P + s)
+'TIN.TwoOutput.profile_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Users.le_sumCapacity_of_ne_zero {R g₁ g₂ P Q : ℝ} (hr : R ∈ TIN.Expurgate.PeakRates g₁ g₂ P Q)
+  (hc : Letters.Operational.sumCapacity g₂ g₁ P Q ≠ 0) : R ≤ Letters.Operational.sumCapacity g₂ g₁ P Q
+'TIN.Users.le_sumCapacity_of_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.VarianceKL.change.{u_1} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E]
+  [MeasurableSpace E] [BorelSpace E] {μ : MeasureTheory.Measure E} [MeasureTheory.IsProbabilityMeasure μ] {v : ℝ}
+  (hv : 0 < v) (hf : InformationTheory.klDiv μ (TIN.KernelDPI.white E v) ≠ ⊤) :
+  ∃ M,
+    0 ≤ M ∧
+      ∀ (w : ℝ),
+        0 < w →
+          InformationTheory.klDiv μ (TIN.KernelDPI.white E w) ≠ ⊤ ∧
+            (InformationTheory.klDiv μ (TIN.KernelDPI.white E w)).toReal =
+              (InformationTheory.klDiv μ (TIN.KernelDPI.white E v)).toReal +
+                  (TIN.VarianceKL.Z E w - TIN.VarianceKL.Z E v) +
+                M * (1 / w - 1 / v)
+'TIN.VarianceKL.change' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Variational.gaussian_tilt_minimizes.{u_1, u_2, u_3} {Ω : Type u_1} {ι : Type u_2} {κ : Type u_3} [MeasurableSpace Ω]
+  [Fintype ι] [Fintype κ] {α : ι → ℝ} {a k : ℝ} [Nonempty ι] (μ : MeasureTheory.Measure Ω) (hα : ∀ (i : ι), 0 < α i)
+  (ha : 0 ≤ a) (hk : 0 < k) {R t : ℝ} (hR : 0 < R) (ht : 0 < t) (C D E : ℝ) (Y : Ω → κ → ℝ) (x : ι → κ → ℝ) (β : ι → ℝ)
+  (θ : ι → κ → ℝ) :
+  have v₀ := (1 + k) / (1 / R + k / t);
+  have z := fun i j y => Y y j - x i j;
+  have F := fun y => Real.exp (TIN.Variational.quad C (1 / (2 * R)) (Y y));
+  have G := fun i y => Real.exp (TIN.Variational.quad D (1 / (2 * t)) fun j => z i j y);
+  have V := fun y => Real.exp (TIN.Variational.quad E (1 / (2 * v₀)) (Y y));
+  have ℓ := fun i y => β i + ∑ j, θ i j * z i j y;
+  have v := TIN.Variational.tilt α k V ℓ;
+  TIN.Variational.Feasible μ z v →
+    TIN.Variational.FiniteCost μ α v F G →
+      ∀ (p : ι → Ω → ℝ),
+        TIN.Variational.Feasible μ z p →
+          TIN.Variational.FiniteCost μ α p F G → TIN.Variational.cost μ α a k v F G ≤ TIN.Variational.cost μ α a k p F G
+'TIN.Variational.gaussian_tilt_minimizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.WeakConstant.cutoff.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E]
+  {J : Type u_2} [Fintype J] (e : J → E) {K : Set E} (hK : IsCompact K) {ε : ℝ} (hε : 0 < ε) :
+  ∃ χ,
+    ContDiff ℝ (↑⊤) χ ∧
+      HasCompactSupport χ ∧
+        (∀ (x : E), |χ x| ≤ 1) ∧ (∀ x ∈ K, χ x = 1) ∧ ∀ (i : J) (x : E), |TIN.Score.pd (e i) χ x| ≤ ε
+'TIN.WeakConstant.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.WeakLaplace.approximate.{u_1, u_2} {E : Type u_1} {J : Type u_2} [NormedAddCommGroup E] [InnerProductSpace ℝ E]
+  {f W : E → ℝ} [MeasurableSpace E] [BorelSpace E] [FiniteDimensional ℝ E] {μ : MeasureTheory.Measure E}
+  [μ.IsAddHaarMeasure] [Fintype J] {e : J → E} (hf : MeasureTheory.MemLp f 2 μ) (hW : Continuous W)
+  (h :
+    ∀ (g : E → ℝ),
+      ContDiff ℝ (↑⊤) g →
+        HasCompactSupport g → ∫ (x : E), f x * (W x * g x - ∑ i, TIN.Score.pd (e i) (TIN.Score.pd (e i) g) x) ∂μ = 0)
+  (K : Set E) (hK : IsCompact K) (ε : ℝ) (hε : 0 < ε) :
+  ∃ g,
+    ContDiff ℝ (↑⊤) g ∧
+      ∫ (x : E) in K, (f x - g x) ^ 2 ∂μ ≤ ε ∧
+        ∫ (x : E) in K, (W x * g x - ∑ i, TIN.Score.pd (e i) (TIN.Score.pd (e i) g) x) ^ 2 ∂μ ≤ ε
+'TIN.WeakLaplace.approximate' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.ZeroSplit.split_le.{u_1, u_2} {E : Type u_1} [NormedAddCommGroup E] [InnerProductSpace ℝ E] [FiniteDimensional ℝ E]
+  [MeasurableSpace E] [BorelSpace E] {Ω : Type u_2} [MeasurableSpace Ω] (ρ : MeasureTheory.Measure Ω)
+  [MeasureTheory.IsProbabilityMeasure ρ] {X A : Ω → E} (hx : Measurable X) (ha : Measurable A)
+  (hi : MeasureTheory.Integrable (fun x => ‖X x - A x‖ ^ 2) ρ) {s : ℝ} (hs : 0 < s) :
+  InformationTheory.klDiv ((MeasureTheory.Measure.map X ρ).conv (TIN.KernelDPI.white E (s + s)))
+      (TIN.KernelDPI.white E (s + s)) ≤
+    InformationTheory.klDiv ((MeasureTheory.Measure.map A ρ).conv (TIN.KernelDPI.white E s)) (TIN.KernelDPI.white E s) +
+      ENNReal.ofReal ((∫ (x : Ω), ‖X x - A x‖ ^ 2 ∂ρ) / (2 * s))
+'TIN.ZeroSplit.split_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Wydaeghe.cited_first_branch : TIN.FirstTransition.CitedFirstBranch
+'TIN.Wydaeghe.cited_first_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Wydaeghe.eventual :
+  ∀ᶠ (g : ℝ) in nhdsWithin 0 (Set.Ioi 0),
+    ∀ (a b : Bool), TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g = TIN.Threshold.P_G g
+'TIN.Wydaeghe.eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Wydaeghe.first_branch :
+  ∀ᶠ (g : ℝ) in nhdsWithin 0 (Set.Ioi 0),
+    ∀ (a b : Bool),
+      TIN.Symmetric.optimalPowers (TIN.Operational.sumCapacity a b) g = Set.Ioc 0 (TIN.Threshold.P_G g) ∧
+        ∀ (P : ℝ),
+          TIN.Threshold.P_G g < P →
+            TIN.FirstTransition.tin (g ^ 2) P < TIN.Symmetric.capacity (TIN.Operational.sumCapacity a b) g P
+'TIN.Wydaeghe.first_branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Wydaeghe.threshold_expansion (a b : Bool) :
+  (fun g =>
+      g ^ 3 * TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g -
+        (TIN.Refinement.C - 5 * g / 2)) =O[nhdsWithin 0 (Set.Ioi 0)]
+    fun g => g ^ 2
+'TIN.Wydaeghe.threshold_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Wydaeghe.gap_expansion (a b : Bool) :
+  (fun g =>
+      g ^ 2 * (TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g - TIN.Asymptotic.P_W g) -
+        (TIN.Refinement.Λ g - 1 / 2)) =O[nhdsWithin 0 (Set.Ioi 0)]
+    fun g => g * TIN.Refinement.Λ g ^ 2
+'TIN.Wydaeghe.gap_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Wydaeghe.gap_limit (a b : Bool) :
+  Filter.Tendsto
+    (fun g =>
+      g ^ 2 * (TIN.Symmetric.P_star (TIN.Operational.sumCapacity a b) g - TIN.Asymptotic.P_W g) - Real.log (1 / g))
+    (nhdsWithin 0 (Set.Ioi 0)) (nhds (-1 / 2))
+'TIN.Wydaeghe.gap_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Wydaeghe.upper {q : ℝ} (hq : 0 < q) (a b : Bool) (D : Six.Plan q)
+  (h : Six.PaperFormulas D (TIN.Operational.gain b q) (TIN.Operational.gain a q)) :
+  TIN.FirstTransition.PeakBranch a b q (D.p / q)
+'TIN.Wydaeghe.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.Users.mem_sum {R g₁ g₂ P Q : ℝ} (hr : R ∈ TIN.Expurgate.PeakRates g₁ g₂ P Q) :
+  R ∈ (fun z => z.1 + z.2) '' Letters.Operational.region g₂ g₁ P Q
+'TIN.Users.mem_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.AsymmetricSlack.parameters :
+  have q := (1 / 2) ^ 2;
+  TIN.Coordinates.signalFraction 3 q 1 = 12 / 17 ∧
+    TIN.Coordinates.signalFraction 1 q 3 = 4 / 11 ∧
+      TIN.Coordinates.gainRatio q q 3 1 = 17 / 28 ∧ TIN.Coordinates.gainRatio q q 1 3 = 11 / 20
+'TIN.AsymmetricSlack.parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.AsymmetricSlack.bounds :
+  (0.16216498 < TIN.AsymmetricSlack.rx₁ 1 ∧ TIN.AsymmetricSlack.rx₁ 1 < 0.16216503) ∧
+    (-266964e-8 < TIN.AsymmetricSlack.rx₂ 1 ∧ TIN.AsymmetricSlack.rx₂ 1 < -266960e-8) ∧
+      (0.13034353 < TIN.AsymmetricSlack.rx₁ (12 / 13) ∧ TIN.AsymmetricSlack.rx₁ (12 / 13) < 0.13034359) ∧
+        623173e-8 < TIN.AsymmetricSlack.rx₂ (12 / 13) ∧ TIN.AsymmetricSlack.rx₂ (12 / 13) < 623177e-8
+'TIN.AsymmetricSlack.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.AsymmetricSlack.roundings :
+  round (1000000 * TIN.AsymmetricSlack.rx₁ 1) = 162165 ∧
+    round (1000000 * TIN.AsymmetricSlack.rx₂ 1) = -2670 ∧
+      round (1000000 * TIN.AsymmetricSlack.rx₁ (12 / 13)) = 130344 ∧
+        round (1000000 * TIN.AsymmetricSlack.rx₂ (12 / 13)) = 6232
+'TIN.AsymmetricSlack.roundings' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.AsymmetricSlack.signs :
+  0 < TIN.AsymmetricSlack.rx₁ (12 / 13) ∧
+    TIN.AsymmetricSlack.rx₁ (12 / 13) < TIN.AsymmetricSlack.rx₁ 1 ∧
+      TIN.AsymmetricSlack.rx₂ 1 < 0 ∧ 0 < TIN.AsymmetricSlack.rx₂ (12 / 13)
+'TIN.AsymmetricSlack.signs' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.AsymmetricSlack.weights :
+  ¬TIN.Weights.normalized (12 / 17) (4 / 11) (17 / 28) (11 / 20) 1 1 ∧
+    TIN.Weights.normalized (12 / 17) (4 / 11) (17 / 28) (11 / 20) 1 (12 / 13)
+'TIN.AsymmetricSlack.weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.AsymmetricSlack.channel_test : TIN.Coordinates.Test ((1 / 2) ^ 2) ((1 / 2) ^ 2) 3 1
+'TIN.AsymmetricSlack.channel_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.RatioStrict.phi_ratio_strict {x y z : ℝ} (hy : 0 < y) (hyx : y < x) (hx : x < 1) (hz : 0 < z) (hz' : z < 1) :
+  TIN.Weights.phi (z * x) / TIN.Weights.phi x < TIN.Weights.phi (z * y) / TIN.Weights.phi y
+'TIN.RatioStrict.phi_ratio_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.RatioStrict.strictAntiOn {z : ℝ} (hz : 0 < z) (hz' : z < 1) :
+  StrictAntiOn (fun v => TIN.Weights.phi (z * v) / TIN.Weights.phi v) (Set.Ioo 0 1)
+'TIN.RatioStrict.strictAntiOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.StrictIntegral.kernel_lt {q u v L : ℝ} (hq : 0 < q) (hu : 0 < u) (huv : u < v) (hL : 0 < L) {x : ℝ}
+  (hx : x ∈ Set.Ioo 0 1) : TIN.Rescale.kernel q v L x < TIN.Rescale.kernel q u L x
+'TIN.StrictIntegral.kernel_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.StrictIntegral.integral_lt {q Q u v L K : ℝ} (hq : 0 < q) (hQ : q ≤ Q) (hu : 0 < u) (huv : u < v) (hL : 0 < L)
+  (hK : L ≤ K) : ∫ (x : ℝ) in 0..1, TIN.Rescale.kernel Q v L x < ∫ (x : ℝ) in 0..1, TIN.Rescale.kernel q u K x
+'TIN.StrictIntegral.integral_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.StrictIntegral.integral_lt_of_pi_lt {q L K a π₁ π₂ : ℝ} (hq : 0 < q) (ha : 0 < a) (hπ : 0 < π₁) (hππ : π₁ < π₂)
+  (hL : 0 < L) (hK : L ≤ K) :
+  ∫ (x : ℝ) in 0..1, TIN.Rescale.kernel q (π₂ / a) L x < ∫ (x : ℝ) in 0..1, TIN.Rescale.kernel q (π₁ / a) K x
+'TIN.StrictIntegral.integral_lt_of_pi_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.StrictIntegral.comparisons_lt_of_pi_lt {q L a π₁ π₂ : ℝ} (hq : 0 < q) (ha : 1 ≤ a) (hπ : 0 < π₁) (hππ : π₁ < π₂)
+  (hπq : π₂ + q < 1) (hL : 0 < L) (hL₁ : L < 1) :
+  have A := fun p => TIN.TwoLevels.first (1 / (p + q)) L;
+  (∫ (x : ℝ) in 0..1, TIN.Rescale.kernel q (π₂ / a) (A π₂) x) - a * TIN.Logarithmic.phi π₂ / π₂ <
+      (∫ (x : ℝ) in 0..1, TIN.Rescale.kernel q (π₁ / a) (A π₁) x) - a * TIN.Logarithmic.phi π₁ / π₁ ∧
+    (∫ (x : ℝ) in 0..1, TIN.Rescale.kernel q (π₂ / a) L x) - TIN.Logarithmic.phi (π₂ / a) / (π₂ / a) <
+      (∫ (x : ℝ) in 0..1, TIN.Rescale.kernel q (π₁ / a) L x) - TIN.Logarithmic.phi (π₁ / a) / (π₁ / a)
+'TIN.StrictIntegral.comparisons_lt_of_pi_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.ProjectionConsequences.classification {u v : ℝ} (a b : Bool) (hu : 0 ≤ u) (hv : 0 ≤ v) :
+  (TIN.Regions.Every (TIN.Model.Optimal (TIN.Operational.sumCapacity a b)) u v ↔ TIN.Regions.Disk u v) ∧
+    (TIN.Regions.SomeChannel (TIN.Model.Optimal (TIN.Operational.sumCapacity a b)) u v ↔ TIN.Regions.Possible u v) ∧
+      (TIN.Regions.Every (TIN.Encoding.ByRows (TIN.Operational.family a b)) u v ↔ TIN.Regions.Disk u v) ∧
+        (TIN.Regions.SomeChannel (TIN.Encoding.ByRows (TIN.Operational.family a b)) u v ↔ TIN.Regions.Possible u v)
+'TIN.ProjectionConsequences.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.ProjectionConsequences.triangle {u v : ℝ} (a b : Bool) (hu : 0 ≤ u) (hv : 0 ≤ v) (h : u + v ≤ 1) :
+  TIN.Regions.Every (TIN.Model.Optimal (TIN.Operational.sumCapacity a b)) u v ∧
+    TIN.Regions.Every (TIN.Encoding.ByRows (TIN.Operational.family a b)) u v
+'TIN.ProjectionConsequences.triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.ProjectionConsequences.triangle_physical {c : TIN.Deficits.Channel} {g₁ g₂ : ℝ} (hg₁ : g₁ ^ 2 = c.q₁)
+  (hg₂ : g₂ ^ 2 = c.q₂) (hp : 0 < c.P₁) (hq : 0 < c.P₂) (h : |g₁| * c.B₁ + |g₂| * c.B₂ ≤ 1) :
+  sSup (TIN.Operational.ratesFor c g₁ g₂) = c.rate
+'TIN.ProjectionConsequences.triangle_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.ProjectionConsequences.same_boundaries {a b : Bool} {u v : ℝ} {C : TIN.Regions.Property}
+  (hc : TIN.ProjectionConsequences.Intermediate a b C) (hu : 0 ≤ u) (hv : 0 ≤ v) :
+  (TIN.Regions.Every C u v ↔ TIN.Regions.Disk u v) ∧ (TIN.Regions.SomeChannel C u v ↔ TIN.Regions.Possible u v)
+'TIN.ProjectionConsequences.same_boundaries' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.ProjectionConsequences.improvement_only_mixed {a b : Bool} {u v q t P Q : ℝ} {C : TIN.Regions.Property}
+  (hc : TIN.ProjectionConsequences.Intermediate a b C) (h : TIN.TimeDivision.Compatible u v q t P Q) (hpass : C q t P Q)
+  (hnew : ¬TIN.Encoding.ByRows (TIN.Operational.family a b) q t P Q) :
+  0 < u ∧
+    0 < v ∧
+      1 < u ^ 2 + v ^ 2 ∧
+        (min u v < 1 ∨ max u v < √(Real.exp 1)) ∧
+          TIN.Operational.sumCapacity a b q t P Q = TIN.TimeDivision.tinRate q t P Q ∧
+            TIN.Regions.SomeChannel
+              (fun r s X Y => TIN.TimeDivision.tinRate r s X Y < TIN.Operational.sumCapacity a b r s X Y) u v
+'TIN.ProjectionConsequences.improvement_only_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.PsiEndpoint.at_zero {m : ℝ} (hm : 0 < m) :
+  Filter.Tendsto (TIN.Transition.Psi m) (nhdsWithin 0 (Set.Ioi 0)) Filter.atTop
+'TIN.PsiEndpoint.at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.PsiEndpoint.at_one {m : ℝ} (hm : 0 < m) :
+  TIN.Transition.Psi m 1 = m - (1 + m) * Real.log (1 + m) ∧ TIN.Transition.Psi m 1 < 0
+'TIN.PsiEndpoint.at_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+TIN.PsiEndpoint.characterization {m : ℝ} (hm : 0 < m) :
+  StrictAntiOn (TIN.Transition.Psi m) (Set.Ioi 0) ∧
+    Filter.Tendsto (TIN.Transition.Psi m) (nhdsWithin 0 (Set.Ioi 0)) Filter.atTop ∧
+      Filter.Tendsto (TIN.Transition.Psi m) (nhdsWithin 1 (Set.Iio 1)) (nhds (m - (1 + m) * Real.log (1 + m))) ∧
+        TIN.Transition.Psi m 1 = m - (1 + m) * Real.log (1 + m) ∧
+          TIN.Transition.Psi m 1 < 0 ∧ ∃! t, t ∈ Set.Ioo 0 1 ∧ TIN.Transition.Psi m t = 0
+'TIN.PsiEndpoint.characterization' depends on axioms: [propext, Classical.choice, Quot.sound]

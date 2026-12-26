@@ -1,0 +1,9858 @@
+{
+  "Letters.ActiveCap": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 17,
+    "unique": 23
+  },
+  "Letters.Admission": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 19
+  },
+  "Letters.Approximation": {
+    "codegen": 0,
+    "raw": 87,
+    "shared": 0,
+    "theorems": 43,
+    "unique": 87
+  },
+  "Letters.AtomCost": {
+    "codegen": 0,
+    "raw": 11,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 11
+  },
+  "Letters.Averaging": {
+    "codegen": 0,
+    "raw": 50,
+    "shared": 0,
+    "theorems": 27,
+    "unique": 50
+  },
+  "Letters.AxisPower": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 1,
+    "theorems": 16,
+    "unique": 16
+  },
+  "Letters.Blachman": {
+    "codegen": 0,
+    "raw": 44,
+    "shared": 0,
+    "theorems": 35,
+    "unique": 44
+  },
+  "Letters.Capacity": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 5
+  },
+  "Letters.CenterChannel": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 1,
+    "theorems": 14,
+    "unique": 17
+  },
+  "Letters.ChangeRows": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 9
+  },
+  "Letters.Channel": {
+    "codegen": 0,
+    "raw": 73,
+    "shared": 0,
+    "theorems": 44,
+    "unique": 73
+  },
+  "Letters.ChannelClipping": {
+    "codegen": 0,
+    "raw": 73,
+    "shared": 0,
+    "theorems": 53,
+    "unique": 73
+  },
+  "Letters.ChannelInfo": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 22,
+    "unique": 25
+  },
+  "Letters.ChannelLocalization": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 16
+  },
+  "Letters.ChannelResidual": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 17
+  },
+  "Letters.Chaos": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 17,
+    "unique": 22
+  },
+  "Letters.Clip": {
+    "codegen": 0,
+    "raw": 53,
+    "shared": 0,
+    "theorems": 47,
+    "unique": 53
+  },
+  "Letters.ClippedChannel": {
+    "codegen": 0,
+    "raw": 86,
+    "shared": 0,
+    "theorems": 62,
+    "unique": 86
+  },
+  "Letters.CodeFano": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 18,
+    "unique": 20
+  },
+  "Letters.CombineChannel": {
+    "codegen": 0,
+    "raw": 39,
+    "shared": 0,
+    "theorems": 31,
+    "unique": 39
+  },
+  "Letters.Comparison": {
+    "codegen": 0,
+    "raw": 28,
+    "shared": 0,
+    "theorems": 18,
+    "unique": 28
+  },
+  "Letters.ConditionalCost": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 3
+  },
+  "Letters.ConditionalShift": {
+    "codegen": 0,
+    "raw": 93,
+    "shared": 0,
+    "theorems": 76,
+    "unique": 93
+  },
+  "Letters.Construction": {
+    "codegen": 0,
+    "raw": 65,
+    "shared": 3,
+    "theorems": 29,
+    "unique": 62
+  },
+  "Letters.Delta": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 12
+  },
+  "Letters.Detection": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 23
+  },
+  "Letters.Empirical": {
+    "codegen": 0,
+    "raw": 68,
+    "shared": 0,
+    "theorems": 47,
+    "unique": 68
+  },
+  "Letters.Ensemble": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 20
+  },
+  "Letters.Entropy": {
+    "codegen": 0,
+    "raw": 79,
+    "shared": 0,
+    "theorems": 53,
+    "unique": 79
+  },
+  "Letters.EntropyProduct": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 1,
+    "theorems": 18,
+    "unique": 21
+  },
+  "Letters.ExtractCode": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 16
+  },
+  "Letters.Fano": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 17
+  },
+  "Letters.FiniteChannel": {
+    "codegen": 0,
+    "raw": 47,
+    "shared": 3,
+    "theorems": 38,
+    "unique": 44
+  },
+  "Letters.FiniteLabels": {
+    "codegen": 0,
+    "raw": 58,
+    "shared": 2,
+    "theorems": 43,
+    "unique": 56
+  },
+  "Letters.FiniteTest": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 7
+  },
+  "Letters.FirstCommon": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 15
+  },
+  "Letters.FisherTangent": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 5
+  },
+  "Letters.FlagEntropy": {
+    "codegen": 0,
+    "raw": 43,
+    "shared": 1,
+    "theorems": 37,
+    "unique": 42
+  },
+  "Letters.Flatten": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 18
+  },
+  "Letters.FourProfiles": {
+    "codegen": 0,
+    "raw": 39,
+    "shared": 0,
+    "theorems": 22,
+    "unique": 39
+  },
+  "Letters.GaussianBlock": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 18
+  },
+  "Letters.GaussianChannel": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 10
+  },
+  "Letters.GaussianInputs": {
+    "codegen": 0,
+    "raw": 40,
+    "shared": 1,
+    "theorems": 32,
+    "unique": 39
+  },
+  "Letters.GaussianList": {
+    "codegen": 0,
+    "raw": 53,
+    "shared": 0,
+    "theorems": 46,
+    "unique": 53
+  },
+  "Letters.GaussianMoments": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 12
+  },
+  "Letters.GaussianRows": {
+    "codegen": 0,
+    "raw": 28,
+    "shared": 5,
+    "theorems": 19,
+    "unique": 23
+  },
+  "Letters.HeatInnovation": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 8
+  },
+  "Letters.HeatLaw": {
+    "codegen": 0,
+    "raw": 92,
+    "shared": 0,
+    "theorems": 68,
+    "unique": 92
+  },
+  "Letters.HeatTests": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 16
+  },
+  "Letters.Heated": {
+    "codegen": 0,
+    "raw": 92,
+    "shared": 0,
+    "theorems": 51,
+    "unique": 92
+  },
+  "Letters.Hellinger": {
+    "codegen": 0,
+    "raw": 11,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 11
+  },
+  "Letters.InactiveCap": {
+    "codegen": 0,
+    "raw": 49,
+    "shared": 0,
+    "theorems": 43,
+    "unique": 49
+  },
+  "Letters.IndexRate": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 13
+  },
+  "Letters.InformationDerivative": {
+    "codegen": 0,
+    "raw": 190,
+    "shared": 2,
+    "theorems": 141,
+    "unique": 188
+  },
+  "Letters.JoinInput": {
+    "codegen": 0,
+    "raw": 26,
+    "shared": 1,
+    "theorems": 22,
+    "unique": 25
+  },
+  "Letters.JoinLetters": {
+    "codegen": 0,
+    "raw": 71,
+    "shared": 0,
+    "theorems": 41,
+    "unique": 71
+  },
+  "Letters.JointList": {
+    "codegen": 0,
+    "raw": 83,
+    "shared": 0,
+    "theorems": 47,
+    "unique": 83
+  },
+  "Letters.JointRates": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 16,
+    "unique": 20
+  },
+  "Letters.JointSenders": {
+    "codegen": 0,
+    "raw": 45,
+    "shared": 1,
+    "theorems": 34,
+    "unique": 44
+  },
+  "Letters.LabelBalance": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 10
+  },
+  "Letters.LinearChaos": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 22
+  },
+  "Letters.ListChannel": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 16
+  },
+  "Letters.ListIndex": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 22
+  },
+  "Letters.ListInformation": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 1,
+    "theorems": 13,
+    "unique": 14
+  },
+  "Letters.ListLoss": {
+    "codegen": 0,
+    "raw": 24,
+    "shared": 1,
+    "theorems": 20,
+    "unique": 23
+  },
+  "Letters.ListObservation": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 7
+  },
+  "Letters.ListOutput": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 12
+  },
+  "Letters.Localization": {
+    "codegen": 0,
+    "raw": 135,
+    "shared": 0,
+    "theorems": 94,
+    "unique": 135
+  },
+  "Letters.LogisticCost": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 16,
+    "unique": 17
+  },
+  "Letters.LongChannel": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 3
+  },
+  "Letters.LongLetter": {
+    "codegen": 0,
+    "raw": 27,
+    "shared": 0,
+    "theorems": 16,
+    "unique": 27
+  },
+  "Letters.MarkEnergy": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 5
+  },
+  "Letters.MarkFisher": {
+    "codegen": 0,
+    "raw": 28,
+    "shared": 0,
+    "theorems": 23,
+    "unique": 28
+  },
+  "Letters.MarkGradient": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 17,
+    "unique": 19
+  },
+  "Letters.MarkLaw": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 7
+  },
+  "Letters.MarkMoment": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 15
+  },
+  "Letters.MarkPrediction": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 7
+  },
+  "Letters.MarkedEntropy": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 6
+  },
+  "Letters.MarkedPhase": {
+    "codegen": 0,
+    "raw": 37,
+    "shared": 0,
+    "theorems": 27,
+    "unique": 37
+  },
+  "Letters.MarkedRows": {
+    "codegen": 0,
+    "raw": 28,
+    "shared": 0,
+    "theorems": 25,
+    "unique": 28
+  },
+  "Letters.MarkedScheme": {
+    "codegen": 0,
+    "raw": 112,
+    "shared": 0,
+    "theorems": 67,
+    "unique": 112
+  },
+  "Letters.Marks": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 21,
+    "unique": 23
+  },
+  "Letters.Mehler": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 1,
+    "theorems": 12,
+    "unique": 13
+  },
+  "Letters.MehlerError": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 21,
+    "unique": 21
+  },
+  "Letters.MehlerResidual": {
+    "codegen": 0,
+    "raw": 46,
+    "shared": 0,
+    "theorems": 33,
+    "unique": 46
+  },
+  "Letters.MessageCounts": {
+    "codegen": 0,
+    "raw": 35,
+    "shared": 0,
+    "theorems": 31,
+    "unique": 35
+  },
+  "Letters.MixtureFisher": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 18,
+    "unique": 18
+  },
+  "Letters.MomentRecovery": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 18
+  },
+  "Letters.Operational": {
+    "codegen": 0,
+    "raw": 61,
+    "shared": 0,
+    "theorems": 30,
+    "unique": 61
+  },
+  "Letters.OperationalFano": {
+    "codegen": 0,
+    "raw": 39,
+    "shared": 0,
+    "theorems": 33,
+    "unique": 39
+  },
+  "Letters.OutputCovariance": {
+    "codegen": 0,
+    "raw": 11,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 11
+  },
+  "Letters.OutputDivergence": {
+    "codegen": 0,
+    "raw": 45,
+    "shared": 1,
+    "theorems": 37,
+    "unique": 44
+  },
+  "Letters.OutputMoments": {
+    "codegen": 0,
+    "raw": 58,
+    "shared": 0,
+    "theorems": 46,
+    "unique": 58
+  },
+  "Letters.PackingAverage": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 2,
+    "theorems": 12,
+    "unique": 12
+  },
+  "Letters.PackingChoice": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 15
+  },
+  "Letters.PackingCode": {
+    "codegen": 0,
+    "raw": 11,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 11
+  },
+  "Letters.PackingDecoder": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 9
+  },
+  "Letters.PackingDensity": {
+    "codegen": 0,
+    "raw": 27,
+    "shared": 0,
+    "theorems": 25,
+    "unique": 27
+  },
+  "Letters.PackingFormula": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 2,
+    "theorems": 15,
+    "unique": 15
+  },
+  "Letters.PackingLLN": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Letters.PackingLaw": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 21
+  },
+  "Letters.PackingTests": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 14
+  },
+  "Letters.Pattern": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Letters.PatternLaw": {
+    "codegen": 0,
+    "raw": 11,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 11
+  },
+  "Letters.PhaseLimits": {
+    "codegen": 0,
+    "raw": 35,
+    "shared": 2,
+    "theorems": 33,
+    "unique": 33
+  },
+  "Letters.Phases": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 17,
+    "unique": 22
+  },
+  "Letters.Pilot": {
+    "codegen": 0,
+    "raw": 56,
+    "shared": 0,
+    "theorems": 17,
+    "unique": 56
+  },
+  "Letters.PilotCode": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 3
+  },
+  "Letters.PilotParts": {
+    "codegen": 0,
+    "raw": 43,
+    "shared": 0,
+    "theorems": 38,
+    "unique": 43
+  },
+  "Letters.Posterior": {
+    "codegen": 0,
+    "raw": 67,
+    "shared": 0,
+    "theorems": 55,
+    "unique": 67
+  },
+  "Letters.Price": {
+    "codegen": 0,
+    "raw": 41,
+    "shared": 0,
+    "theorems": 33,
+    "unique": 41
+  },
+  "Letters.PriceLimit": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 1,
+    "theorems": 4,
+    "unique": 5
+  },
+  "Letters.PrivateComparison": {
+    "codegen": 0,
+    "raw": 95,
+    "shared": 1,
+    "theorems": 82,
+    "unique": 94
+  },
+  "Letters.PrivateLabels": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 22,
+    "unique": 25
+  },
+  "Letters.Profiles": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 18
+  },
+  "Letters.ProjectedShift": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 21,
+    "unique": 23
+  },
+  "Letters.Projection": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 10
+  },
+  "Letters.PublicLists": {
+    "codegen": 0,
+    "raw": 11,
+    "shared": 1,
+    "theorems": 9,
+    "unique": 10
+  },
+  "Letters.Quantize": {
+    "codegen": 0,
+    "raw": 51,
+    "shared": 0,
+    "theorems": 41,
+    "unique": 51
+  },
+  "Letters.Radial": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 14
+  },
+  "Letters.RadialMoment": {
+    "codegen": 0,
+    "raw": 40,
+    "shared": 0,
+    "theorems": 38,
+    "unique": 40
+  },
+  "Letters.RandomTree": {
+    "codegen": 0,
+    "raw": 11,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 11
+  },
+  "Letters.Readout": {
+    "codegen": 0,
+    "raw": 30,
+    "shared": 0,
+    "theorems": 21,
+    "unique": 30
+  },
+  "Letters.Receiver": {
+    "codegen": 0,
+    "raw": 27,
+    "shared": 0,
+    "theorems": 17,
+    "unique": 27
+  },
+  "Letters.ReferenceBound": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 3
+  },
+  "Letters.RestoreCost": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Letters.RestoreShift": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 9
+  },
+  "Letters.RowCaps": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 12
+  },
+  "Letters.RowExpansion": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 1,
+    "theorems": 9,
+    "unique": 9
+  },
+  "Letters.Rows": {
+    "codegen": 0,
+    "raw": 167,
+    "shared": 0,
+    "theorems": 69,
+    "unique": 167
+  },
+  "Letters.ScalarMoments": {
+    "codegen": 0,
+    "raw": 41,
+    "shared": 0,
+    "theorems": 19,
+    "unique": 41
+  },
+  "Letters.Scales": {
+    "codegen": 0,
+    "raw": 35,
+    "shared": 0,
+    "theorems": 29,
+    "unique": 35
+  },
+  "Letters.Scaling": {
+    "codegen": 0,
+    "raw": 45,
+    "shared": 0,
+    "theorems": 41,
+    "unique": 45
+  },
+  "Letters.Schedule": {
+    "codegen": 1,
+    "raw": 127,
+    "shared": 0,
+    "theorems": 62,
+    "unique": 126
+  },
+  "Letters.Score": {
+    "codegen": 0,
+    "raw": 35,
+    "shared": 0,
+    "theorems": 31,
+    "unique": 35
+  },
+  "Letters.ScoreAxes": {
+    "codegen": 0,
+    "raw": 32,
+    "shared": 0,
+    "theorems": 28,
+    "unique": 32
+  },
+  "Letters.ScoreCorrelation": {
+    "codegen": 0,
+    "raw": 33,
+    "shared": 1,
+    "theorems": 25,
+    "unique": 32
+  },
+  "Letters.ScoreSplit": {
+    "codegen": 0,
+    "raw": 35,
+    "shared": 0,
+    "theorems": 31,
+    "unique": 35
+  },
+  "Letters.ScoreTest": {
+    "codegen": 0,
+    "raw": 39,
+    "shared": 0,
+    "theorems": 35,
+    "unique": 39
+  },
+  "Letters.ScoreUpper": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 15
+  },
+  "Letters.SecondCommon": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 3
+  },
+  "Letters.Sender": {
+    "codegen": 0,
+    "raw": 47,
+    "shared": 0,
+    "theorems": 16,
+    "unique": 47
+  },
+  "Letters.SenderChannel": {
+    "codegen": 0,
+    "raw": 72,
+    "shared": 0,
+    "theorems": 63,
+    "unique": 72
+  },
+  "Letters.SenderFisher": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 12
+  },
+  "Letters.SenderGain": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 7
+  },
+  "Letters.SenderHeat": {
+    "codegen": 0,
+    "raw": 28,
+    "shared": 0,
+    "theorems": 27,
+    "unique": 28
+  },
+  "Letters.SenderMonotone": {
+    "codegen": 0,
+    "raw": 59,
+    "shared": 1,
+    "theorems": 51,
+    "unique": 58
+  },
+  "Letters.SenderRanks": {
+    "codegen": 0,
+    "raw": 37,
+    "shared": 0,
+    "theorems": 28,
+    "unique": 37
+  },
+  "Letters.SenderReflection": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 1,
+    "theorems": 6,
+    "unique": 6
+  },
+  "Letters.SenderRegression": {
+    "codegen": 0,
+    "raw": 29,
+    "shared": 1,
+    "theorems": 28,
+    "unique": 28
+  },
+  "Letters.SenderTrace": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 21,
+    "unique": 23
+  },
+  "Letters.SenderWarming": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 17
+  },
+  "Letters.Separation": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 19
+  },
+  "Letters.SharedLabels": {
+    "codegen": 0,
+    "raw": 27,
+    "shared": 0,
+    "theorems": 22,
+    "unique": 27
+  },
+  "Letters.SharedNoise": {
+    "codegen": 0,
+    "raw": 85,
+    "shared": 2,
+    "theorems": 63,
+    "unique": 83
+  },
+  "Letters.Sharp": {
+    "codegen": 0,
+    "raw": 48,
+    "shared": 0,
+    "theorems": 31,
+    "unique": 48
+  },
+  "Letters.ShiftCentral": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 8
+  },
+  "Letters.ShiftCompare": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Letters.ShiftIncrement": {
+    "codegen": 0,
+    "raw": 29,
+    "shared": 6,
+    "theorems": 21,
+    "unique": 23
+  },
+  "Letters.ShiftLaw": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 13
+  },
+  "Letters.ShiftTail": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 3,
+    "theorems": 12,
+    "unique": 14
+  },
+  "Letters.ShortChannel": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 10
+  },
+  "Letters.SideEntropy": {
+    "codegen": 0,
+    "raw": 24,
+    "shared": 1,
+    "theorems": 21,
+    "unique": 23
+  },
+  "Letters.Signals": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 18
+  },
+  "Letters.Smoothed": {
+    "codegen": 0,
+    "raw": 67,
+    "shared": 0,
+    "theorems": 59,
+    "unique": 67
+  },
+  "Letters.Standard": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 10
+  },
+  "Letters.StrictRates": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 2,
+    "theorems": 8,
+    "unique": 11
+  },
+  "Letters.Subspace": {
+    "codegen": 0,
+    "raw": 48,
+    "shared": 0,
+    "theorems": 34,
+    "unique": 48
+  },
+  "Letters.TargetUpper": {
+    "codegen": 0,
+    "raw": 64,
+    "shared": 0,
+    "theorems": 56,
+    "unique": 64
+  },
+  "Letters.TreeLaw": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 16
+  },
+  "Letters.TrialBlocks": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 7
+  },
+  "Letters.TrialBooks": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 16
+  },
+  "Letters.Truncation": {
+    "codegen": 0,
+    "raw": 65,
+    "shared": 0,
+    "theorems": 61,
+    "unique": 65
+  },
+  "Letters.TwoObservations": {
+    "codegen": 0,
+    "raw": 313,
+    "shared": 0,
+    "theorems": 141,
+    "unique": 313
+  },
+  "Letters.Uniform": {
+    "codegen": 0,
+    "raw": 52,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 52
+  },
+  "Letters.WarmPair": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 13
+  },
+  "Letters.WeakScale": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 13
+  },
+  "Letters.WeakSignal": {
+    "codegen": 0,
+    "raw": 36,
+    "shared": 0,
+    "theorems": 25,
+    "unique": 36
+  },
+  "Letters.WideNoise": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.AngleBridge": {
+    "codegen": 0,
+    "raw": 28,
+    "shared": 0,
+    "theorems": 22,
+    "unique": 28
+  },
+  "Six.AngleGeometry": {
+    "codegen": 0,
+    "raw": 34,
+    "shared": 0,
+    "theorems": 25,
+    "unique": 34
+  },
+  "Six.AnglePrice": {
+    "codegen": 0,
+    "raw": 68,
+    "shared": 0,
+    "theorems": 41,
+    "unique": 68
+  },
+  "Six.AngleTerminal": {
+    "codegen": 0,
+    "raw": 60,
+    "shared": 0,
+    "theorems": 30,
+    "unique": 60
+  },
+  "Six.Basic": {
+    "codegen": 0,
+    "raw": 40,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 40
+  },
+  "Six.Bayes": {
+    "codegen": 0,
+    "raw": 33,
+    "shared": 2,
+    "theorems": 28,
+    "unique": 31
+  },
+  "Six.Budgets": {
+    "codegen": 0,
+    "raw": 57,
+    "shared": 0,
+    "theorems": 36,
+    "unique": 57
+  },
+  "Six.Coarse": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 1,
+    "theorems": 9,
+    "unique": 11
+  },
+  "Six.CoarseCost": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 0,
+    "unique": 3
+  },
+  "Six.CoarseMin": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 9
+  },
+  "Six.CoarseTilt": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 3,
+    "theorems": 16,
+    "unique": 17
+  },
+  "Six.CoarseWord": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.Comparison": {
+    "codegen": 0,
+    "raw": 534,
+    "shared": 0,
+    "theorems": 226,
+    "unique": 534
+  },
+  "Six.Contacts": {
+    "codegen": 0,
+    "raw": 31,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 31
+  },
+  "Six.CostLow": {
+    "codegen": 0,
+    "raw": 39,
+    "shared": 0,
+    "theorems": 22,
+    "unique": 39
+  },
+  "Six.CoupledTangent": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 6
+  },
+  "Six.CrossWeakAllocation": {
+    "codegen": 0,
+    "raw": 58,
+    "shared": 0,
+    "theorems": 34,
+    "unique": 58
+  },
+  "Six.CrossWeakAngles": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 19
+  },
+  "Six.CrossWeakAttach": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.CrossWeakBoth": {
+    "codegen": 0,
+    "raw": 78,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 78
+  },
+  "Six.CrossWeakChain": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 6
+  },
+  "Six.CrossWeakChange": {
+    "codegen": 0,
+    "raw": 46,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 46
+  },
+  "Six.CrossWeakCovariance": {
+    "codegen": 0,
+    "raw": 40,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 40
+  },
+  "Six.CrossWeakGaussian": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 20
+  },
+  "Six.CrossWeakImage": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 10
+  },
+  "Six.CrossWeakIndex": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.CrossWeakJoint": {
+    "codegen": 0,
+    "raw": 43,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 43
+  },
+  "Six.CrossWeakLaw": {
+    "codegen": 0,
+    "raw": 43,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 43
+  },
+  "Six.CrossWeakMiddle": {
+    "codegen": 0,
+    "raw": 27,
+    "shared": 2,
+    "theorems": 6,
+    "unique": 25
+  },
+  "Six.CrossWeakMoment": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 19
+  },
+  "Six.CrossWeakMove": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 8
+  },
+  "Six.CrossWeakOptimal": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 8
+  },
+  "Six.CrossWeakPhysical": {
+    "codegen": 0,
+    "raw": 46,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 46
+  },
+  "Six.CrossWeakPlans": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 7
+  },
+  "Six.CrossWeakPower": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 15
+  },
+  "Six.CrossWeakPrice": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 13
+  },
+  "Six.CrossWeakProcessed": {
+    "codegen": 0,
+    "raw": 52,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 52
+  },
+  "Six.CrossWeakRead": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 6
+  },
+  "Six.CrossWeakReceiver": {
+    "codegen": 0,
+    "raw": 46,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 46
+  },
+  "Six.CrossWeakRestore": {
+    "codegen": 0,
+    "raw": 33,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 33
+  },
+  "Six.CrossWeakRoute": {
+    "codegen": 0,
+    "raw": 37,
+    "shared": 1,
+    "theorems": 17,
+    "unique": 36
+  },
+  "Six.CrossWeakRouteBound": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 21
+  },
+  "Six.CrossWeakScales": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 14
+  },
+  "Six.CrossWeakSignal": {
+    "codegen": 0,
+    "raw": 40,
+    "shared": 0,
+    "theorems": 17,
+    "unique": 40
+  },
+  "Six.CrossWeakSlack": {
+    "codegen": 0,
+    "raw": 28,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 28
+  },
+  "Six.CrossWeakSource": {
+    "codegen": 0,
+    "raw": 26,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 26
+  },
+  "Six.CrossWeakTransport": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 7
+  },
+  "Six.CrossWeakTrials": {
+    "codegen": 0,
+    "raw": 35,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 35
+  },
+  "Six.CrossWeakVector": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 14
+  },
+  "Six.Curve": {
+    "codegen": 0,
+    "raw": 60,
+    "shared": 0,
+    "theorems": 53,
+    "unique": 60
+  },
+  "Six.CutLoss": {
+    "codegen": 0,
+    "raw": 27,
+    "shared": 0,
+    "theorems": 24,
+    "unique": 27
+  },
+  "Six.CutMMSE": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 6
+  },
+  "Six.Cutoff": {
+    "codegen": 0,
+    "raw": 42,
+    "shared": 0,
+    "theorems": 38,
+    "unique": 42
+  },
+  "Six.CutoffBasic": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 17
+  },
+  "Six.CutoffComparison": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 8
+  },
+  "Six.DirectSimActual": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 20
+  },
+  "Six.DirectSimAggregate": {
+    "codegen": 0,
+    "raw": 1,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 1
+  },
+  "Six.DirectSimAmbient": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 22
+  },
+  "Six.DirectSimAxes": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 23
+  },
+  "Six.DirectSimCanonical": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 25
+  },
+  "Six.DirectSimCentered": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 22
+  },
+  "Six.DirectSimChange": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 1,
+    "theorems": 3,
+    "unique": 11
+  },
+  "Six.DirectSimEndpoint": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 14
+  },
+  "Six.DirectSimFinish": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.DirectSimFrame": {
+    "codegen": 0,
+    "raw": 36,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 36
+  },
+  "Six.DirectSimHeats": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 8
+  },
+  "Six.DirectSimIdentify": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 19
+  },
+  "Six.DirectSimIndex": {
+    "codegen": 0,
+    "raw": 24,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 24
+  },
+  "Six.DirectSimInvariant": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 10
+  },
+  "Six.DirectSimJoint": {
+    "codegen": 0,
+    "raw": 1,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 1
+  },
+  "Six.DirectSimJointLow": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 20
+  },
+  "Six.DirectSimKeep": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.DirectSimKeepLow": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 12
+  },
+  "Six.DirectSimLaw": {
+    "codegen": 0,
+    "raw": 39,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 39
+  },
+  "Six.DirectSimMean": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 12
+  },
+  "Six.DirectSimMoment": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 21
+  },
+  "Six.DirectSimNoise": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 9
+  },
+  "Six.DirectSimOriginal": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 17
+  },
+  "Six.DirectSimOriginalLow": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 20
+  },
+  "Six.DirectSimPartner": {
+    "codegen": 0,
+    "raw": 35,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 35
+  },
+  "Six.DirectSimPhysical": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 10
+  },
+  "Six.DirectSimPilot": {
+    "codegen": 0,
+    "raw": 24,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 24
+  },
+  "Six.DirectSimPull": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 21
+  },
+  "Six.DirectSimRaise": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 12
+  },
+  "Six.DirectSimReadings": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 12
+  },
+  "Six.DirectSimReplace": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 21
+  },
+  "Six.DirectSimResample": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.DirectSimScales": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 14
+  },
+  "Six.DirectSimSource": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 7
+  },
+  "Six.DirectSimTable": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 6
+  },
+  "Six.DirectSimTarget": {
+    "codegen": 0,
+    "raw": 35,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 35
+  },
+  "Six.DirectSimTopup": {
+    "codegen": 0,
+    "raw": 26,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 26
+  },
+  "Six.Dual": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 12
+  },
+  "Six.EndRates": {
+    "codegen": 0,
+    "raw": 26,
+    "shared": 0,
+    "theorems": 24,
+    "unique": 26
+  },
+  "Six.EntranceRealActive": {
+    "codegen": 0,
+    "raw": 37,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 37
+  },
+  "Six.EntranceRealActualMean": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 22
+  },
+  "Six.EntranceRealBounds": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.EntranceRealBundle": {
+    "codegen": 0,
+    "raw": 47,
+    "shared": 0,
+    "theorems": 19,
+    "unique": 47
+  },
+  "Six.EntranceRealChannel": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 6
+  },
+  "Six.EntranceRealClassCost": {
+    "codegen": 0,
+    "raw": 26,
+    "shared": 0,
+    "theorems": 16,
+    "unique": 26
+  },
+  "Six.EntranceRealConditional": {
+    "codegen": 0,
+    "raw": 26,
+    "shared": 0,
+    "theorems": 20,
+    "unique": 26
+  },
+  "Six.EntranceRealCross": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.EntranceRealDecay": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 2,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.EntranceRealDensity": {
+    "codegen": 0,
+    "raw": 37,
+    "shared": 1,
+    "theorems": 23,
+    "unique": 36
+  },
+  "Six.EntranceRealDisclosure": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 10
+  },
+  "Six.EntranceRealDistance": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 9
+  },
+  "Six.EntranceRealDraw": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 18
+  },
+  "Six.EntranceRealDrawLaw": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 13
+  },
+  "Six.EntranceRealDrawMoments": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 23
+  },
+  "Six.EntranceRealDrop": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 6
+  },
+  "Six.EntranceRealEnriched": {
+    "codegen": 0,
+    "raw": 28,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 28
+  },
+  "Six.EntranceRealEntropy": {
+    "codegen": 0,
+    "raw": 30,
+    "shared": 0,
+    "theorems": 24,
+    "unique": 30
+  },
+  "Six.EntranceRealEuler": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 23
+  },
+  "Six.EntranceRealEulerData": {
+    "codegen": 0,
+    "raw": 31,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 31
+  },
+  "Six.EntranceRealExtra": {
+    "codegen": 0,
+    "raw": 26,
+    "shared": 0,
+    "theorems": 18,
+    "unique": 26
+  },
+  "Six.EntranceRealFrame": {
+    "codegen": 0,
+    "raw": 30,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 30
+  },
+  "Six.EntranceRealGather": {
+    "codegen": 0,
+    "raw": 24,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 24
+  },
+  "Six.EntranceRealHeat": {
+    "codegen": 0,
+    "raw": 24,
+    "shared": 2,
+    "theorems": 17,
+    "unique": 22
+  },
+  "Six.EntranceRealInformation": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 8
+  },
+  "Six.EntranceRealInitial": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 21,
+    "unique": 23
+  },
+  "Six.EntranceRealInterferer": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 18
+  },
+  "Six.EntranceRealKept": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 10
+  },
+  "Six.EntranceRealLabels": {
+    "codegen": 0,
+    "raw": 1,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 1
+  },
+  "Six.EntranceRealLabelsPhysical": {
+    "codegen": 0,
+    "raw": 56,
+    "shared": 0,
+    "theorems": 17,
+    "unique": 56
+  },
+  "Six.EntranceRealMasked": {
+    "codegen": 0,
+    "raw": 41,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 41
+  },
+  "Six.EntranceRealMeasured": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 21
+  },
+  "Six.EntranceRealMerge": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.EntranceRealMixture": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 14
+  },
+  "Six.EntranceRealNoise": {
+    "codegen": 0,
+    "raw": 37,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 37
+  },
+  "Six.EntranceRealObserve": {
+    "codegen": 0,
+    "raw": 49,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 49
+  },
+  "Six.EntranceRealPaddedNoise": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 16
+  },
+  "Six.EntranceRealPadding": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 10
+  },
+  "Six.EntranceRealPair": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 12
+  },
+  "Six.EntranceRealParts": {
+    "codegen": 0,
+    "raw": 27,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 27
+  },
+  "Six.EntranceRealPath": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 10
+  },
+  "Six.EntranceRealPhysical": {
+    "codegen": 0,
+    "raw": 46,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 46
+  },
+  "Six.EntranceRealPilots": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 25
+  },
+  "Six.EntranceRealPlace": {
+    "codegen": 0,
+    "raw": 38,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 38
+  },
+  "Six.EntranceRealPlaced": {
+    "codegen": 0,
+    "raw": 44,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 44
+  },
+  "Six.EntranceRealPlacedMoments": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 13
+  },
+  "Six.EntranceRealPlacedRegression": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 8
+  },
+  "Six.EntranceRealPlacement": {
+    "codegen": 0,
+    "raw": 50,
+    "shared": 1,
+    "theorems": 24,
+    "unique": 49
+  },
+  "Six.EntranceRealPoint": {
+    "codegen": 0,
+    "raw": 49,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 49
+  },
+  "Six.EntranceRealPosterior": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 9
+  },
+  "Six.EntranceRealPower": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 12
+  },
+  "Six.EntranceRealReading": {
+    "codegen": 0,
+    "raw": 31,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 31
+  },
+  "Six.EntranceRealReceiver": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 7
+  },
+  "Six.EntranceRealRecover": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 7
+  },
+  "Six.EntranceRealRelease": {
+    "codegen": 0,
+    "raw": 104,
+    "shared": 0,
+    "theorems": 38,
+    "unique": 104
+  },
+  "Six.EntranceRealResidual": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 8
+  },
+  "Six.EntranceRealRows": {
+    "codegen": 0,
+    "raw": 41,
+    "shared": 0,
+    "theorems": 17,
+    "unique": 41
+  },
+  "Six.EntranceRealScore": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 4
+  },
+  "Six.EntranceRealSelection": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 9
+  },
+  "Six.EntranceRealSharedPower": {
+    "codegen": 0,
+    "raw": 24,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 24
+  },
+  "Six.EntranceRealShift": {
+    "codegen": 0,
+    "raw": 30,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 30
+  },
+  "Six.EntranceRealSimulate": {
+    "codegen": 0,
+    "raw": 31,
+    "shared": 0,
+    "theorems": 16,
+    "unique": 31
+  },
+  "Six.EntranceRealSquare": {
+    "codegen": 0,
+    "raw": 42,
+    "shared": 0,
+    "theorems": 16,
+    "unique": 42
+  },
+  "Six.EntranceRealStart": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 10
+  },
+  "Six.EntranceRealSupport": {
+    "codegen": 0,
+    "raw": 38,
+    "shared": 0,
+    "theorems": 16,
+    "unique": 38
+  },
+  "Six.EntranceRealTangent": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 9
+  },
+  "Six.EntranceRealTransport": {
+    "codegen": 0,
+    "raw": 33,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 33
+  },
+  "Six.EntranceRealVisible": {
+    "codegen": 0,
+    "raw": 69,
+    "shared": 0,
+    "theorems": 31,
+    "unique": 69
+  },
+  "Six.EntranceRealWeak": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 2
+  },
+  "Six.EntranceRealWitness": {
+    "codegen": 0,
+    "raw": 1,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 1
+  },
+  "Six.Euler": {
+    "codegen": 0,
+    "raw": 64,
+    "shared": 2,
+    "theorems": 25,
+    "unique": 62
+  },
+  "Six.EulerAssembly": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 5
+  },
+  "Six.EulerCompact": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 14
+  },
+  "Six.EulerDecay": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 9
+  },
+  "Six.EulerEndpoint": {
+    "codegen": 0,
+    "raw": 51,
+    "shared": 0,
+    "theorems": 48,
+    "unique": 51
+  },
+  "Six.EulerHeat": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 3
+  },
+  "Six.EulerHigh": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.EulerPath": {
+    "codegen": 0,
+    "raw": 60,
+    "shared": 0,
+    "theorems": 40,
+    "unique": 60
+  },
+  "Six.EulerSmooth": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 1,
+    "theorems": 13,
+    "unique": 19
+  },
+  "Six.EulerWeight": {
+    "codegen": 0,
+    "raw": 35,
+    "shared": 0,
+    "theorems": 28,
+    "unique": 35
+  },
+  "Six.FarBound": {
+    "codegen": 0,
+    "raw": 37,
+    "shared": 0,
+    "theorems": 24,
+    "unique": 37
+  },
+  "Six.FarCapacity": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 12
+  },
+  "Six.FarFinal": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.FarReplace": {
+    "codegen": 0,
+    "raw": 34,
+    "shared": 0,
+    "theorems": 32,
+    "unique": 34
+  },
+  "Six.FarWords": {
+    "codegen": 0,
+    "raw": 36,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 36
+  },
+  "Six.FineAxis": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 21
+  },
+  "Six.FineBlock": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 12
+  },
+  "Six.FineBlockConditional": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.FineBlockCoupling": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 25
+  },
+  "Six.FineBlockDegrade": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 6
+  },
+  "Six.FineBlockDisintegrate": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 9
+  },
+  "Six.FineBlockDraw": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 14
+  },
+  "Six.FineBlockDrop": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 7
+  },
+  "Six.FineBlockForward": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 5
+  },
+  "Six.FineBlockHeated": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 12
+  },
+  "Six.FineBlockKernel": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 5
+  },
+  "Six.FineBlockMean": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 5
+  },
+  "Six.FineBlockNoise": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 1,
+    "theorems": 6,
+    "unique": 6
+  },
+  "Six.FineBlockPilot": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 10
+  },
+  "Six.FineBlockProfile": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.FineBlockReading": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 6
+  },
+  "Six.FineBlockRisk": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 19
+  },
+  "Six.FineBlockScore": {
+    "codegen": 0,
+    "raw": 11,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 11
+  },
+  "Six.FineBlockTrial": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 3
+  },
+  "Six.FineBlockWord": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 3
+  },
+  "Six.FineCompetitor": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 8
+  },
+  "Six.FineContinuation": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 17
+  },
+  "Six.FineCorrelation": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 16
+  },
+  "Six.FineCoupled": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 17
+  },
+  "Six.FineDecayBlocks": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 20,
+    "unique": 21
+  },
+  "Six.FineDiagonal": {
+    "codegen": 0,
+    "raw": 34,
+    "shared": 0,
+    "theorems": 28,
+    "unique": 34
+  },
+  "Six.FineGaussian": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 14
+  },
+  "Six.FineInformation": {
+    "codegen": 0,
+    "raw": 42,
+    "shared": 0,
+    "theorems": 26,
+    "unique": 42
+  },
+  "Six.FineObserved": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 3
+  },
+  "Six.FineProfile": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 18,
+    "unique": 22
+  },
+  "Six.FineProjection": {
+    "codegen": 0,
+    "raw": 27,
+    "shared": 0,
+    "theorems": 19,
+    "unique": 27
+  },
+  "Six.FineReading": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.FineRisk": {
+    "codegen": 0,
+    "raw": 41,
+    "shared": 1,
+    "theorems": 18,
+    "unique": 40
+  },
+  "Six.FineRotation": {
+    "codegen": 0,
+    "raw": 38,
+    "shared": 0,
+    "theorems": 28,
+    "unique": 38
+  },
+  "Six.FineSamples": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 14
+  },
+  "Six.FineScore": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 16,
+    "unique": 25
+  },
+  "Six.FineSymmetry": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 17,
+    "unique": 20
+  },
+  "Six.FineTagged": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 1,
+    "theorems": 6,
+    "unique": 7
+  },
+  "Six.FineTensor": {
+    "codegen": 0,
+    "raw": 31,
+    "shared": 0,
+    "theorems": 24,
+    "unique": 31
+  },
+  "Six.FineTrial": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 3
+  },
+  "Six.FineWord": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 6
+  },
+  "Six.FrameBridge": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 22
+  },
+  "Six.FrameChosen": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 10
+  },
+  "Six.FrameClean": {
+    "codegen": 0,
+    "raw": 54,
+    "shared": 0,
+    "theorems": 25,
+    "unique": 54
+  },
+  "Six.FrameCleanData": {
+    "codegen": 0,
+    "raw": 78,
+    "shared": 0,
+    "theorems": 30,
+    "unique": 78
+  },
+  "Six.FrameCleanRef": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 18,
+    "unique": 19
+  },
+  "Six.FrameCommutator": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 6
+  },
+  "Six.FrameConclusion": {
+    "codegen": 0,
+    "raw": 1,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 1
+  },
+  "Six.FrameConditional": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 16,
+    "unique": 25
+  },
+  "Six.FrameCoupling": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 17,
+    "unique": 25
+  },
+  "Six.FrameCov": {
+    "codegen": 0,
+    "raw": 41,
+    "shared": 0,
+    "theorems": 29,
+    "unique": 41
+  },
+  "Six.FrameLabel": {
+    "codegen": 0,
+    "raw": 38,
+    "shared": 0,
+    "theorems": 25,
+    "unique": 38
+  },
+  "Six.FrameMeasured": {
+    "codegen": 0,
+    "raw": 27,
+    "shared": 0,
+    "theorems": 19,
+    "unique": 27
+  },
+  "Six.FrameObservation": {
+    "codegen": 0,
+    "raw": 34,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 34
+  },
+  "Six.FrameOutput": {
+    "codegen": 0,
+    "raw": 49,
+    "shared": 0,
+    "theorems": 43,
+    "unique": 49
+  },
+  "Six.FrameParameters": {
+    "codegen": 0,
+    "raw": 87,
+    "shared": 0,
+    "theorems": 46,
+    "unique": 87
+  },
+  "Six.FramePilot": {
+    "codegen": 0,
+    "raw": 1,
+    "shared": 0,
+    "theorems": 0,
+    "unique": 1
+  },
+  "Six.FramePilotRef": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 2,
+    "theorems": 16,
+    "unique": 19
+  },
+  "Six.FramePower": {
+    "codegen": 0,
+    "raw": 27,
+    "shared": 0,
+    "theorems": 22,
+    "unique": 27
+  },
+  "Six.FrameReadings": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 19,
+    "unique": 23
+  },
+  "Six.FrameResidual": {
+    "codegen": 0,
+    "raw": 49,
+    "shared": 0,
+    "theorems": 20,
+    "unique": 49
+  },
+  "Six.FrameTerminal": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.Frames": {
+    "codegen": 0,
+    "raw": 124,
+    "shared": 0,
+    "theorems": 93,
+    "unique": 124
+  },
+  "Six.Gaussian": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 18,
+    "unique": 21
+  },
+  "Six.Gradient": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 10
+  },
+  "Six.GradientAverage": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 7
+  },
+  "Six.GradientLimit": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 16
+  },
+  "Six.GradientStep": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 21
+  },
+  "Six.HeatBlocks": {
+    "codegen": 0,
+    "raw": 88,
+    "shared": 0,
+    "theorems": 78,
+    "unique": 88
+  },
+  "Six.HeatBlocksContraction": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 19,
+    "unique": 19
+  },
+  "Six.HeatBlocksLaw": {
+    "codegen": 0,
+    "raw": 34,
+    "shared": 0,
+    "theorems": 25,
+    "unique": 34
+  },
+  "Six.HeatFlow": {
+    "codegen": 0,
+    "raw": 45,
+    "shared": 0,
+    "theorems": 40,
+    "unique": 45
+  },
+  "Six.HeatScore": {
+    "codegen": 0,
+    "raw": 30,
+    "shared": 0,
+    "theorems": 27,
+    "unique": 30
+  },
+  "Six.HeatShift": {
+    "codegen": 0,
+    "raw": 47,
+    "shared": 0,
+    "theorems": 42,
+    "unique": 47
+  },
+  "Six.HighActual": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 3
+  },
+  "Six.HighAllowance": {
+    "codegen": 0,
+    "raw": 38,
+    "shared": 0,
+    "theorems": 33,
+    "unique": 38
+  },
+  "Six.HighAngles": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 16
+  },
+  "Six.HighArms": {
+    "codegen": 0,
+    "raw": 30,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 30
+  },
+  "Six.HighBand": {
+    "codegen": 0,
+    "raw": 39,
+    "shared": 0,
+    "theorems": 31,
+    "unique": 39
+  },
+  "Six.HighBoth": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 25
+  },
+  "Six.HighCalibrate": {
+    "codegen": 0,
+    "raw": 28,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 28
+  },
+  "Six.HighCanonical": {
+    "codegen": 0,
+    "raw": 26,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 26
+  },
+  "Six.HighCaps": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 14
+  },
+  "Six.HighChosen": {
+    "codegen": 0,
+    "raw": 1,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 1
+  },
+  "Six.HighClose": {
+    "codegen": 0,
+    "raw": 26,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 26
+  },
+  "Six.HighConclusion": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 10
+  },
+  "Six.HighContinuation": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 8
+  },
+  "Six.HighCover": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 17
+  },
+  "Six.HighDistance": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 8
+  },
+  "Six.HighDouble": {
+    "codegen": 0,
+    "raw": 11,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 11
+  },
+  "Six.HighEnd": {
+    "codegen": 0,
+    "raw": 40,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 40
+  },
+  "Six.HighEnlarged": {
+    "codegen": 0,
+    "raw": 11,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 11
+  },
+  "Six.HighEntropy": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 14
+  },
+  "Six.HighExtend": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 18
+  },
+  "Six.HighExtras": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 4
+  },
+  "Six.HighFactor": {
+    "codegen": 0,
+    "raw": 1,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 1
+  },
+  "Six.HighFeasible": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 16
+  },
+  "Six.HighFirst": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 0,
+    "unique": 16
+  },
+  "Six.HighFixed": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 5
+  },
+  "Six.HighGain": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.HighInputs": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 21
+  },
+  "Six.HighInsert": {
+    "codegen": 0,
+    "raw": 26,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 26
+  },
+  "Six.HighInterval": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 18
+  },
+  "Six.HighJoined": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 13
+  },
+  "Six.HighJoint": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 21
+  },
+  "Six.HighJointLaw": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 12
+  },
+  "Six.HighKnown": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 21
+  },
+  "Six.HighLabels": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 20
+  },
+  "Six.HighMargins": {
+    "codegen": 0,
+    "raw": 28,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 28
+  },
+  "Six.HighMask": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 23
+  },
+  "Six.HighMaster": {
+    "codegen": 0,
+    "raw": 1,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 1
+  },
+  "Six.HighMeasured": {
+    "codegen": 0,
+    "raw": 26,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 26
+  },
+  "Six.HighMeasuredEntropy": {
+    "codegen": 0,
+    "raw": 29,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 29
+  },
+  "Six.HighOutputFacts": {
+    "codegen": 0,
+    "raw": 38,
+    "shared": 0,
+    "theorems": 21,
+    "unique": 38
+  },
+  "Six.HighOutputPair": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 4
+  },
+  "Six.HighOutputs": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 12
+  },
+  "Six.HighOwn": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 23
+  },
+  "Six.HighPaper": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 3
+  },
+  "Six.HighParameters": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 8
+  },
+  "Six.HighPartner": {
+    "codegen": 0,
+    "raw": 1,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 1
+  },
+  "Six.HighPhysical": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 17
+  },
+  "Six.HighPhysicalTarget": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 13
+  },
+  "Six.HighPower": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 15
+  },
+  "Six.HighPrepared": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 25
+  },
+  "Six.HighPrice": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 10
+  },
+  "Six.HighRange": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.HighRates": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 5
+  },
+  "Six.HighRead": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 19
+  },
+  "Six.HighReady": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 17
+  },
+  "Six.HighResidual": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 19
+  },
+  "Six.HighRestore": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 20
+  },
+  "Six.HighRows": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 22
+  },
+  "Six.HighSchedule": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 21
+  },
+  "Six.HighSeed": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 18
+  },
+  "Six.HighSetup": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 8
+  },
+  "Six.HighShared": {
+    "codegen": 0,
+    "raw": 29,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 29
+  },
+  "Six.HighSpeed": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 3
+  },
+  "Six.HighSyncReady": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 10
+  },
+  "Six.HighTable": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 23
+  },
+  "Six.HighTarget": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 17
+  },
+  "Six.HighTheorem": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.HighThreshold": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 12
+  },
+  "Six.HighTilt": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 18
+  },
+  "Six.HighTiming": {
+    "codegen": 0,
+    "raw": 42,
+    "shared": 0,
+    "theorems": 19,
+    "unique": 42
+  },
+  "Six.HighTransfer": {
+    "codegen": 0,
+    "raw": 1,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 1
+  },
+  "Six.HighTransitions": {
+    "codegen": 0,
+    "raw": 28,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 28
+  },
+  "Six.HighTrialLaw": {
+    "codegen": 0,
+    "raw": 42,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 42
+  },
+  "Six.HighTriple": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 3
+  },
+  "Six.HighTripleEnd": {
+    "codegen": 0,
+    "raw": 41,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 41
+  },
+  "Six.HighTwo": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 25
+  },
+  "Six.HighTwoJoined": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 25
+  },
+  "Six.HighUniform": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 13
+  },
+  "Six.HighWarm": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 7
+  },
+  "Six.HighWeakRead": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 19
+  },
+  "Six.HighWide": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 18
+  },
+  "Six.HighWire": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 7
+  },
+  "Six.HighWitness": {
+    "codegen": 0,
+    "raw": 28,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 28
+  },
+  "Six.HotActual": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 23
+  },
+  "Six.HotAugment": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 17
+  },
+  "Six.HotAxes": {
+    "codegen": 0,
+    "raw": 57,
+    "shared": 1,
+    "theorems": 30,
+    "unique": 56
+  },
+  "Six.HotCharge": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 18
+  },
+  "Six.HotComparison": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 16
+  },
+  "Six.HotDegrade": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 6
+  },
+  "Six.HotDraw": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 9
+  },
+  "Six.HotFinite": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 3
+  },
+  "Six.HotJoin": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 14
+  },
+  "Six.HotMarginal": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.HotPair": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 23
+  },
+  "Six.HotPartner": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 14
+  },
+  "Six.HotPilot": {
+    "codegen": 0,
+    "raw": 24,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 24
+  },
+  "Six.HotShift": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 22,
+    "unique": 25
+  },
+  "Six.HotTable": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 17
+  },
+  "Six.HotTerminal": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 10
+  },
+  "Six.Implicit": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 16
+  },
+  "Six.Innovation": {
+    "codegen": 0,
+    "raw": 58,
+    "shared": 0,
+    "theorems": 37,
+    "unique": 58
+  },
+  "Six.Joins": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 13
+  },
+  "Six.JoinsLow": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 20
+  },
+  "Six.JoinsRange": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 17,
+    "unique": 23
+  },
+  "Six.JoinsWindow": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.KLMoment": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.KernelInfo": {
+    "codegen": 0,
+    "raw": 11,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 11
+  },
+  "Six.Label": {
+    "codegen": 0,
+    "raw": 26,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 26
+  },
+  "Six.LabelBounds": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 25,
+    "unique": 25
+  },
+  "Six.LabelClass": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 16
+  },
+  "Six.LabelCorrelation": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 12
+  },
+  "Six.LabelIntegral": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.LabelKernel": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 17
+  },
+  "Six.LabelOptimal": {
+    "codegen": 0,
+    "raw": 32,
+    "shared": 1,
+    "theorems": 26,
+    "unique": 31
+  },
+  "Six.LabelQuadratic": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 8
+  },
+  "Six.LabelSDPI": {
+    "codegen": 0,
+    "raw": 27,
+    "shared": 0,
+    "theorems": 23,
+    "unique": 27
+  },
+  "Six.LabelSelection": {
+    "codegen": 0,
+    "raw": 24,
+    "shared": 0,
+    "theorems": 17,
+    "unique": 24
+  },
+  "Six.LabelTilt": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 16
+  },
+  "Six.LeftEdge": {
+    "codegen": 0,
+    "raw": 27,
+    "shared": 2,
+    "theorems": 23,
+    "unique": 25
+  },
+  "Six.LowActual": {
+    "codegen": 0,
+    "raw": 40,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 40
+  },
+  "Six.LowAxes": {
+    "codegen": 0,
+    "raw": 29,
+    "shared": 0,
+    "theorems": 20,
+    "unique": 29
+  },
+  "Six.LowBoth": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 2
+  },
+  "Six.LowChange": {
+    "codegen": 0,
+    "raw": 1,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 1
+  },
+  "Six.LowConditional": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 19,
+    "unique": 20
+  },
+  "Six.LowContact": {
+    "codegen": 0,
+    "raw": 131,
+    "shared": 0,
+    "theorems": 112,
+    "unique": 131
+  },
+  "Six.LowDisintegrate": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 13
+  },
+  "Six.LowHeating": {
+    "codegen": 0,
+    "raw": 33,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 33
+  },
+  "Six.LowJoin": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 9
+  },
+  "Six.LowPartner": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 6
+  },
+  "Six.LowShift": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 12
+  },
+  "Six.LowTransport": {
+    "codegen": 0,
+    "raw": 31,
+    "shared": 0,
+    "theorems": 18,
+    "unique": 31
+  },
+  "Six.MMSE": {
+    "codegen": 0,
+    "raw": 68,
+    "shared": 0,
+    "theorems": 56,
+    "unique": 68
+  },
+  "Six.MMSEPosterior": {
+    "codegen": 0,
+    "raw": 33,
+    "shared": 0,
+    "theorems": 27,
+    "unique": 33
+  },
+  "Six.MeanCov": {
+    "codegen": 0,
+    "raw": 26,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 26
+  },
+  "Six.MeanCovBasic": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 1,
+    "theorems": 11,
+    "unique": 12
+  },
+  "Six.MeanCovBlocks": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 16
+  },
+  "Six.MeanCovGeometry": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 9
+  },
+  "Six.MeanCovJoined": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 6
+  },
+  "Six.MeanCovNoise": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 3
+  },
+  "Six.MeanCovOriginal": {
+    "codegen": 0,
+    "raw": 31,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 31
+  },
+  "Six.MeanCovPilot": {
+    "codegen": 0,
+    "raw": 36,
+    "shared": 1,
+    "theorems": 9,
+    "unique": 35
+  },
+  "Six.MeanCovPrice": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 3
+  },
+  "Six.MeanCovRaw": {
+    "codegen": 0,
+    "raw": 24,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 24
+  },
+  "Six.MeanCovResidual": {
+    "codegen": 0,
+    "raw": 45,
+    "shared": 0,
+    "theorems": 23,
+    "unique": 45
+  },
+  "Six.MeanCovResidualApply": {
+    "codegen": 0,
+    "raw": 1,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 1
+  },
+  "Six.MeanCovResidualApplySides": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 18
+  },
+  "Six.MeanCovResidualKernel": {
+    "codegen": 0,
+    "raw": 1,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 1
+  },
+  "Six.MeanCovResidualKnown": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 25
+  },
+  "Six.MeanCovResidualPosterior": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 20
+  },
+  "Six.MeanCovResidualRows": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 3
+  },
+  "Six.MeanCovResidualSelected": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 9
+  },
+  "Six.MeanCovSides": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 7
+  },
+  "Six.MeanCovSignal": {
+    "codegen": 0,
+    "raw": 24,
+    "shared": 1,
+    "theorems": 2,
+    "unique": 23
+  },
+  "Six.MeanDegradeActual": {
+    "codegen": 0,
+    "raw": 75,
+    "shared": 0,
+    "theorems": 18,
+    "unique": 75
+  },
+  "Six.MeanDegradeAxis": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 19
+  },
+  "Six.MeanDegradeBridge": {
+    "codegen": 0,
+    "raw": 36,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 36
+  },
+  "Six.MeanDegradeCenter": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 16
+  },
+  "Six.MeanDegradeConditions": {
+    "codegen": 0,
+    "raw": 32,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 32
+  },
+  "Six.MeanDegradeCosts": {
+    "codegen": 0,
+    "raw": 29,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 29
+  },
+  "Six.MeanDegradeDrawn": {
+    "codegen": 0,
+    "raw": 54,
+    "shared": 0,
+    "theorems": 18,
+    "unique": 54
+  },
+  "Six.MeanDegradeEndpoint": {
+    "codegen": 0,
+    "raw": 37,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 37
+  },
+  "Six.MeanDegradeEnergy": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 15
+  },
+  "Six.MeanDegradeEntrance": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 14
+  },
+  "Six.MeanDegradeEntranceLaw": {
+    "codegen": 0,
+    "raw": 37,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 37
+  },
+  "Six.MeanDegradeFinal": {
+    "codegen": 0,
+    "raw": 30,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 30
+  },
+  "Six.MeanDegradeFinite": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 6
+  },
+  "Six.MeanDegradeFlow": {
+    "codegen": 0,
+    "raw": 47,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 47
+  },
+  "Six.MeanDegradeFlowStop": {
+    "codegen": 0,
+    "raw": 45,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 45
+  },
+  "Six.MeanDegradeFrame": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 14
+  },
+  "Six.MeanDegradeFresh": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 23
+  },
+  "Six.MeanDegradeHeat": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 6
+  },
+  "Six.MeanDegradeHigh": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 20,
+    "unique": 22
+  },
+  "Six.MeanDegradeHot": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 16
+  },
+  "Six.MeanDegradeInfo": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 2,
+    "theorems": 6,
+    "unique": 7
+  },
+  "Six.MeanDegradeInitial": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 22
+  },
+  "Six.MeanDegradeInput": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 13
+  },
+  "Six.MeanDegradeJoined": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 6
+  },
+  "Six.MeanDegradeLive": {
+    "codegen": 0,
+    "raw": 50,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 50
+  },
+  "Six.MeanDegradeLow": {
+    "codegen": 0,
+    "raw": 40,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 40
+  },
+  "Six.MeanDegradeMaps": {
+    "codegen": 0,
+    "raw": 27,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 27
+  },
+  "Six.MeanDegradeMarginal": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 5
+  },
+  "Six.MeanDegradeMobile": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 20
+  },
+  "Six.MeanDegradeObserve": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 15
+  },
+  "Six.MeanDegradeOrder": {
+    "codegen": 0,
+    "raw": 39,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 39
+  },
+  "Six.MeanDegradeOriginal": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 7
+  },
+  "Six.MeanDegradePacking": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 1,
+    "theorems": 7,
+    "unique": 8
+  },
+  "Six.MeanDegradePartPower": {
+    "codegen": 0,
+    "raw": 39,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 39
+  },
+  "Six.MeanDegradePartner": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 19
+  },
+  "Six.MeanDegradePaths": {
+    "codegen": 0,
+    "raw": 48,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 48
+  },
+  "Six.MeanDegradePerm": {
+    "codegen": 0,
+    "raw": 11,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 11
+  },
+  "Six.MeanDegradePower": {
+    "codegen": 0,
+    "raw": 30,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 30
+  },
+  "Six.MeanDegradePowerRows": {
+    "codegen": 0,
+    "raw": 43,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 43
+  },
+  "Six.MeanDegradeProcess": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.MeanDegradeReal": {
+    "codegen": 0,
+    "raw": 63,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 63
+  },
+  "Six.MeanDegradeReceiver": {
+    "codegen": 0,
+    "raw": 45,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 45
+  },
+  "Six.MeanDegradeReference": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 6
+  },
+  "Six.MeanDegradeReflect": {
+    "codegen": 0,
+    "raw": 44,
+    "shared": 0,
+    "theorems": 24,
+    "unique": 44
+  },
+  "Six.MeanDegradeRelax": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.MeanDegradeScale": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 8
+  },
+  "Six.MeanDegradeScheduled": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 12
+  },
+  "Six.MeanDegradeScheduledPair": {
+    "codegen": 0,
+    "raw": 30,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 30
+  },
+  "Six.MeanDegradeSetup": {
+    "codegen": 0,
+    "raw": 34,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 34
+  },
+  "Six.MeanDegradeSign": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 1,
+    "theorems": 13,
+    "unique": 15
+  },
+  "Six.MeanDegradeSlots": {
+    "codegen": 0,
+    "raw": 32,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 32
+  },
+  "Six.MeanDegradeStart": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 19
+  },
+  "Six.MeanDegradeStatic": {
+    "codegen": 0,
+    "raw": 53,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 53
+  },
+  "Six.MeanDegradeStop": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 20
+  },
+  "Six.MeanDegradeStopAxes": {
+    "codegen": 0,
+    "raw": 29,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 29
+  },
+  "Six.MeanDegradeStopLive": {
+    "codegen": 0,
+    "raw": 54,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 54
+  },
+  "Six.MeanDegradeStopTable": {
+    "codegen": 0,
+    "raw": 53,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 53
+  },
+  "Six.MeanDegradeTable": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 20
+  },
+  "Six.MeanDegradeTied": {
+    "codegen": 0,
+    "raw": 45,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 45
+  },
+  "Six.MeanDegradeUnscale": {
+    "codegen": 0,
+    "raw": 82,
+    "shared": 0,
+    "theorems": 21,
+    "unique": 82
+  },
+  "Six.MeanDegradeVector": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 9
+  },
+  "Six.MeanDegradeWarm": {
+    "codegen": 0,
+    "raw": 50,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 50
+  },
+  "Six.MeanDegradeWord": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 17
+  },
+  "Six.MeanWindowHigh": {
+    "codegen": 0,
+    "raw": 32,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 32
+  },
+  "Six.MeanWindowHighAxes": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 20
+  },
+  "Six.MeanWindowHighCompare": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.MeanWindowHighForm": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 5
+  },
+  "Six.MeanWindowHighGauss": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.MeanWindowHighIdeal": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 18
+  },
+  "Six.MeanWindowHighJoin": {
+    "codegen": 0,
+    "raw": 34,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 34
+  },
+  "Six.MeanWindowHighResidual": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 13
+  },
+  "Six.MeanWindowLow": {
+    "codegen": 0,
+    "raw": 24,
+    "shared": 2,
+    "theorems": 2,
+    "unique": 22
+  },
+  "Six.MeanWindowLowArrange": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 1,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.MeanWindowLowEncoded": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 1,
+    "theorems": 1,
+    "unique": 1
+  },
+  "Six.MeanWindowLowForm": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 1,
+    "theorems": 1,
+    "unique": 1
+  },
+  "Six.MeanWindowLowJoined": {
+    "codegen": 0,
+    "raw": 1,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 1
+  },
+  "Six.MeanWindowLowMoment": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 4
+  },
+  "Six.MeanWindowLowNoise": {
+    "codegen": 0,
+    "raw": 24,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 24
+  },
+  "Six.MeanWindowLowSignal": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 21
+  },
+  "Six.MeanWindowLowSmall": {
+    "codegen": 0,
+    "raw": 1,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 1
+  },
+  "Six.MiddleEdge": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.MiddleRates": {
+    "codegen": 0,
+    "raw": 31,
+    "shared": 1,
+    "theorems": 30,
+    "unique": 30
+  },
+  "Six.Near": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 16
+  },
+  "Six.Noisy": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 6
+  },
+  "Six.NoisyConditional": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 9
+  },
+  "Six.NoisyDisclosure": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 5
+  },
+  "Six.NoisyLaw": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 8
+  },
+  "Six.NoisyShift": {
+    "codegen": 0,
+    "raw": 1,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 1
+  },
+  "Six.Operational": {
+    "codegen": 0,
+    "raw": 92,
+    "shared": 0,
+    "theorems": 65,
+    "unique": 92
+  },
+  "Six.OutputAxes": {
+    "codegen": 0,
+    "raw": 41,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 41
+  },
+  "Six.OutputAxesActive": {
+    "codegen": 0,
+    "raw": 24,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 24
+  },
+  "Six.OutputAxesAngles": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 16
+  },
+  "Six.OutputAxesCanonical": {
+    "codegen": 0,
+    "raw": 64,
+    "shared": 0,
+    "theorems": 17,
+    "unique": 64
+  },
+  "Six.OutputAxesClean": {
+    "codegen": 0,
+    "raw": 36,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 36
+  },
+  "Six.OutputAxesCorrection": {
+    "codegen": 0,
+    "raw": 45,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 45
+  },
+  "Six.OutputAxesDecode": {
+    "codegen": 0,
+    "raw": 46,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 46
+  },
+  "Six.OutputAxesDifference": {
+    "codegen": 0,
+    "raw": 64,
+    "shared": 0,
+    "theorems": 20,
+    "unique": 64
+  },
+  "Six.OutputAxesDual": {
+    "codegen": 0,
+    "raw": 38,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 38
+  },
+  "Six.OutputAxesEndpoint": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 13
+  },
+  "Six.OutputAxesEntropy": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 10
+  },
+  "Six.OutputAxesExtended": {
+    "codegen": 0,
+    "raw": 48,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 48
+  },
+  "Six.OutputAxesFinite": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 10
+  },
+  "Six.OutputAxesInfo": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 17
+  },
+  "Six.OutputAxesInnovation": {
+    "codegen": 0,
+    "raw": 57,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 57
+  },
+  "Six.OutputAxesInverse": {
+    "codegen": 0,
+    "raw": 57,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 57
+  },
+  "Six.OutputAxesJoint": {
+    "codegen": 0,
+    "raw": 64,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 64
+  },
+  "Six.OutputAxesLow": {
+    "codegen": 0,
+    "raw": 44,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 44
+  },
+  "Six.OutputAxesObserved": {
+    "codegen": 0,
+    "raw": 52,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 52
+  },
+  "Six.OutputAxesPair": {
+    "codegen": 0,
+    "raw": 36,
+    "shared": 0,
+    "theorems": 22,
+    "unique": 36
+  },
+  "Six.OutputAxesPaired": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 23
+  },
+  "Six.OutputAxesPhysical": {
+    "codegen": 0,
+    "raw": 39,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 39
+  },
+  "Six.OutputAxesPilot": {
+    "codegen": 0,
+    "raw": 61,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 61
+  },
+  "Six.OutputAxesPosterior": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.OutputAxesPrime": {
+    "codegen": 0,
+    "raw": 62,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 62
+  },
+  "Six.OutputAxesProduct": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 21
+  },
+  "Six.OutputAxesRest": {
+    "codegen": 0,
+    "raw": 54,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 54
+  },
+  "Six.OutputAxesRotation": {
+    "codegen": 0,
+    "raw": 41,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 41
+  },
+  "Six.OutputAxesSeeded": {
+    "codegen": 0,
+    "raw": 50,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 50
+  },
+  "Six.OutputAxesTag": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 8
+  },
+  "Six.OutputError": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 16
+  },
+  "Six.OutputErrorAccount": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 15
+  },
+  "Six.OutputErrorActual": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 23
+  },
+  "Six.OutputErrorAffine": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 1,
+    "theorems": 1,
+    "unique": 6
+  },
+  "Six.OutputErrorAmplitude": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 8
+  },
+  "Six.OutputErrorAverage": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 8
+  },
+  "Six.OutputErrorAxis": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 8
+  },
+  "Six.OutputErrorBackward": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.OutputErrorBest": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 12
+  },
+  "Six.OutputErrorBlock": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 15
+  },
+  "Six.OutputErrorBridge": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 16
+  },
+  "Six.OutputErrorCandidate": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 13
+  },
+  "Six.OutputErrorCanonical": {
+    "codegen": 0,
+    "raw": 43,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 43
+  },
+  "Six.OutputErrorChange": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 1,
+    "theorems": 4,
+    "unique": 12
+  },
+  "Six.OutputErrorCleanScore": {
+    "codegen": 0,
+    "raw": 42,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 42
+  },
+  "Six.OutputErrorCoarse": {
+    "codegen": 0,
+    "raw": 40,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 40
+  },
+  "Six.OutputErrorCommon": {
+    "codegen": 0,
+    "raw": 57,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 57
+  },
+  "Six.OutputErrorConditional": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 14
+  },
+  "Six.OutputErrorContinuous": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 19
+  },
+  "Six.OutputErrorCoordinates": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 14
+  },
+  "Six.OutputErrorData": {
+    "codegen": 0,
+    "raw": 33,
+    "shared": 0,
+    "theorems": 17,
+    "unique": 33
+  },
+  "Six.OutputErrorDegrade": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 9
+  },
+  "Six.OutputErrorDifference": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 3
+  },
+  "Six.OutputErrorDirect": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 13
+  },
+  "Six.OutputErrorDirectLetter": {
+    "codegen": 0,
+    "raw": 39,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 39
+  },
+  "Six.OutputErrorDisclosure": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 15
+  },
+  "Six.OutputErrorEndpoint": {
+    "codegen": 0,
+    "raw": 30,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 30
+  },
+  "Six.OutputErrorEstimator": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 12
+  },
+  "Six.OutputErrorExchange": {
+    "codegen": 0,
+    "raw": 11,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 11
+  },
+  "Six.OutputErrorExtra": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 7
+  },
+  "Six.OutputErrorFibers": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 7
+  },
+  "Six.OutputErrorFisher": {
+    "codegen": 0,
+    "raw": 1,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 1
+  },
+  "Six.OutputErrorFlow": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 25
+  },
+  "Six.OutputErrorForget": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 6
+  },
+  "Six.OutputErrorFrameScore": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 19
+  },
+  "Six.OutputErrorGenerated": {
+    "codegen": 0,
+    "raw": 56,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 56
+  },
+  "Six.OutputErrorGiven": {
+    "codegen": 0,
+    "raw": 43,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 43
+  },
+  "Six.OutputErrorHeat": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 10
+  },
+  "Six.OutputErrorIncrement": {
+    "codegen": 0,
+    "raw": 84,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 84
+  },
+  "Six.OutputErrorInputs": {
+    "codegen": 0,
+    "raw": 26,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 26
+  },
+  "Six.OutputErrorIntegrable": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 18
+  },
+  "Six.OutputErrorInterval": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 17
+  },
+  "Six.OutputErrorIsometry": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 18
+  },
+  "Six.OutputErrorJoint": {
+    "codegen": 0,
+    "raw": 59,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 59
+  },
+  "Six.OutputErrorKernel": {
+    "codegen": 0,
+    "raw": 11,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 11
+  },
+  "Six.OutputErrorKernelDrop": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.OutputErrorLaw": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 23
+  },
+  "Six.OutputErrorLinear": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 16
+  },
+  "Six.OutputErrorMMSE": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 18
+  },
+  "Six.OutputErrorMatch": {
+    "codegen": 0,
+    "raw": 1,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 1
+  },
+  "Six.OutputErrorMeasurable": {
+    "codegen": 0,
+    "raw": 1,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 1
+  },
+  "Six.OutputErrorMeasured": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 4
+  },
+  "Six.OutputErrorMoment": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 2,
+    "theorems": 3,
+    "unique": 8
+  },
+  "Six.OutputErrorMoments": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 15
+  },
+  "Six.OutputErrorObserve": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 22
+  },
+  "Six.OutputErrorObserved": {
+    "codegen": 0,
+    "raw": 37,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 37
+  },
+  "Six.OutputErrorOnAir": {
+    "codegen": 0,
+    "raw": 103,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 103
+  },
+  "Six.OutputErrorOrdered": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 19
+  },
+  "Six.OutputErrorOrient": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 14
+  },
+  "Six.OutputErrorPartial": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 9
+  },
+  "Six.OutputErrorPath": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 4
+  },
+  "Six.OutputErrorPhysical": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 21
+  },
+  "Six.OutputErrorPilot": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 12
+  },
+  "Six.OutputErrorPilotBound": {
+    "codegen": 0,
+    "raw": 60,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 60
+  },
+  "Six.OutputErrorPilotDrop": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 16
+  },
+  "Six.OutputErrorPosterior": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 14
+  },
+  "Six.OutputErrorPrecision": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 8
+  },
+  "Six.OutputErrorPredict": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 12
+  },
+  "Six.OutputErrorPrediction": {
+    "codegen": 0,
+    "raw": 90,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 90
+  },
+  "Six.OutputErrorPressure": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 14
+  },
+  "Six.OutputErrorProduct": {
+    "codegen": 0,
+    "raw": 38,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 38
+  },
+  "Six.OutputErrorProfiles": {
+    "codegen": 0,
+    "raw": 30,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 30
+  },
+  "Six.OutputErrorProject": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 14
+  },
+  "Six.OutputErrorProjectCost": {
+    "codegen": 0,
+    "raw": 34,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 34
+  },
+  "Six.OutputErrorProjection": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 16
+  },
+  "Six.OutputErrorRaw": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 14
+  },
+  "Six.OutputErrorRead": {
+    "codegen": 0,
+    "raw": 84,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 84
+  },
+  "Six.OutputErrorReceiver": {
+    "codegen": 0,
+    "raw": 68,
+    "shared": 1,
+    "theorems": 14,
+    "unique": 67
+  },
+  "Six.OutputErrorReduce": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.OutputErrorReference": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 7
+  },
+  "Six.OutputErrorRefinement": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 3
+  },
+  "Six.OutputErrorResidual": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 20
+  },
+  "Six.OutputErrorRisk": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 16
+  },
+  "Six.OutputErrorRows": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 18
+  },
+  "Six.OutputErrorSampleCost": {
+    "codegen": 0,
+    "raw": 44,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 44
+  },
+  "Six.OutputErrorSamples": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 12
+  },
+  "Six.OutputErrorSchedule": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 8
+  },
+  "Six.OutputErrorSeed": {
+    "codegen": 0,
+    "raw": 50,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 50
+  },
+  "Six.OutputErrorSeedHigh": {
+    "codegen": 0,
+    "raw": 49,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 49
+  },
+  "Six.OutputErrorSeedNoise": {
+    "codegen": 0,
+    "raw": 41,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 41
+  },
+  "Six.OutputErrorSide": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 7
+  },
+  "Six.OutputErrorSideInfo": {
+    "codegen": 0,
+    "raw": 11,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 11
+  },
+  "Six.OutputErrorSlope": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 5
+  },
+  "Six.OutputErrorSplit": {
+    "codegen": 0,
+    "raw": 51,
+    "shared": 0,
+    "theorems": 20,
+    "unique": 51
+  },
+  "Six.OutputErrorSubdivide": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.OutputErrorSupport": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 1,
+    "theorems": 4,
+    "unique": 9
+  },
+  "Six.OutputErrorTangent": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 15
+  },
+  "Six.OutputErrorTests": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 6
+  },
+  "Six.OutputErrorTotal": {
+    "codegen": 0,
+    "raw": 26,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 26
+  },
+  "Six.OutputErrorTransfer": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.OutputErrorTrial": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 15
+  },
+  "Six.OutputErrorTurn": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 18
+  },
+  "Six.OutputErrorTurnScore": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 17
+  },
+  "Six.OutputErrorVisible": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 8
+  },
+  "Six.OutputErrorWeighted": {
+    "codegen": 0,
+    "raw": 28,
+    "shared": 0,
+    "theorems": 17,
+    "unique": 28
+  },
+  "Six.OutputErrorWhite": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 1,
+    "theorems": 1,
+    "unique": 4
+  },
+  "Six.OutputErrorWhiten": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 2,
+    "theorems": 4,
+    "unique": 11
+  },
+  "Six.OutputErrorWire": {
+    "codegen": 0,
+    "raw": 106,
+    "shared": 0,
+    "theorems": 16,
+    "unique": 106
+  },
+  "Six.OutputErrorWord": {
+    "codegen": 0,
+    "raw": 49,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 49
+  },
+  "Six.OutputFiniteShift": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 6
+  },
+  "Six.OutputFiniteTranslate": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 10
+  },
+  "Six.OutputSecondActual": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.OutputSecondAux": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.OutputSecondAxes": {
+    "codegen": 0,
+    "raw": 31,
+    "shared": 1,
+    "theorems": 15,
+    "unique": 30
+  },
+  "Six.OutputSecondBind": {
+    "codegen": 0,
+    "raw": 84,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 84
+  },
+  "Six.OutputSecondBlocks": {
+    "codegen": 0,
+    "raw": 29,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 29
+  },
+  "Six.OutputSecondBound": {
+    "codegen": 0,
+    "raw": 31,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 31
+  },
+  "Six.OutputSecondCancel": {
+    "codegen": 0,
+    "raw": 27,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 27
+  },
+  "Six.OutputSecondCanonical": {
+    "codegen": 0,
+    "raw": 69,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 69
+  },
+  "Six.OutputSecondClasses": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 14
+  },
+  "Six.OutputSecondCombine": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 1,
+    "theorems": 3,
+    "unique": 9
+  },
+  "Six.OutputSecondComponent": {
+    "codegen": 0,
+    "raw": 28,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 28
+  },
+  "Six.OutputSecondContinue": {
+    "codegen": 0,
+    "raw": 53,
+    "shared": 0,
+    "theorems": 17,
+    "unique": 53
+  },
+  "Six.OutputSecondCorrection": {
+    "codegen": 0,
+    "raw": 11,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 11
+  },
+  "Six.OutputSecondCoupled": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 22
+  },
+  "Six.OutputSecondCross": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 19
+  },
+  "Six.OutputSecondData": {
+    "codegen": 0,
+    "raw": 31,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 31
+  },
+  "Six.OutputSecondDirect": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 9
+  },
+  "Six.OutputSecondDisclose": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 9
+  },
+  "Six.OutputSecondDraw": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 7
+  },
+  "Six.OutputSecondDual": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 7
+  },
+  "Six.OutputSecondEnergy": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.OutputSecondExchange": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 1,
+    "theorems": 13,
+    "unique": 17
+  },
+  "Six.OutputSecondExperiment": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 21
+  },
+  "Six.OutputSecondFrame": {
+    "codegen": 0,
+    "raw": 34,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 34
+  },
+  "Six.OutputSecondGaussian": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.OutputSecondGround": {
+    "codegen": 0,
+    "raw": 121,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 121
+  },
+  "Six.OutputSecondInfo": {
+    "codegen": 0,
+    "raw": 1,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 1
+  },
+  "Six.OutputSecondLabel": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 1,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.OutputSecondLast": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 16
+  },
+  "Six.OutputSecondLaw": {
+    "codegen": 0,
+    "raw": 27,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 27
+  },
+  "Six.OutputSecondLow": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 19
+  },
+  "Six.OutputSecondMeasured": {
+    "codegen": 0,
+    "raw": 1,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 1
+  },
+  "Six.OutputSecondMetric": {
+    "codegen": 0,
+    "raw": 42,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 42
+  },
+  "Six.OutputSecondMixture": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 10
+  },
+  "Six.OutputSecondMixtureView": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 17
+  },
+  "Six.OutputSecondMoment": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 6
+  },
+  "Six.OutputSecondObservation": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 19
+  },
+  "Six.OutputSecondPaid": {
+    "codegen": 0,
+    "raw": 81,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 81
+  },
+  "Six.OutputSecondPair": {
+    "codegen": 0,
+    "raw": 26,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 26
+  },
+  "Six.OutputSecondPartner": {
+    "codegen": 0,
+    "raw": 55,
+    "shared": 0,
+    "theorems": 17,
+    "unique": 55
+  },
+  "Six.OutputSecondPilot": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 4
+  },
+  "Six.OutputSecondPostShared": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 19
+  },
+  "Six.OutputSecondPosterior": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 3
+  },
+  "Six.OutputSecondPrediction": {
+    "codegen": 0,
+    "raw": 119,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 119
+  },
+  "Six.OutputSecondReading": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 12
+  },
+  "Six.OutputSecondReceiver": {
+    "codegen": 0,
+    "raw": 30,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 30
+  },
+  "Six.OutputSecondRefresh": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 5
+  },
+  "Six.OutputSecondReindex": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 14
+  },
+  "Six.OutputSecondRemain": {
+    "codegen": 0,
+    "raw": 30,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 30
+  },
+  "Six.OutputSecondRemove": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 6
+  },
+  "Six.OutputSecondRotate": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 13
+  },
+  "Six.OutputSecondRows": {
+    "codegen": 0,
+    "raw": 11,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 11
+  },
+  "Six.OutputSecondSample": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 15
+  },
+  "Six.OutputSecondSeed": {
+    "codegen": 0,
+    "raw": 108,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 108
+  },
+  "Six.OutputSecondSelect": {
+    "codegen": 0,
+    "raw": 30,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 30
+  },
+  "Six.OutputSecondSeparate": {
+    "codegen": 0,
+    "raw": 41,
+    "shared": 0,
+    "theorems": 16,
+    "unique": 41
+  },
+  "Six.OutputSecondShared": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 13
+  },
+  "Six.OutputSecondSharedDraw": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 25
+  },
+  "Six.OutputSecondSharedMeasure": {
+    "codegen": 0,
+    "raw": 37,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 37
+  },
+  "Six.OutputSecondSharedPhysical": {
+    "codegen": 0,
+    "raw": 70,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 70
+  },
+  "Six.OutputSecondStep": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 14
+  },
+  "Six.OutputSecondSwitch": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 6
+  },
+  "Six.OutputSecondTable": {
+    "codegen": 0,
+    "raw": 11,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 11
+  },
+  "Six.PaperAttainment": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 6
+  },
+  "Six.PaperFormulas": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 4
+  },
+  "Six.PaperFourth": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 8
+  },
+  "Six.PathCoupling": {
+    "codegen": 0,
+    "raw": 32,
+    "shared": 0,
+    "theorems": 17,
+    "unique": 32
+  },
+  "Six.PathData": {
+    "codegen": 0,
+    "raw": 38,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 38
+  },
+  "Six.PathFlow": {
+    "codegen": 0,
+    "raw": 69,
+    "shared": 0,
+    "theorems": 62,
+    "unique": 69
+  },
+  "Six.PathPairing": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 9
+  },
+  "Six.PathSquare": {
+    "codegen": 0,
+    "raw": 43,
+    "shared": 0,
+    "theorems": 33,
+    "unique": 43
+  },
+  "Six.PathTangent": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 2,
+    "theorems": 6,
+    "unique": 7
+  },
+  "Six.Payment": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 8
+  },
+  "Six.PhasePrice": {
+    "codegen": 0,
+    "raw": 35,
+    "shared": 0,
+    "theorems": 20,
+    "unique": 35
+  },
+  "Six.PilotChain": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 18,
+    "unique": 22
+  },
+  "Six.PilotCharge": {
+    "codegen": 0,
+    "raw": 177,
+    "shared": 0,
+    "theorems": 103,
+    "unique": 177
+  },
+  "Six.PilotClean": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 22,
+    "unique": 22
+  },
+  "Six.PilotDeviation": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 17
+  },
+  "Six.PilotSeed": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 20
+  },
+  "Six.PlanSlope": {
+    "codegen": 0,
+    "raw": 33,
+    "shared": 0,
+    "theorems": 32,
+    "unique": 33
+  },
+  "Six.Planes": {
+    "codegen": 1,
+    "raw": 118,
+    "shared": 0,
+    "theorems": 70,
+    "unique": 117
+  },
+  "Six.Posterior": {
+    "codegen": 0,
+    "raw": 26,
+    "shared": 3,
+    "theorems": 19,
+    "unique": 23
+  },
+  "Six.PosteriorEntropy": {
+    "codegen": 0,
+    "raw": 24,
+    "shared": 1,
+    "theorems": 19,
+    "unique": 23
+  },
+  "Six.PosteriorLaw": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 19
+  },
+  "Six.PosteriorTilt": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 19,
+    "unique": 25
+  },
+  "Six.ProductTransport": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 18
+  },
+  "Six.Quantile": {
+    "codegen": 0,
+    "raw": 26,
+    "shared": 0,
+    "theorems": 21,
+    "unique": 26
+  },
+  "Six.RealFlow": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 17,
+    "unique": 20
+  },
+  "Six.RealFlowActual": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 15
+  },
+  "Six.RealFlowAlign": {
+    "codegen": 0,
+    "raw": 39,
+    "shared": 1,
+    "theorems": 15,
+    "unique": 38
+  },
+  "Six.RealFlowAxes": {
+    "codegen": 0,
+    "raw": 31,
+    "shared": 0,
+    "theorems": 27,
+    "unique": 31
+  },
+  "Six.RealFlowBare": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 21
+  },
+  "Six.RealFlowBasic": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 16
+  },
+  "Six.RealFlowBlock": {
+    "codegen": 0,
+    "raw": 56,
+    "shared": 0,
+    "theorems": 22,
+    "unique": 56
+  },
+  "Six.RealFlowCapture": {
+    "codegen": 0,
+    "raw": 24,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 24
+  },
+  "Six.RealFlowCompare": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 1,
+    "theorems": 12,
+    "unique": 19
+  },
+  "Six.RealFlowCoupling": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 25
+  },
+  "Six.RealFlowDirect": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 10
+  },
+  "Six.RealFlowExperiment": {
+    "codegen": 0,
+    "raw": 37,
+    "shared": 0,
+    "theorems": 16,
+    "unique": 37
+  },
+  "Six.RealFlowGlue": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 12
+  },
+  "Six.RealFlowInput": {
+    "codegen": 0,
+    "raw": 34,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 34
+  },
+  "Six.RealFlowInsert": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 25
+  },
+  "Six.RealFlowJoint": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 22
+  },
+  "Six.RealFlowLift": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.RealFlowMarginal": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 7
+  },
+  "Six.RealFlowMixed": {
+    "codegen": 0,
+    "raw": 1,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 1
+  },
+  "Six.RealFlowMobile": {
+    "codegen": 0,
+    "raw": 34,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 34
+  },
+  "Six.RealFlowNormalize": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 6
+  },
+  "Six.RealFlowOrthogonal": {
+    "codegen": 0,
+    "raw": 53,
+    "shared": 0,
+    "theorems": 21,
+    "unique": 53
+  },
+  "Six.RealFlowPacked": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 10
+  },
+  "Six.RealFlowPacket": {
+    "codegen": 0,
+    "raw": 63,
+    "shared": 1,
+    "theorems": 6,
+    "unique": 62
+  },
+  "Six.RealFlowPath": {
+    "codegen": 0,
+    "raw": 24,
+    "shared": 1,
+    "theorems": 15,
+    "unique": 23
+  },
+  "Six.RealFlowPhysical": {
+    "codegen": 0,
+    "raw": 33,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 33
+  },
+  "Six.RealFlowPilot": {
+    "codegen": 0,
+    "raw": 32,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 32
+  },
+  "Six.RealFlowPlaced": {
+    "codegen": 0,
+    "raw": 75,
+    "shared": 1,
+    "theorems": 19,
+    "unique": 74
+  },
+  "Six.RealFlowPlacement": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 9
+  },
+  "Six.RealFlowPlan": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 13
+  },
+  "Six.RealFlowPower": {
+    "codegen": 0,
+    "raw": 38,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 38
+  },
+  "Six.RealFlowReading": {
+    "codegen": 0,
+    "raw": 59,
+    "shared": 0,
+    "theorems": 29,
+    "unique": 59
+  },
+  "Six.RealFlowReceiver": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 4
+  },
+  "Six.RealFlowRefresh": {
+    "codegen": 0,
+    "raw": 31,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 31
+  },
+  "Six.RealFlowRows": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 22
+  },
+  "Six.RealFlowSamples": {
+    "codegen": 0,
+    "raw": 49,
+    "shared": 0,
+    "theorems": 42,
+    "unique": 49
+  },
+  "Six.RealFlowScale": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 10
+  },
+  "Six.RealFlowSplit": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 20
+  },
+  "Six.RealFlowTransport": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 16
+  },
+  "Six.RealFlowTrial": {
+    "codegen": 0,
+    "raw": 67,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 67
+  },
+  "Six.RealStop": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 17
+  },
+  "Six.RealStopAnchor": {
+    "codegen": 0,
+    "raw": 34,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 34
+  },
+  "Six.RealStopAxes": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 25
+  },
+  "Six.RealStopBase": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 25
+  },
+  "Six.RealStopBaseStart": {
+    "codegen": 0,
+    "raw": 41,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 41
+  },
+  "Six.RealStopBound": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 15
+  },
+  "Six.RealStopBundled": {
+    "codegen": 0,
+    "raw": 26,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 26
+  },
+  "Six.RealStopConcrete": {
+    "codegen": 0,
+    "raw": 29,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 29
+  },
+  "Six.RealStopDraw": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 23
+  },
+  "Six.RealStopEnd": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 23
+  },
+  "Six.RealStopExperiment": {
+    "codegen": 0,
+    "raw": 39,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 39
+  },
+  "Six.RealStopFlow": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 1,
+    "theorems": 7,
+    "unique": 9
+  },
+  "Six.RealStopFrame": {
+    "codegen": 0,
+    "raw": 29,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 29
+  },
+  "Six.RealStopHold": {
+    "codegen": 0,
+    "raw": 41,
+    "shared": 1,
+    "theorems": 3,
+    "unique": 40
+  },
+  "Six.RealStopJoint": {
+    "codegen": 0,
+    "raw": 11,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 11
+  },
+  "Six.RealStopKept": {
+    "codegen": 0,
+    "raw": 11,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 11
+  },
+  "Six.RealStopMask": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 10
+  },
+  "Six.RealStopNormalize": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 12
+  },
+  "Six.RealStopObserved": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 3
+  },
+  "Six.RealStopPaid": {
+    "codegen": 0,
+    "raw": 31,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 31
+  },
+  "Six.RealStopPilot": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 22
+  },
+  "Six.RealStopPrice": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 10
+  },
+  "Six.RealStopReceiveStart": {
+    "codegen": 0,
+    "raw": 29,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 29
+  },
+  "Six.RealStopReceiver": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 13
+  },
+  "Six.RealStopReference": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.RealStopRows": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 16
+  },
+  "Six.RealStopScale": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 17
+  },
+  "Six.RealStopSlots": {
+    "codegen": 0,
+    "raw": 32,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 32
+  },
+  "Six.RealStopSmooth": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 4
+  },
+  "Six.RealStopSplit": {
+    "codegen": 0,
+    "raw": 1,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 1
+  },
+  "Six.RealStopStart": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 9
+  },
+  "Six.RealStopTransfer": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.RealStopVolume": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 10
+  },
+  "Six.ResidualAverage": {
+    "codegen": 0,
+    "raw": 59,
+    "shared": 0,
+    "theorems": 29,
+    "unique": 59
+  },
+  "Six.ResidualMarginal": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 7
+  },
+  "Six.ResidualPair": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 5
+  },
+  "Six.ResidualProject": {
+    "codegen": 0,
+    "raw": 43,
+    "shared": 0,
+    "theorems": 25,
+    "unique": 43
+  },
+  "Six.ResidualSplit": {
+    "codegen": 0,
+    "raw": 26,
+    "shared": 0,
+    "theorems": 23,
+    "unique": 26
+  },
+  "Six.RightEdge": {
+    "codegen": 0,
+    "raw": 51,
+    "shared": 4,
+    "theorems": 37,
+    "unique": 47
+  },
+  "Six.ScalarEdges": {
+    "codegen": 0,
+    "raw": 83,
+    "shared": 7,
+    "theorems": 76,
+    "unique": 76
+  },
+  "Six.ScaledEntropy": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 9
+  },
+  "Six.ScaledTangent": {
+    "codegen": 0,
+    "raw": 1,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 1
+  },
+  "Six.Schedule": {
+    "codegen": 0,
+    "raw": 81,
+    "shared": 0,
+    "theorems": 51,
+    "unique": 81
+  },
+  "Six.Separate": {
+    "codegen": 0,
+    "raw": 67,
+    "shared": 0,
+    "theorems": 36,
+    "unique": 67
+  },
+  "Six.SeparateAverage": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 17
+  },
+  "Six.SeparateBasic": {
+    "codegen": 0,
+    "raw": 34,
+    "shared": 2,
+    "theorems": 20,
+    "unique": 32
+  },
+  "Six.SeparateExtreme": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 8
+  },
+  "Six.SeparateGap": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 18,
+    "unique": 19
+  },
+  "Six.SeparateTangent": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 3
+  },
+  "Six.Shared": {
+    "codegen": 0,
+    "raw": 24,
+    "shared": 0,
+    "theorems": 19,
+    "unique": 24
+  },
+  "Six.Single": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 2,
+    "theorems": 16,
+    "unique": 21
+  },
+  "Six.Slope": {
+    "codegen": 0,
+    "raw": 95,
+    "shared": 0,
+    "theorems": 86,
+    "unique": 95
+  },
+  "Six.SplitInfo": {
+    "codegen": 0,
+    "raw": 74,
+    "shared": 4,
+    "theorems": 61,
+    "unique": 70
+  },
+  "Six.StartRates": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 21,
+    "unique": 21
+  },
+  "Six.Stein": {
+    "codegen": 0,
+    "raw": 32,
+    "shared": 0,
+    "theorems": 29,
+    "unique": 32
+  },
+  "Six.Sum": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 9
+  },
+  "Six.SyncClock": {
+    "codegen": 0,
+    "raw": 90,
+    "shared": 0,
+    "theorems": 67,
+    "unique": 90
+  },
+  "Six.SyncComplement": {
+    "codegen": 0,
+    "raw": 331,
+    "shared": 0,
+    "theorems": 164,
+    "unique": 331
+  },
+  "Six.SyncDecouple": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 19,
+    "unique": 22
+  },
+  "Six.SyncDerivative": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.SyncEndpoint": {
+    "codegen": 1,
+    "raw": 66,
+    "shared": 0,
+    "theorems": 38,
+    "unique": 65
+  },
+  "Six.SyncFast": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 5
+  },
+  "Six.SyncFlow": {
+    "codegen": 0,
+    "raw": 40,
+    "shared": 0,
+    "theorems": 27,
+    "unique": 40
+  },
+  "Six.SyncFullClock": {
+    "codegen": 0,
+    "raw": 64,
+    "shared": 0,
+    "theorems": 47,
+    "unique": 64
+  },
+  "Six.SyncGradient": {
+    "codegen": 0,
+    "raw": 64,
+    "shared": 0,
+    "theorems": 54,
+    "unique": 64
+  },
+  "Six.SyncHermite": {
+    "codegen": 0,
+    "raw": 39,
+    "shared": 0,
+    "theorems": 32,
+    "unique": 39
+  },
+  "Six.SyncHigh": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 12
+  },
+  "Six.SyncHot": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 18
+  },
+  "Six.SyncHotCoupling": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 16
+  },
+  "Six.SyncHotLaw": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 9
+  },
+  "Six.SyncHotPadding": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.SyncHotPartner": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 4
+  },
+  "Six.SyncHotReading": {
+    "codegen": 0,
+    "raw": 11,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 11
+  },
+  "Six.SyncHotReference": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 21
+  },
+  "Six.SyncHotReorder": {
+    "codegen": 0,
+    "raw": 30,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 30
+  },
+  "Six.SyncHotReorderCost": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.SyncHotReorderIndex": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 1,
+    "theorems": 8,
+    "unique": 11
+  },
+  "Six.SyncHotReorderTarget": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 15
+  },
+  "Six.SyncHotScore": {
+    "codegen": 0,
+    "raw": 26,
+    "shared": 4,
+    "theorems": 10,
+    "unique": 22
+  },
+  "Six.SyncIntegral": {
+    "codegen": 0,
+    "raw": 35,
+    "shared": 0,
+    "theorems": 32,
+    "unique": 35
+  },
+  "Six.SyncJoinAcceleration": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.SyncJoinActual": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 18,
+    "unique": 21
+  },
+  "Six.SyncJoinAdjoint": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 23,
+    "unique": 25
+  },
+  "Six.SyncJoinApprox": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 21
+  },
+  "Six.SyncJoinAssembly": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 2
+  },
+  "Six.SyncJoinAttenuation": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.SyncJoinAverage": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 18
+  },
+  "Six.SyncJoinAxes": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 17
+  },
+  "Six.SyncJoinBounds": {
+    "codegen": 0,
+    "raw": 78,
+    "shared": 0,
+    "theorems": 39,
+    "unique": 78
+  },
+  "Six.SyncJoinCharge": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 16
+  },
+  "Six.SyncJoinChoices": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 18
+  },
+  "Six.SyncJoinClocks": {
+    "codegen": 0,
+    "raw": 28,
+    "shared": 0,
+    "theorems": 20,
+    "unique": 28
+  },
+  "Six.SyncJoinConditional": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 6
+  },
+  "Six.SyncJoinConditioning": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 20,
+    "unique": 23
+  },
+  "Six.SyncJoinCosts": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 8
+  },
+  "Six.SyncJoinCov": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 13
+  },
+  "Six.SyncJoinCovariation": {
+    "codegen": 0,
+    "raw": 29,
+    "shared": 0,
+    "theorems": 21,
+    "unique": 29
+  },
+  "Six.SyncJoinCutoff": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 14
+  },
+  "Six.SyncJoinDecouple": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 10
+  },
+  "Six.SyncJoinDensity": {
+    "codegen": 0,
+    "raw": 49,
+    "shared": 0,
+    "theorems": 27,
+    "unique": 49
+  },
+  "Six.SyncJoinEntry": {
+    "codegen": 0,
+    "raw": 60,
+    "shared": 0,
+    "theorems": 35,
+    "unique": 60
+  },
+  "Six.SyncJoinErrors": {
+    "codegen": 0,
+    "raw": 34,
+    "shared": 0,
+    "theorems": 22,
+    "unique": 34
+  },
+  "Six.SyncJoinExit": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 9
+  },
+  "Six.SyncJoinExperiment": {
+    "codegen": 0,
+    "raw": 38,
+    "shared": 0,
+    "theorems": 17,
+    "unique": 38
+  },
+  "Six.SyncJoinFields": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 1,
+    "theorems": 15,
+    "unique": 20
+  },
+  "Six.SyncJoinFinal": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 10
+  },
+  "Six.SyncJoinFinite": {
+    "codegen": 0,
+    "raw": 30,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 30
+  },
+  "Six.SyncJoinGain": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.SyncJoinGeometry": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 15
+  },
+  "Six.SyncJoinHilbert": {
+    "codegen": 0,
+    "raw": 27,
+    "shared": 0,
+    "theorems": 20,
+    "unique": 27
+  },
+  "Six.SyncJoinInitial": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 7
+  },
+  "Six.SyncJoinInnovation": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 19
+  },
+  "Six.SyncJoinInstrument": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 20
+  },
+  "Six.SyncJoinInteraction": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 18
+  },
+  "Six.SyncJoinInvariance": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 22
+  },
+  "Six.SyncJoinJoint": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 25
+  },
+  "Six.SyncJoinKL": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 14
+  },
+  "Six.SyncJoinLift": {
+    "codegen": 0,
+    "raw": 28,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 28
+  },
+  "Six.SyncJoinLimits": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 20
+  },
+  "Six.SyncJoinLocal": {
+    "codegen": 0,
+    "raw": 58,
+    "shared": 0,
+    "theorems": 36,
+    "unique": 58
+  },
+  "Six.SyncJoinMarginal": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 10
+  },
+  "Six.SyncJoinMetrics": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 17,
+    "unique": 19
+  },
+  "Six.SyncJoinObserve": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 1,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.SyncJoinObserved": {
+    "codegen": 0,
+    "raw": 28,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 28
+  },
+  "Six.SyncJoinPair": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 18
+  },
+  "Six.SyncJoinPairing": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.SyncJoinParameters": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 16,
+    "unique": 22
+  },
+  "Six.SyncJoinPhysical": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 8
+  },
+  "Six.SyncJoinPilot": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 12
+  },
+  "Six.SyncJoinPoint": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 5
+  },
+  "Six.SyncJoinPosterior": {
+    "codegen": 0,
+    "raw": 47,
+    "shared": 1,
+    "theorems": 22,
+    "unique": 46
+  },
+  "Six.SyncJoinProfile": {
+    "codegen": 0,
+    "raw": 66,
+    "shared": 0,
+    "theorems": 29,
+    "unique": 66
+  },
+  "Six.SyncJoinPsi": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 16
+  },
+  "Six.SyncJoinQuantize": {
+    "codegen": 0,
+    "raw": 24,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 24
+  },
+  "Six.SyncJoinRate": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 8
+  },
+  "Six.SyncJoinReduced": {
+    "codegen": 0,
+    "raw": 27,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 27
+  },
+  "Six.SyncJoinRegression": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 16,
+    "unique": 22
+  },
+  "Six.SyncJoinRelax": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 5
+  },
+  "Six.SyncJoinResidual": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 1,
+    "theorems": 8,
+    "unique": 9
+  },
+  "Six.SyncJoinResponses": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 15
+  },
+  "Six.SyncJoinRotate": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 1,
+    "theorems": 17,
+    "unique": 21
+  },
+  "Six.SyncJoinRotation": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 22
+  },
+  "Six.SyncJoinScalar": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 9
+  },
+  "Six.SyncJoinScale": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 17
+  },
+  "Six.SyncJoinScore": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 21
+  },
+  "Six.SyncJoinSigned": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 10
+  },
+  "Six.SyncJoinSlow": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 12
+  },
+  "Six.SyncJoinTags": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.SyncJoinTerminal": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 13
+  },
+  "Six.SyncJoinTest": {
+    "codegen": 0,
+    "raw": 31,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 31
+  },
+  "Six.SyncJoinTransfer": {
+    "codegen": 0,
+    "raw": 39,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 39
+  },
+  "Six.SyncJoinTransform": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 17
+  },
+  "Six.SyncJoinUniform": {
+    "codegen": 0,
+    "raw": 70,
+    "shared": 0,
+    "theorems": 41,
+    "unique": 70
+  },
+  "Six.SyncJoinWindow": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 8
+  },
+  "Six.SyncJoinWindows": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 6
+  },
+  "Six.SyncJoinYoung": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 10
+  },
+  "Six.SyncLabel": {
+    "codegen": 0,
+    "raw": 41,
+    "shared": 0,
+    "theorems": 33,
+    "unique": 41
+  },
+  "Six.SyncLabelBase": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 15
+  },
+  "Six.SyncLabelCost": {
+    "codegen": 0,
+    "raw": 11,
+    "shared": 2,
+    "theorems": 8,
+    "unique": 9
+  },
+  "Six.SyncLabelCov": {
+    "codegen": 0,
+    "raw": 32,
+    "shared": 0,
+    "theorems": 31,
+    "unique": 32
+  },
+  "Six.SyncLimits": {
+    "codegen": 0,
+    "raw": 33,
+    "shared": 0,
+    "theorems": 30,
+    "unique": 33
+  },
+  "Six.SyncLow": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.SyncPath": {
+    "codegen": 0,
+    "raw": 49,
+    "shared": 0,
+    "theorems": 44,
+    "unique": 49
+  },
+  "Six.SyncPosterior": {
+    "codegen": 0,
+    "raw": 69,
+    "shared": 0,
+    "theorems": 61,
+    "unique": 69
+  },
+  "Six.SyncProbe": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 19
+  },
+  "Six.SyncProbeAxes": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 1,
+    "theorems": 10,
+    "unique": 24
+  },
+  "Six.SyncProbeFinite": {
+    "codegen": 0,
+    "raw": 11,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 11
+  },
+  "Six.SyncProbeHigh": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 16,
+    "unique": 19
+  },
+  "Six.SyncProbeJoin": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 18
+  },
+  "Six.SyncProbeMeasurable": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 2,
+    "theorems": 11,
+    "unique": 17
+  },
+  "Six.SyncProbeObserved": {
+    "codegen": 0,
+    "raw": 34,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 34
+  },
+  "Six.SyncProbePosterior": {
+    "codegen": 0,
+    "raw": 36,
+    "shared": 0,
+    "theorems": 30,
+    "unique": 36
+  },
+  "Six.SyncProbePredict": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 14
+  },
+  "Six.SyncProbeRows": {
+    "codegen": 0,
+    "raw": 31,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 31
+  },
+  "Six.SyncProbeScale": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 13
+  },
+  "Six.SyncProbeTilt": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 13
+  },
+  "Six.SyncProject": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 8
+  },
+  "Six.SyncProjectAlgebra": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 10
+  },
+  "Six.SyncProjectBase": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 14
+  },
+  "Six.SyncProjectLift": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 19
+  },
+  "Six.SyncProjectNoise": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 18
+  },
+  "Six.SyncProjectReduction": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 1,
+    "theorems": 10,
+    "unique": 12
+  },
+  "Six.SyncProjectRegression": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 10
+  },
+  "Six.SyncProjectTest": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 13
+  },
+  "Six.SyncRows": {
+    "codegen": 0,
+    "raw": 27,
+    "shared": 0,
+    "theorems": 21,
+    "unique": 27
+  },
+  "Six.SyncScale": {
+    "codegen": 0,
+    "raw": 61,
+    "shared": 0,
+    "theorems": 56,
+    "unique": 61
+  },
+  "Six.SyncSeparation": {
+    "codegen": 0,
+    "raw": 30,
+    "shared": 0,
+    "theorems": 27,
+    "unique": 30
+  },
+  "Six.SyncSquare": {
+    "codegen": 0,
+    "raw": 33,
+    "shared": 0,
+    "theorems": 23,
+    "unique": 33
+  },
+  "Six.SyncWeighted": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 19,
+    "unique": 23
+  },
+  "Six.SyncWeightedRow": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.Talagrand": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 5
+  },
+  "Six.TalagrandJacobian": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 12
+  },
+  "Six.TensorTransport": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.TerminalAverage": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 1,
+    "theorems": 9,
+    "unique": 9
+  },
+  "Six.TerminalAxes": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 21
+  },
+  "Six.TerminalDrop": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 15
+  },
+  "Six.TerminalHot": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 20
+  },
+  "Six.TerminalInformation": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 6
+  },
+  "Six.TerminalLow": {
+    "codegen": 0,
+    "raw": 31,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 31
+  },
+  "Six.TerminalPaths": {
+    "codegen": 0,
+    "raw": 58,
+    "shared": 0,
+    "theorems": 22,
+    "unique": 58
+  },
+  "Six.TerminalPilot": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 20
+  },
+  "Six.TerminalPrior": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 18,
+    "unique": 25
+  },
+  "Six.TerminalRefine": {
+    "codegen": 0,
+    "raw": 29,
+    "shared": 0,
+    "theorems": 21,
+    "unique": 29
+  },
+  "Six.TerminalRows": {
+    "codegen": 0,
+    "raw": 31,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 31
+  },
+  "Six.TerminalScore": {
+    "codegen": 0,
+    "raw": 29,
+    "shared": 0,
+    "theorems": 24,
+    "unique": 29
+  },
+  "Six.TerminalSegment": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 3
+  },
+  "Six.Tie": {
+    "codegen": 0,
+    "raw": 36,
+    "shared": 4,
+    "theorems": 23,
+    "unique": 32
+  },
+  "Six.TransportPartner": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "Six.VectorTransport": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 16,
+    "unique": 18
+  },
+  "Six.WeakBudget": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 22
+  },
+  "Six.WeakFrame": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 22
+  },
+  "Six.WeakJoint": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 15
+  },
+  "Six.WeakMinimum": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 4
+  },
+  "Six.WeakNoise": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 5
+  },
+  "Six.WeakOutput": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 4
+  },
+  "Six.WeakPartnerReal": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 16
+  },
+  "Six.WeakPartnerRealCost": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "Six.WeakPartnerRealHeat": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 9
+  },
+  "Six.WeakPartnerRealIndex": {
+    "codegen": 0,
+    "raw": 32,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 32
+  },
+  "Six.WeakPartnerRealSignal": {
+    "codegen": 0,
+    "raw": 43,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 43
+  },
+  "Six.WeakPaths": {
+    "codegen": 0,
+    "raw": 45,
+    "shared": 0,
+    "theorems": 17,
+    "unique": 45
+  },
+  "Six.WeakPosterior": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 9
+  },
+  "Six.WeakSquare": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 15
+  },
+  "Six.WeakSync": {
+    "codegen": 0,
+    "raw": 51,
+    "shared": 0,
+    "theorems": 46,
+    "unique": 51
+  },
+  "Six.WeakTransport": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 13
+  },
+  "Six.WeakTrials": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 20
+  },
+  "TIN": {
+    "codegen": 0,
+    "raw": 0,
+    "shared": 0,
+    "theorems": 0,
+    "unique": 0
+  },
+  "TIN.ActualScores": {
+    "codegen": 0,
+    "raw": 37,
+    "shared": 0,
+    "theorems": 29,
+    "unique": 37
+  },
+  "TIN.AdditiveMI": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 13
+  },
+  "TIN.AppendixC": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 5
+  },
+  "TIN.AsymmetricSlack": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 19,
+    "unique": 23
+  },
+  "TIN.Asymptotic": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 16,
+    "unique": 22
+  },
+  "TIN.BalanceMargins": {
+    "codegen": 0,
+    "raw": 27,
+    "shared": 0,
+    "theorems": 23,
+    "unique": 27
+  },
+  "TIN.Balanced": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 21,
+    "unique": 23
+  },
+  "TIN.BlockBooks": {
+    "codegen": 0,
+    "raw": 44,
+    "shared": 0,
+    "theorems": 32,
+    "unique": 44
+  },
+  "TIN.BlockBudget": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 12
+  },
+  "TIN.BlockCoding": {
+    "codegen": 0,
+    "raw": 30,
+    "shared": 0,
+    "theorems": 27,
+    "unique": 30
+  },
+  "TIN.BlockFlatten": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 20,
+    "unique": 22
+  },
+  "TIN.BlockInfo": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 18,
+    "unique": 20
+  },
+  "TIN.BlockLLN": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "TIN.BlockMean": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 9
+  },
+  "TIN.BlockScore": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 15
+  },
+  "TIN.Boxes": {
+    "codegen": 0,
+    "raw": 37,
+    "shared": 0,
+    "theorems": 16,
+    "unique": 37
+  },
+  "TIN.BridgeDecoder": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 8
+  },
+  "TIN.BridgeSupport": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 6
+  },
+  "TIN.Capacity": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 10
+  },
+  "TIN.CapacityTail": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 20
+  },
+  "TIN.CertifiedTails": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 10
+  },
+  "TIN.ChannelLaw": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 13
+  },
+  "TIN.Chord": {
+    "codegen": 0,
+    "raw": 51,
+    "shared": 0,
+    "theorems": 31,
+    "unique": 51
+  },
+  "TIN.CodeAchieve": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 9
+  },
+  "TIN.CodeBooks": {
+    "codegen": 0,
+    "raw": 34,
+    "shared": 0,
+    "theorems": 27,
+    "unique": 34
+  },
+  "TIN.CodeBudget": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 12
+  },
+  "TIN.CodeConcat": {
+    "codegen": 0,
+    "raw": 46,
+    "shared": 2,
+    "theorems": 39,
+    "unique": 44
+  },
+  "TIN.CodeMiss": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 10
+  },
+  "TIN.CodeScore": {
+    "codegen": 0,
+    "raw": 11,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 11
+  },
+  "TIN.CodeShare": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 18
+  },
+  "TIN.Coercive": {
+    "codegen": 0,
+    "raw": 35,
+    "shared": 0,
+    "theorems": 26,
+    "unique": 35
+  },
+  "TIN.CompactDensity": {
+    "codegen": 0,
+    "raw": 1,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 1
+  },
+  "TIN.Comparison": {
+    "codegen": 0,
+    "raw": 53,
+    "shared": 0,
+    "theorems": 22,
+    "unique": 53
+  },
+  "TIN.Competitor": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 9
+  },
+  "TIN.Contraction": {
+    "codegen": 0,
+    "raw": 41,
+    "shared": 0,
+    "theorems": 21,
+    "unique": 41
+  },
+  "TIN.Controls": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 15
+  },
+  "TIN.Converse": {
+    "codegen": 0,
+    "raw": 44,
+    "shared": 0,
+    "theorems": 38,
+    "unique": 44
+  },
+  "TIN.Coordinates": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 18
+  },
+  "TIN.Corner": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 23
+  },
+  "TIN.Cost": {
+    "codegen": 0,
+    "raw": 62,
+    "shared": 0,
+    "theorems": 38,
+    "unique": 62
+  },
+  "TIN.CostBase": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 14
+  },
+  "TIN.CostFirst": {
+    "codegen": 0,
+    "raw": 27,
+    "shared": 0,
+    "theorems": 23,
+    "unique": 27
+  },
+  "TIN.CostLocal": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 10
+  },
+  "TIN.CostM": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 5
+  },
+  "TIN.CostMono": {
+    "codegen": 0,
+    "raw": 24,
+    "shared": 0,
+    "theorems": 21,
+    "unique": 24
+  },
+  "TIN.CostScale": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 10
+  },
+  "TIN.CostSecond": {
+    "codegen": 0,
+    "raw": 28,
+    "shared": 0,
+    "theorems": 21,
+    "unique": 28
+  },
+  "TIN.CostUniform": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "TIN.CostZ": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 7
+  },
+  "TIN.Covariance": {
+    "codegen": 0,
+    "raw": 29,
+    "shared": 0,
+    "theorems": 28,
+    "unique": 29
+  },
+  "TIN.Crossover": {
+    "codegen": 0,
+    "raw": 47,
+    "shared": 0,
+    "theorems": 41,
+    "unique": 47
+  },
+  "TIN.DecoderDPI": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 18,
+    "unique": 18
+  },
+  "TIN.DeficitIdentity": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 12
+  },
+  "TIN.Deficits": {
+    "codegen": 0,
+    "raw": 118,
+    "shared": 0,
+    "theorems": 48,
+    "unique": 118
+  },
+  "TIN.DeterministicKL": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 13
+  },
+  "TIN.DiagonalSufficiency": {
+    "codegen": 0,
+    "raw": 45,
+    "shared": 0,
+    "theorems": 39,
+    "unique": 45
+  },
+  "TIN.DimensionWeights": {
+    "codegen": 0,
+    "raw": 24,
+    "shared": 0,
+    "theorems": 20,
+    "unique": 24
+  },
+  "TIN.Dual": {
+    "codegen": 0,
+    "raw": 50,
+    "shared": 0,
+    "theorems": 42,
+    "unique": 50
+  },
+  "TIN.Edges": {
+    "codegen": 0,
+    "raw": 44,
+    "shared": 0,
+    "theorems": 32,
+    "unique": 44
+  },
+  "TIN.Encoding": {
+    "codegen": 0,
+    "raw": 100,
+    "shared": 0,
+    "theorems": 33,
+    "unique": 100
+  },
+  "TIN.Endpoint": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 12
+  },
+  "TIN.EntropyKL": {
+    "codegen": 0,
+    "raw": 89,
+    "shared": 0,
+    "theorems": 69,
+    "unique": 89
+  },
+  "TIN.Envelope": {
+    "codegen": 0,
+    "raw": 42,
+    "shared": 0,
+    "theorems": 22,
+    "unique": 42
+  },
+  "TIN.EnvelopeCost": {
+    "codegen": 0,
+    "raw": 37,
+    "shared": 0,
+    "theorems": 26,
+    "unique": 37
+  },
+  "TIN.EnvelopeReceiver": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 14
+  },
+  "TIN.Examples": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 20,
+    "unique": 25
+  },
+  "TIN.Exclusion": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 7
+  },
+  "TIN.Expurgate": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 7
+  },
+  "TIN.Fano": {
+    "codegen": 0,
+    "raw": 47,
+    "shared": 0,
+    "theorems": 28,
+    "unique": 47
+  },
+  "TIN.Fibres": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 5
+  },
+  "TIN.FiniteCost": {
+    "codegen": 0,
+    "raw": 55,
+    "shared": 0,
+    "theorems": 48,
+    "unique": 55
+  },
+  "TIN.FiniteEnvelope": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 5
+  },
+  "TIN.FiniteInput": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 7
+  },
+  "TIN.FiniteKernel": {
+    "codegen": 0,
+    "raw": 27,
+    "shared": 0,
+    "theorems": 22,
+    "unique": 27
+  },
+  "TIN.FinitePadding": {
+    "codegen": 0,
+    "raw": 24,
+    "shared": 0,
+    "theorems": 21,
+    "unique": 24
+  },
+  "TIN.FiniteReceiver": {
+    "codegen": 0,
+    "raw": 30,
+    "shared": 0,
+    "theorems": 25,
+    "unique": 30
+  },
+  "TIN.FirstTransition": {
+    "codegen": 0,
+    "raw": 24,
+    "shared": 0,
+    "theorems": 19,
+    "unique": 24
+  },
+  "TIN.FixedPower": {
+    "codegen": 0,
+    "raw": 40,
+    "shared": 0,
+    "theorems": 32,
+    "unique": 40
+  },
+  "TIN.FullQuantize": {
+    "codegen": 0,
+    "raw": 31,
+    "shared": 0,
+    "theorems": 18,
+    "unique": 31
+  },
+  "TIN.Gaussian": {
+    "codegen": 0,
+    "raw": 75,
+    "shared": 0,
+    "theorems": 63,
+    "unique": 75
+  },
+  "TIN.GaussianBenchmark": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 18
+  },
+  "TIN.GaussianDet": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 4,
+    "theorems": 17,
+    "unique": 19
+  },
+  "TIN.GaussianTest": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 12
+  },
+  "TIN.GeneralCurve": {
+    "codegen": 0,
+    "raw": 26,
+    "shared": 0,
+    "theorems": 23,
+    "unique": 26
+  },
+  "TIN.GeneralMixture": {
+    "codegen": 0,
+    "raw": 46,
+    "shared": 0,
+    "theorems": 25,
+    "unique": 46
+  },
+  "TIN.GeneralPath": {
+    "codegen": 0,
+    "raw": 20,
+    "shared": 0,
+    "theorems": 17,
+    "unique": 20
+  },
+  "TIN.Generator": {
+    "codegen": 0,
+    "raw": 35,
+    "shared": 0,
+    "theorems": 31,
+    "unique": 35
+  },
+  "TIN.Gram": {
+    "codegen": 0,
+    "raw": 39,
+    "shared": 0,
+    "theorems": 33,
+    "unique": 39
+  },
+  "TIN.GridCoverage": {
+    "codegen": 4,
+    "raw": 108,
+    "shared": 0,
+    "theorems": 70,
+    "unique": 104
+  },
+  "TIN.Heat": {
+    "codegen": 0,
+    "raw": 24,
+    "shared": 0,
+    "theorems": 16,
+    "unique": 24
+  },
+  "TIN.HeatAnalytic": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 5
+  },
+  "TIN.HeatBoundary": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 16,
+    "unique": 17
+  },
+  "TIN.HeatBounds": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 18,
+    "unique": 18
+  },
+  "TIN.HeatEstimates": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 13
+  },
+  "TIN.HeatFlow": {
+    "codegen": 0,
+    "raw": 139,
+    "shared": 0,
+    "theorems": 82,
+    "unique": 139
+  },
+  "TIN.HeatFlux": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 16,
+    "unique": 16
+  },
+  "TIN.HeatLimit": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 16
+  },
+  "TIN.HeatPrediction": {
+    "codegen": 0,
+    "raw": 38,
+    "shared": 0,
+    "theorems": 32,
+    "unique": 38
+  },
+  "TIN.Hessian": {
+    "codegen": 0,
+    "raw": 30,
+    "shared": 1,
+    "theorems": 25,
+    "unique": 29
+  },
+  "TIN.InteriorCurve": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 12
+  },
+  "TIN.Interpolation": {
+    "codegen": 0,
+    "raw": 48,
+    "shared": 0,
+    "theorems": 34,
+    "unique": 48
+  },
+  "TIN.KernelCapacity": {
+    "codegen": 0,
+    "raw": 31,
+    "shared": 0,
+    "theorems": 23,
+    "unique": 31
+  },
+  "TIN.KernelDPI": {
+    "codegen": 0,
+    "raw": 28,
+    "shared": 0,
+    "theorems": 24,
+    "unique": 28
+  },
+  "TIN.KernelEndpoint": {
+    "codegen": 0,
+    "raw": 27,
+    "shared": 0,
+    "theorems": 21,
+    "unique": 27
+  },
+  "TIN.KernelLP": {
+    "codegen": 3,
+    "raw": 90,
+    "shared": 1,
+    "theorems": 50,
+    "unique": 86
+  },
+  "TIN.KnotData": {
+    "codegen": 0,
+    "raw": 108,
+    "shared": 0,
+    "theorems": 18,
+    "unique": 108
+  },
+  "TIN.Knots": {
+    "codegen": 0,
+    "raw": 54,
+    "shared": 0,
+    "theorems": 31,
+    "unique": 54
+  },
+  "TIN.LemmaOne": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 21,
+    "unique": 25
+  },
+  "TIN.LocalData": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 22,
+    "unique": 23
+  },
+  "TIN.LocalReceiver": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 5
+  },
+  "TIN.LogCoordinates": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 20,
+    "unique": 22
+  },
+  "TIN.LogRoot": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 22,
+    "unique": 23
+  },
+  "TIN.Logarithmic": {
+    "codegen": 0,
+    "raw": 37,
+    "shared": 0,
+    "theorems": 30,
+    "unique": 37
+  },
+  "TIN.LowerSC": {
+    "codegen": 0,
+    "raw": 28,
+    "shared": 0,
+    "theorems": 23,
+    "unique": 28
+  },
+  "TIN.MainResults": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 6
+  },
+  "TIN.Martingale": {
+    "codegen": 0,
+    "raw": 42,
+    "shared": 0,
+    "theorems": 36,
+    "unique": 42
+  },
+  "TIN.MatrixBoxes": {
+    "codegen": 0,
+    "raw": 27,
+    "shared": 0,
+    "theorems": 27,
+    "unique": 27
+  },
+  "TIN.MatrixContinuity": {
+    "codegen": 0,
+    "raw": 26,
+    "shared": 0,
+    "theorems": 25,
+    "unique": 26
+  },
+  "TIN.MatrixCurve": {
+    "codegen": 0,
+    "raw": 30,
+    "shared": 0,
+    "theorems": 26,
+    "unique": 30
+  },
+  "TIN.MatrixDiagonal": {
+    "codegen": 0,
+    "raw": 45,
+    "shared": 0,
+    "theorems": 38,
+    "unique": 45
+  },
+  "TIN.MatrixKL": {
+    "codegen": 0,
+    "raw": 52,
+    "shared": 0,
+    "theorems": 45,
+    "unique": 52
+  },
+  "TIN.MatrixMI": {
+    "codegen": 0,
+    "raw": 100,
+    "shared": 0,
+    "theorems": 82,
+    "unique": 100
+  },
+  "TIN.MatrixMono": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 6
+  },
+  "TIN.MatrixProductLaw": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "TIN.MatrixTerminal": {
+    "codegen": 0,
+    "raw": 29,
+    "shared": 0,
+    "theorems": 23,
+    "unique": 29
+  },
+  "TIN.MeasureTails": {
+    "codegen": 0,
+    "raw": 30,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 30
+  },
+  "TIN.MessageCount": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 8
+  },
+  "TIN.Mixture": {
+    "codegen": 0,
+    "raw": 24,
+    "shared": 0,
+    "theorems": 19,
+    "unique": 24
+  },
+  "TIN.Model": {
+    "codegen": 0,
+    "raw": 39,
+    "shared": 0,
+    "theorems": 18,
+    "unique": 39
+  },
+  "TIN.Mollify": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 19,
+    "unique": 21
+  },
+  "TIN.Necessity": {
+    "codegen": 0,
+    "raw": 51,
+    "shared": 0,
+    "theorems": 41,
+    "unique": 51
+  },
+  "TIN.NormMoments": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 15
+  },
+  "TIN.Observation": {
+    "codegen": 0,
+    "raw": 116,
+    "shared": 0,
+    "theorems": 95,
+    "unique": 116
+  },
+  "TIN.OneEdge": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 15
+  },
+  "TIN.Opening": {
+    "codegen": 0,
+    "raw": 16,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 16
+  },
+  "TIN.Operational": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 14
+  },
+  "TIN.Padding": {
+    "codegen": 0,
+    "raw": 36,
+    "shared": 0,
+    "theorems": 28,
+    "unique": 36
+  },
+  "TIN.PartitionKL": {
+    "codegen": 0,
+    "raw": 37,
+    "shared": 0,
+    "theorems": 33,
+    "unique": 37
+  },
+  "TIN.PathCheck": {
+    "codegen": 2,
+    "raw": 140,
+    "shared": 0,
+    "theorems": 87,
+    "unique": 138
+  },
+  "TIN.PathData": {
+    "codegen": 0,
+    "raw": 90,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 90
+  },
+  "TIN.PathIntegral": {
+    "codegen": 0,
+    "raw": 125,
+    "shared": 0,
+    "theorems": 60,
+    "unique": 125
+  },
+  "TIN.PathLP": {
+    "codegen": 0,
+    "raw": 53,
+    "shared": 0,
+    "theorems": 42,
+    "unique": 53
+  },
+  "TIN.PhysicalCode": {
+    "codegen": 0,
+    "raw": 56,
+    "shared": 2,
+    "theorems": 37,
+    "unique": 54
+  },
+  "TIN.PhysicalDiagonal": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 10
+  },
+  "TIN.PhysicalTwo": {
+    "codegen": 0,
+    "raw": 29,
+    "shared": 1,
+    "theorems": 26,
+    "unique": 28
+  },
+  "TIN.Pinsker": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 7
+  },
+  "TIN.Posterior": {
+    "codegen": 0,
+    "raw": 52,
+    "shared": 0,
+    "theorems": 41,
+    "unique": 52
+  },
+  "TIN.ProbeBounds": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 3
+  },
+  "TIN.Profiles": {
+    "codegen": 0,
+    "raw": 95,
+    "shared": 0,
+    "theorems": 67,
+    "unique": 95
+  },
+  "TIN.Projection": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 15
+  },
+  "TIN.ProjectionConsequences": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 14
+  },
+  "TIN.PsiEndpoint": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 3
+  },
+  "TIN.PurePairs": {
+    "codegen": 0,
+    "raw": 45,
+    "shared": 0,
+    "theorems": 19,
+    "unique": 45
+  },
+  "TIN.Quantize": {
+    "codegen": 0,
+    "raw": 34,
+    "shared": 0,
+    "theorems": 29,
+    "unique": 34
+  },
+  "TIN.RampData": {
+    "codegen": 0,
+    "raw": 27,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 27
+  },
+  "TIN.RampEntries": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 6
+  },
+  "TIN.RampLibrary": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 13
+  },
+  "TIN.RampPath": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 17,
+    "unique": 21
+  },
+  "TIN.RampPure": {
+    "codegen": 0,
+    "raw": 33,
+    "shared": 0,
+    "theorems": 26,
+    "unique": 33
+  },
+  "TIN.RampSegment": {
+    "codegen": 0,
+    "raw": 23,
+    "shared": 0,
+    "theorems": 22,
+    "unique": 23
+  },
+  "TIN.RampSort": {
+    "codegen": 4,
+    "raw": 50,
+    "shared": 1,
+    "theorems": 25,
+    "unique": 45
+  },
+  "TIN.RampSweep": {
+    "codegen": 1,
+    "raw": 56,
+    "shared": 2,
+    "theorems": 25,
+    "unique": 53
+  },
+  "TIN.RampTables": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 13
+  },
+  "TIN.RandomCode": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 2,
+    "theorems": 11,
+    "unique": 13
+  },
+  "TIN.RankOne": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 1,
+    "theorems": 9,
+    "unique": 9
+  },
+  "TIN.RateBound": {
+    "codegen": 0,
+    "raw": 43,
+    "shared": 6,
+    "theorems": 29,
+    "unique": 37
+  },
+  "TIN.RatePair": {
+    "codegen": 0,
+    "raw": 3,
+    "shared": 0,
+    "theorems": 3,
+    "unique": 3
+  },
+  "TIN.RatioStrict": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 7
+  },
+  "TIN.RealKnots": {
+    "codegen": 0,
+    "raw": 25,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 25
+  },
+  "TIN.Rectangles": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 12
+  },
+  "TIN.Refinement": {
+    "codegen": 0,
+    "raw": 46,
+    "shared": 0,
+    "theorems": 39,
+    "unique": 46
+  },
+  "TIN.Regions": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 18
+  },
+  "TIN.Rescale": {
+    "codegen": 0,
+    "raw": 40,
+    "shared": 0,
+    "theorems": 31,
+    "unique": 40
+  },
+  "TIN.ResidualGram": {
+    "codegen": 0,
+    "raw": 11,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 11
+  },
+  "TIN.RestrictDecoder": {
+    "codegen": 0,
+    "raw": 1,
+    "shared": 0,
+    "theorems": 1,
+    "unique": 1
+  },
+  "TIN.Reveal": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 17,
+    "unique": 17
+  },
+  "TIN.ScalarMMSE": {
+    "codegen": 0,
+    "raw": 91,
+    "shared": 0,
+    "theorems": 80,
+    "unique": 91
+  },
+  "TIN.ScalarNormalize": {
+    "codegen": 0,
+    "raw": 26,
+    "shared": 0,
+    "theorems": 23,
+    "unique": 26
+  },
+  "TIN.Scaling": {
+    "codegen": 0,
+    "raw": 137,
+    "shared": 0,
+    "theorems": 58,
+    "unique": 137
+  },
+  "TIN.Score": {
+    "codegen": 0,
+    "raw": 85,
+    "shared": 0,
+    "theorems": 60,
+    "unique": 85
+  },
+  "TIN.ScoreAlgebra": {
+    "codegen": 0,
+    "raw": 8,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 8
+  },
+  "TIN.ScoreEnergy": {
+    "codegen": 0,
+    "raw": 15,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 15
+  },
+  "TIN.ScoreReceiver": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 6
+  },
+  "TIN.ScoreStationary": {
+    "codegen": 0,
+    "raw": 33,
+    "shared": 0,
+    "theorems": 25,
+    "unique": 33
+  },
+  "TIN.Separation": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 13
+  },
+  "TIN.Sharp": {
+    "codegen": 0,
+    "raw": 76,
+    "shared": 0,
+    "theorems": 65,
+    "unique": 76
+  },
+  "TIN.SharpBracket": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 10
+  },
+  "TIN.SingleRow": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  },
+  "TIN.Smooth": {
+    "codegen": 0,
+    "raw": 10,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 10
+  },
+  "TIN.SmoothContinuity": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 12
+  },
+  "TIN.Smoothing": {
+    "codegen": 0,
+    "raw": 24,
+    "shared": 0,
+    "theorems": 22,
+    "unique": 24
+  },
+  "TIN.Spectrum": {
+    "codegen": 0,
+    "raw": 35,
+    "shared": 0,
+    "theorems": 27,
+    "unique": 35
+  },
+  "TIN.StabilitySequence": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 5
+  },
+  "TIN.Stationary": {
+    "codegen": 0,
+    "raw": 37,
+    "shared": 0,
+    "theorems": 30,
+    "unique": 37
+  },
+  "TIN.Stein": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 7
+  },
+  "TIN.StrictIntegral": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 5
+  },
+  "TIN.Subcode": {
+    "codegen": 0,
+    "raw": 26,
+    "shared": 0,
+    "theorems": 22,
+    "unique": 26
+  },
+  "TIN.Suffix": {
+    "codegen": 1,
+    "raw": 32,
+    "shared": 0,
+    "theorems": 15,
+    "unique": 31
+  },
+  "TIN.Support": {
+    "codegen": 0,
+    "raw": 32,
+    "shared": 0,
+    "theorems": 25,
+    "unique": 32
+  },
+  "TIN.Symmetric": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 0,
+    "theorems": 17,
+    "unique": 22
+  },
+  "TIN.SymmetricRows": {
+    "codegen": 0,
+    "raw": 2,
+    "shared": 0,
+    "theorems": 2,
+    "unique": 2
+  },
+  "TIN.TableGaussian": {
+    "codegen": 0,
+    "raw": 36,
+    "shared": 0,
+    "theorems": 30,
+    "unique": 36
+  },
+  "TIN.TableLog": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 13
+  },
+  "TIN.TableLogarithmic": {
+    "codegen": 0,
+    "raw": 29,
+    "shared": 0,
+    "theorems": 23,
+    "unique": 29
+  },
+  "TIN.TableOld": {
+    "codegen": 0,
+    "raw": 31,
+    "shared": 0,
+    "theorems": 23,
+    "unique": 31
+  },
+  "TIN.TableWitness": {
+    "codegen": 0,
+    "raw": 22,
+    "shared": 3,
+    "theorems": 18,
+    "unique": 19
+  },
+  "TIN.Tails": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 8,
+    "unique": 9
+  },
+  "TIN.Tangent": {
+    "codegen": 0,
+    "raw": 27,
+    "shared": 0,
+    "theorems": 25,
+    "unique": 27
+  },
+  "TIN.TestDensity": {
+    "codegen": 0,
+    "raw": 19,
+    "shared": 0,
+    "theorems": 19,
+    "unique": 19
+  },
+  "TIN.Theorems": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 9,
+    "unique": 9
+  },
+  "TIN.Threshold": {
+    "codegen": 0,
+    "raw": 28,
+    "shared": 0,
+    "theorems": 26,
+    "unique": 28
+  },
+  "TIN.ThresholdDecoder": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 0,
+    "theorems": 14,
+    "unique": 18
+  },
+  "TIN.ThresholdInterval": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 13
+  },
+  "TIN.ThresholdShift": {
+    "codegen": 0,
+    "raw": 27,
+    "shared": 1,
+    "theorems": 22,
+    "unique": 26
+  },
+  "TIN.TimeDivision": {
+    "codegen": 0,
+    "raw": 27,
+    "shared": 0,
+    "theorems": 18,
+    "unique": 27
+  },
+  "TIN.Transition": {
+    "codegen": 0,
+    "raw": 34,
+    "shared": 1,
+    "theorems": 27,
+    "unique": 33
+  },
+  "TIN.TransitionAxes": {
+    "codegen": 0,
+    "raw": 34,
+    "shared": 0,
+    "theorems": 27,
+    "unique": 34
+  },
+  "TIN.TwoCompact": {
+    "codegen": 0,
+    "raw": 14,
+    "shared": 1,
+    "theorems": 6,
+    "unique": 13
+  },
+  "TIN.TwoComparison": {
+    "codegen": 0,
+    "raw": 38,
+    "shared": 2,
+    "theorems": 24,
+    "unique": 36
+  },
+  "TIN.TwoDown": {
+    "codegen": 0,
+    "raw": 21,
+    "shared": 0,
+    "theorems": 21,
+    "unique": 21
+  },
+  "TIN.TwoGainCompact": {
+    "codegen": 0,
+    "raw": 18,
+    "shared": 1,
+    "theorems": 8,
+    "unique": 17
+  },
+  "TIN.TwoGap": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 13
+  },
+  "TIN.TwoLevels": {
+    "codegen": 0,
+    "raw": 36,
+    "shared": 0,
+    "theorems": 26,
+    "unique": 36
+  },
+  "TIN.TwoOpen": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 6,
+    "unique": 6
+  },
+  "TIN.TwoOutput": {
+    "codegen": 0,
+    "raw": 6,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 6
+  },
+  "TIN.TwoTails": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 13
+  },
+  "TIN.Unbalanced": {
+    "codegen": 0,
+    "raw": 12,
+    "shared": 0,
+    "theorems": 12,
+    "unique": 12
+  },
+  "TIN.UniformFirst": {
+    "codegen": 0,
+    "raw": 31,
+    "shared": 0,
+    "theorems": 27,
+    "unique": 31
+  },
+  "TIN.UniformSecond": {
+    "codegen": 0,
+    "raw": 31,
+    "shared": 0,
+    "theorems": 26,
+    "unique": 31
+  },
+  "TIN.Users": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 5
+  },
+  "TIN.VarianceKL": {
+    "codegen": 0,
+    "raw": 11,
+    "shared": 0,
+    "theorems": 10,
+    "unique": 11
+  },
+  "TIN.Variational": {
+    "codegen": 0,
+    "raw": 48,
+    "shared": 0,
+    "theorems": 27,
+    "unique": 48
+  },
+  "TIN.WeakConstant": {
+    "codegen": 0,
+    "raw": 5,
+    "shared": 0,
+    "theorems": 5,
+    "unique": 5
+  },
+  "TIN.WeakLaplacian": {
+    "codegen": 0,
+    "raw": 9,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 9
+  },
+  "TIN.Weighted": {
+    "codegen": 0,
+    "raw": 17,
+    "shared": 0,
+    "theorems": 13,
+    "unique": 17
+  },
+  "TIN.Weights": {
+    "codegen": 0,
+    "raw": 32,
+    "shared": 0,
+    "theorems": 25,
+    "unique": 32
+  },
+  "TIN.Wydaeghe": {
+    "codegen": 0,
+    "raw": 7,
+    "shared": 0,
+    "theorems": 7,
+    "unique": 7
+  },
+  "TIN.ZeroCurve": {
+    "codegen": 0,
+    "raw": 13,
+    "shared": 0,
+    "theorems": 11,
+    "unique": 13
+  },
+  "TIN.ZeroSplit": {
+    "codegen": 0,
+    "raw": 4,
+    "shared": 0,
+    "theorems": 4,
+    "unique": 4
+  }
+}

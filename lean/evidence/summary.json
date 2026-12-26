@@ -1,0 +1,485 @@
+{
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "Cli": "50810f72af7618bee62fe9800dc26e806c188703",
+    "LeanSearchClient": "4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9",
+    "Letters": "99a22b02118beac3b9d047be315c71d2b9b12c79",
+    "Qq": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+    "Six": "99a22b02118beac3b9d047be315c71d2b9b12c79",
+    "aesop": "66ff77cf0c4c898799e4b94d14db55f7a02d0c5a",
+    "batteries": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+    "importGraph": "8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0",
+    "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+    "plausible": "054b228ce0ac61d767c6e71ba73a24728f191b72",
+    "proofwidgets": "2f0f3520daeac2d9310ff25b7a877a0e5cdaa203"
+  },
+  "finite_checks": 10,
+  "identical_shared_equations": [
+    [
+      "TIN.Coercive.affine.eq_1",
+      "TIN.Hessian",
+      "TIN.Stationary"
+    ],
+    [
+      "TIN.TwoLevels.ratio.eq_1",
+      "TIN.Transition",
+      "TIN.CostZ"
+    ],
+    [
+      "TIN.EntropyKL.block.eq_1",
+      "TIN.PhysicalCode",
+      "TIN.Padding"
+    ],
+    [
+      "TIN.EntropyKL.channelBlock.eq_1",
+      "TIN.PhysicalCode",
+      "TIN.Padding"
+    ],
+    [
+      "TIN.Encoding.Decoder.table.eq_1",
+      "TIN.RandomCode",
+      "TIN.PhysicalCode"
+    ],
+    [
+      "TIN.Fano.Joint.mk.congr_simp",
+      "TIN.RandomCode",
+      "TIN.PhysicalCode"
+    ],
+    [
+      "TIN.Fano.Joint.error.eq_1",
+      "TIN.CodeConcat",
+      "TIN.RandomCode"
+    ],
+    [
+      "TIN.Encoding.Decoder.table.congr_simp",
+      "TIN.CodeConcat",
+      "TIN.RandomCode"
+    ],
+    [
+      "TIN.EntropyKL.channelBlock.congr_simp",
+      "TIN.ThresholdShift",
+      "TIN.CodeConcat"
+    ],
+    [
+      "TIN.Deficits.Code.mk.congr_simp",
+      "TIN.RateBound",
+      "TIN.CodeConcat"
+    ],
+    [
+      "TIN.Encoding.Trial.Budget.eq_1",
+      "TIN.RateBound",
+      "TIN.BlockCoding"
+    ],
+    [
+      "TIN.Deficits.Code.rate.eq_1",
+      "TIN.RateBound",
+      "TIN.CodeConcat"
+    ],
+    [
+      "TIN.Fano.Joint.error.eq_1",
+      "TIN.RateBound",
+      "TIN.RandomCode"
+    ],
+    [
+      "TIN.Encoding.Trial.code.eq_1",
+      "TIN.RateBound",
+      "TIN.CodeConcat"
+    ],
+    [
+      "TIN.EntropyKL.channelBlock.congr_simp",
+      "TIN.RateBound",
+      "TIN.CodeConcat"
+    ],
+    [
+      "TIN.RampData.total.eq_1",
+      "TIN.RampSort",
+      "TIN.RampSegment"
+    ],
+    [
+      "TIN.RampData.value.eq_1",
+      "TIN.RampSweep",
+      "TIN.RampSegment"
+    ],
+    [
+      "TIN.RampData.total.eq_1",
+      "TIN.RampSweep",
+      "TIN.RampSegment"
+    ],
+    [
+      "TIN.EntropyKL.block.eq_1",
+      "TIN.GaussianDet",
+      "TIN.Padding"
+    ],
+    [
+      "TIN.Deficits.I.eq_1",
+      "TIN.GaussianDet",
+      "TIN.RateBound"
+    ],
+    [
+      "TIN.EntropyKL.channelBlock.eq_1",
+      "TIN.GaussianDet",
+      "TIN.Padding"
+    ],
+    [
+      "TIN.Deficits.Block.sumI.eq_1",
+      "TIN.GaussianDet",
+      "TIN.RateBound"
+    ],
+    [
+      "TIN.Gram.reference.eq_1",
+      "TIN.RankOne",
+      "TIN.MatrixDiagonal"
+    ],
+    [
+      "TIN.MeasureTails.Kernel.tail.eq_1",
+      "TIN.KernelLP",
+      "TIN.Profiles"
+    ],
+    [
+      "TIN.Sharp.scalarTest.eq_1",
+      "TIN.TwoComparison",
+      "TIN.Converse"
+    ],
+    [
+      "TIN.TwoLevels.ratio.eq_1",
+      "TIN.TwoComparison",
+      "TIN.CostZ"
+    ],
+    [
+      "TIN.Symmetric.P_star.eq_1",
+      "TIN.PhysicalTwo",
+      "TIN.ThresholdInterval"
+    ],
+    [
+      "TIN.TableLog.upper.eq_1",
+      "TIN.TableWitness",
+      "TIN.AsymmetricSlack"
+    ],
+    [
+      "TIN.TableLog.lower.eq_1",
+      "TIN.TableWitness",
+      "TIN.AsymmetricSlack"
+    ],
+    [
+      "TIN.TableLog.poly.eq_1",
+      "TIN.TableWitness",
+      "TIN.AsymmetricSlack"
+    ],
+    [
+      "TIN.TwoLevels.ratio.eq_1",
+      "TIN.TwoCompact",
+      "TIN.CostZ"
+    ],
+    [
+      "TIN.TwoLevels.ratio.eq_1",
+      "TIN.TwoGainCompact",
+      "TIN.CostZ"
+    ]
+  ],
+  "kernel_replay": {
+    "codegen": 18,
+    "matched": 36681,
+    "module_counts": {
+      "Letters": 179,
+      "Six": 989,
+      "TIN": 240
+    },
+    "modules": 1408,
+    "raw": 36892,
+    "shared": 193,
+    "theorems": 19974,
+    "transitive_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "unique": 36681,
+    "visited_constants": 110429
+  },
+  "kernel_theorem_declarations": 4995,
+  "lean": "Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "lean_only": false,
+  "leanchecker_modules": [
+    "TIN.Theorems",
+    "TIN.LemmaOne",
+    "TIN.GaussianBenchmark",
+    "TIN.PhysicalTwo",
+    "TIN.TransitionAxes",
+    "TIN.GeneralPath",
+    "TIN.MatrixBoxes",
+    "TIN.Rectangles",
+    "TIN.Wydaeghe",
+    "Six.HighTheorem"
+  ],
+  "legacy_import_recommendations": 1102,
+  "machine": "arm64",
+  "matched_named_theorems": 2421,
+  "modules": 239,
+  "paper_files_verified": false,
+  "python": "3.12.16",
+  "reference_inventory_sha256": "57bc0ba9834b3fb0cb6cc2e4f5937a8c902a7d3af03ac0505389c8ada3992c75",
+  "reference_mode": "Manuscript fingerprints only",
+  "regenerated_data_files": 3,
+  "source_lock_sha256": "eec7d21958b986413baa1f77f63a5535ec1547ad1571b0fe845261d93398e8f7",
+  "status": "passed",
+  "steps": [
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "--version"
+      ],
+      "log": "version.log",
+      "returncode": 0,
+      "seconds": 5.89
+    },
+    {
+      "command": [
+        "lake",
+        "build",
+        "+TIN:olean"
+      ],
+      "log": "build.log",
+      "returncode": 0,
+      "seconds": 115.22
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "Audit.lean"
+      ],
+      "log": "audit.log",
+      "returncode": 0,
+      "seconds": 17.87
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "Trace.lean"
+      ],
+      "log": "trace.log",
+      "returncode": 0,
+      "seconds": 10.09
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "reports/Inspect.lean"
+      ],
+      "log": "targets.log",
+      "returncode": 0,
+      "seconds": 12.41
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "leanchecker",
+        "--verbose",
+        "TIN.Theorems"
+      ],
+      "log": "leanchecker-TIN.Theorems.log",
+      "returncode": 0,
+      "seconds": 17.47
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "leanchecker",
+        "--verbose",
+        "TIN.LemmaOne"
+      ],
+      "log": "leanchecker-TIN.LemmaOne.log",
+      "returncode": 0,
+      "seconds": 10.57
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "leanchecker",
+        "--verbose",
+        "TIN.GaussianBenchmark"
+      ],
+      "log": "leanchecker-TIN.GaussianBenchmark.log",
+      "returncode": 0,
+      "seconds": 14.63
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "leanchecker",
+        "--verbose",
+        "TIN.PhysicalTwo"
+      ],
+      "log": "leanchecker-TIN.PhysicalTwo.log",
+      "returncode": 0,
+      "seconds": 23.1
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "leanchecker",
+        "--verbose",
+        "TIN.TransitionAxes"
+      ],
+      "log": "leanchecker-TIN.TransitionAxes.log",
+      "returncode": 0,
+      "seconds": 21.53
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "leanchecker",
+        "--verbose",
+        "TIN.GeneralPath"
+      ],
+      "log": "leanchecker-TIN.GeneralPath.log",
+      "returncode": 0,
+      "seconds": 10.67
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "leanchecker",
+        "--verbose",
+        "TIN.MatrixBoxes"
+      ],
+      "log": "leanchecker-TIN.MatrixBoxes.log",
+      "returncode": 0,
+      "seconds": 9.81
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "leanchecker",
+        "--verbose",
+        "TIN.Rectangles"
+      ],
+      "log": "leanchecker-TIN.Rectangles.log",
+      "returncode": 0,
+      "seconds": 10.58
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "leanchecker",
+        "--verbose",
+        "TIN.Wydaeghe"
+      ],
+      "log": "leanchecker-TIN.Wydaeghe.log",
+      "returncode": 0,
+      "seconds": 10.08
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "leanchecker",
+        "--verbose",
+        "Six.HighTheorem"
+      ],
+      "log": "leanchecker-Six.HighTheorem.log",
+      "returncode": 0,
+      "seconds": 8.44
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/replay.py"
+      ],
+      "log": "finite.log",
+      "returncode": 0,
+      "seconds": 3.65
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/gen_paths.py",
+        "--check"
+      ],
+      "log": "paths.log",
+      "returncode": 0,
+      "seconds": 0.05
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/gen_knots.py",
+        "--check"
+      ],
+      "log": "knots.log",
+      "returncode": 0,
+      "seconds": 0.71
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/gen_pairs.py",
+        "--check"
+      ],
+      "log": "pairs.log",
+      "returncode": 0,
+      "seconds": 0.83
+    },
+    {
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "-j1",
+        "--run",
+        "Replay.lean",
+        "TIN"
+      ],
+      "log": "kernel.log",
+      "returncode": 0,
+      "seconds": 241.56
+    },
+    {
+      "command": [
+        "python3",
+        "-B",
+        "scripts/catalog.py"
+      ],
+      "log": "index.log",
+      "returncode": 0,
+      "seconds": 0.06
+    }
+  ],
+  "system": "Darwin",
+  "targets": 331,
+  "targets_using_cited_theorem": [
+    "TIN.Wydaeghe.cited_first_branch",
+    "TIN.Wydaeghe.eventual",
+    "TIN.Wydaeghe.first_branch",
+    "TIN.Wydaeghe.gap_expansion",
+    "TIN.Wydaeghe.gap_limit",
+    "TIN.Wydaeghe.threshold_expansion"
+  ]
+}
