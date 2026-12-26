@@ -1,52 +1,78 @@
 # When does treating interference as noise achieve sum capacity?
 
 **Shuo Tan and Syed A. Jafar** · University of California, Irvine  
-Two-user Gaussian interference channel · [Results](docs/Results.md) · [Derivations](docs/Derivations.md) · [Lean statements](lean/TIN/Theorems.lean) · [Verification](docs/Verification.md)
+[Theorem statements](docs/Results.md) · [Derivations](docs/Derivations.md) · [Lean proofs](lean/TIN/Theorems.lean) · [Verification record](docs/Verification.md) · [BibTeX](CITATION.bib)
 
-Two channels can have the **same reduced parameters** and opposite answers. The earlier paper identifies the pairs for which *every* compatible channel is TIN-optimal. The long paper also determines when *at least one* compatible channel is TIN-optimal. Together these results give a complete classification in reduced parameters.
+In the real two-user Gaussian interference channel, **two channels with identical reduced parameters can give opposite answers**. We determine exactly when treating interference as noise (TIN) achieves sum capacity on every compatible channel, on some but not all, or on none. For a specified channel, we give increasingly strong ways to certify optimality.
 
-| Research record | Read or reproduce | Archival identifier |
+| Work | Read or reproduce | Persistent identifier |
 |---|---|---|
-| Universal region · 13 pages | [Earlier paper, PDF](papers/arxiv-2612.33640v1.pdf) | [arXiv:2612.33640v1](https://arxiv.org/abs/2612.33640v1) |
-| Beyond the quarter disk · 26 pages | [Long paper PDF](papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf) | [10.5281/zenodo.25643817](https://doi.org/10.5281/zenodo.25643817) |
-| Lean 4.36.0 | [Browse the proofs](lean/) · [Download the ZIP](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/download/v1.0/TIN-Lean.zip) | [10.5281/zenodo.25643783](https://doi.org/10.5281/zenodo.25643783) |
+| The universal quarter disk | [Original arXiv PDF · 13 pages](papers/arxiv-2612.33640v1.pdf) | [arXiv:2612.33640v1](https://arxiv.org/abs/2612.33640v1) |
+| Beyond the quarter disk | [Long paper · 26 pages](papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf) | [10.5281/zenodo.25643817](https://doi.org/10.5281/zenodo.25643817) |
+| Lean 4 formalization | [Browse](lean/) · [Download ZIP](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/download/v1.0/TIN-Lean.zip) | [10.5281/zenodo.25643783](https://doi.org/10.5281/zenodo.25643783) |
 
-## The same point, two different answers
+## 1. What do two reduced parameters determine?
 
-With equal powers $P$ and cross-gain magnitudes $g$, both reduced parameters equal $g(1+g^2P)$. At the marked point $(1,1)$, the [two examples](lean/TIN/Opening.lean#L121-L155) give a strict separation. Rates are in nats per real channel use.
+For unit direct gains and noise variances, write $Y_i=X_i+h_{ij}X_j+Z_i$ and $u_i=|h_{ji}|(1+h_{ij}^2P_j)$, where $j=3-i$. Fix the cross-gain signs. Vary the positive powers and gain magnitudes while keeping $(u_1,u_2)$ fixed.
 
-| Power | Gain magnitude | TIN sum rate | What settles the question? |
-|---|---|---|---|
-| $9/8$ | $2/3$ | $\log(7/4)$ | Time division achieves $\tfrac12\log(13/4)>\log(7/4)$. |
-| $100$ | $1/5$ | $\log 21$ | The logarithmic test gives the matching converse. |
+![The three regions of TIN optimality and two opposite outcomes at (1,1). At power 9/8 and gain 2/3 time division improves on TIN. At power 100 and gain 1/5 TIN achieves log 21.](figures/regions.svg)
 
-<p align="center"><img src="lean/regions.svg" width="420" alt="Every channel is TIN-optimal in the dark quarter disk. The light region has both outcomes, including at (1,1). The hatched region has no TIN-optimal channel."></p>
+*At the marked point, both channels have equal user powers and equal cross-gain magnitudes. The first admits a higher sum rate by time division. For the second, a matching converse proves optimality. The [two proofs](lean/TIN/Opening.lean#L121-L155) cover either sign of each gain. Rates are in nats per real channel use.*
 
-**Theorem 1.** Fix the cross-gain signs. For unit direct gains, unit noise variances and positive powers, write $u_i=|h_{ji}|(1+h_{ij}^2P_j)$, where $h_{ij}$ is the gain from transmitter $j$ to receiver $i$ and $j=3-i$.
+**[Theorem 1](lean/TIN/Theorems.lean#L24-L41).** For positive $u_1,u_2$, two exact tests determine the three regions.
 
-- **Every.** The dark quarter disk $u_1^2+u_2^2\le1$ includes its arc. This is the [earlier universal result](https://doi.org/10.48550/arXiv.2612.33640), reference [6] in the long paper.
-- **Some.** For $u_1,u_2>0$, at least one compatible channel is TIN-optimal exactly when $\min(u_1,u_2)<1$ or $\max(u_1,u_2)<\sqrt e$. Outside the disk, the pairs passing this test form the light region. Each admits both outcomes.
-- **None.** In the hatched region, including its dashed boundary, no compatible channel is TIN-optimal. On either axis the transition is directly from every to none just beyond the unit intercept.
+| TIN is optimal on | Necessary and sufficient condition |
+|---|---|
+| Every compatible channel | $u_1^2+u_2^2\le 1$ |
+| At least one compatible channel | $\min(u_1,u_2)<1$ or $\max(u_1,u_2)<\sqrt e$ |
 
-## When the actual powers and gains are known
+The [earlier paper](https://doi.org/10.48550/arXiv.2612.33640), reference [6] in the long paper, established the dark quarter disk, including its arc. The second row gives the new outer boundary. **Some** means only the second test passes. The dashed boundary belongs to **None**. On either axis TIN is optimal through the unit intercept and fails beyond it.
 
-**Theorem 2 · A closed-form symmetric test.** Put $B=1+g^2P$. A sufficient condition for sum capacity to equal $\log(1+P/B)$ is
+**Why keep the individual powers and gains?** The weighted comparisons of Theorem 3 already recover both boundaries. A stronger sufficient condition can certify additional channels [only in the mixed region](lean/TIN/ProjectionConsequences.lean#L70-L99). The rest of the paper asks which channels those are.
+
+## 2. How sharp is a single logarithmic test?
+
+**[Theorem 2](lean/TIN/Theorems.lean#L43-L51).** With equal powers $P$ and cross-gain magnitudes $g$, put $B=1+g^2P$. The following inequality suffices for $C_\Sigma=\log(1+P/B)$.
 
 $$
 g^2(P+B)\log(1+P/B)\ge 2B\log B-B+1.
 $$
 
-This explicit inequality attains the leading term of the true power threshold. As $g\downarrow0$, both $g^3P_{\log}(g)$ and $g^3P_\star(g)$ tend to $\sqrt e$. The [derivation](docs/Derivations.md) connects the lower bound from the test to the geometric upper bound from Theorem 1.
+Let $P_{\log}$ be the largest power passing this test and $P_\star$ the true TIN power threshold for $0<g<1/\sqrt2$. The explicit test captures the **full leading term** of the operational threshold.
 
-**Theorem 3 · Unequal powers and gains.** A [sharp entropy inequality](lean/TIN/LemmaOne.lean) leads to an exact feasibility criterion for a pair of weighted entropy comparisons with nonzero cross gains. Feasibility proves TIN optimality. Failure leaves open the possibility of a stronger converse.
+$$
+\lim_{g\downarrow0}g^3P_{\log}(g)=\lim_{g\downarrow0}g^3P_\star(g)=\sqrt e.
+$$
 
-**Theorem 4 · Mixing comparisons.** A finite mixture certifies TIN optimality when both combined measure tails are nonnegative. For piecewise constant densities with finitely many pieces and atoms, feasibility reduces to a linear program. [Verified mixtures](lean/docs/Certificates.md) go beyond the optimized two-level test at $(P,g)=(1,0.5813)$ and $(10,0.3821)$ and cover asymmetric channels as well.
+![Symmetric thresholds in the reduced parameter u. The logarithmic sufficient threshold approaches square root of e, while the earlier sufficient threshold approaches one.](figures/thresholds.svg)
 
-## What has been checked?
+*The shaded band shows the gain over the earlier sufficient test $u^2+gu\le1$. Both curves are sufficient thresholds. A point above them needs a separate argument. Open circles mark limits. The graph is [computed](figures/README.md). The [asymptotic result](lean/TIN/Theorems.lean#L90-L94) and the two marked examples have Lean proofs.*
 
-The [four main theorem statements](lean/TIN/Theorems.lean#L24-L85) have Lean proofs. The archived run passed **21 of 21 checks**. It indexed 2,421 named results in 239 TIN modules and inspected 331 selected statements. The [verification record](docs/Verification.md) distinguishes kernel replay, independent arithmetic checks and the mathematical judgment needed to relate each formal statement to the paper. The [paper guide](lean/docs/Paper.md) maps equations to proofs.
+## 3. What can the entropy comparisons prove?
 
-From a checkout with Git, Elan and Python 3.12 available, run
+**[Theorem 3](lean/TIN/Theorems.lean#L53-L63) · Unequal powers and gains.** A [sharp relative entropy inequality](lean/TIN/LemmaOne.lean#L261-L287) for martingale pairs yields a closed-form criterion for two weighted comparisons when both cross gains are nonzero. Diagonal Gaussian inputs already impose all necessary constraints. Even [allowing the weights to depend on block length](lean/TIN/DimensionWeights.lean#L215-L225) gives the same criterion.
+
+The criterion is **necessary and sufficient for those comparisons** and **sufficient for TIN optimality**. Under symmetry it reduces to the [logarithmic test](lean/TIN/SymmetricRows.lean#L15-L35). A failed test leaves room for stronger converses.
+
+## 4. When does mixing help?
+
+**[Theorem 4](lean/TIN/Theorems.lean#L65-L85).** A convex mixture of valid comparisons at each receiver certifies TIN optimality if both combined signed measures have nonnegative tails. For finitely many constant-density pieces and atoms, feasibility reduces to a linear program.
+
+- **Adding a noise level.** For $0<g<1/\sqrt2$, optimizing a second noise level raises the logarithmic power threshold precisely when $g<g_c$, where $0.4177404<g_c<0.4177405$. The [power gain](lean/TIN/TransitionAxes.lean#L270-L291) satisfies $g^2(P_{\mathrm{two}}-P_{\log})\to1/2$ as $g\downarrow0$.
+- **Mixing paths.** At $(P,g)=(1,0.5813)$ and $(10,0.3821)$, mixtures certify TIN optimality while **every two-level choice fails**. The strict improvement extends to [one-sided rectangles](lean/TIN/Rectangles.lean#L112-L163) of positive width. At each point, [all 225 ordered pairs](lean/TIN/RampPure.lean#L143-L162) of unmixed paths in the corresponding 15-path library fail the tail test. The mixtures also [certify asymmetric channels](lean/TIN/MatrixBoxes.lean#L369-L385).
+
+The [derivations](docs/Derivations.md) explain how nonnegative tails replace exact cancellation. The [full statements](docs/Results.md) specify the sharp inequality, coefficient test and asymmetric regions.
+
+## What has been verified?
+
+**All four main theorems have Lean proofs.** The [recorded run](lean/evidence/summary.json) passed 21 of 21 steps. It indexed 2,421 named results in 239 TIN modules and inspected 331 selected statements. [Kernel replay](lean/evidence/kernel.log) matched 36,681 logical declarations across 1,408 modules. The [verification guide](docs/Verification.md) separates Lean proofs, finite arithmetic checks and the mathematical review needed to match the formal statements to the manuscript.
+
+The four main theorems do not invoke Wydaeghe’s sum-capacity theorem. A [separate refinement](lean/TIN/Wydaeghe.lean#L66-L89) uses that result to identify the exact symmetric threshold with the Gaussian benchmark for sufficiently small positive gains.
+
+<details>
+<summary><strong>Reproduce the checks and browse the proofs offline</strong></summary>
+
+With Git, Elan and Python 3.12 available, run from the repository root
 
 ```sh
 cd lean
@@ -54,10 +80,12 @@ lake exe cache get
 sh ./check.sh
 ```
 
-Open `lean/index.html` locally for the interactive diagram or `lean/evidence/Index.html` for the searchable theorem index.
+Open `lean/index.html` locally for the interactive diagram or `lean/evidence/Index.html` for the searchable theorem index. The [paper guide](lean/docs/Paper.md) maps individual statements to the formal proofs. The [reproduction guide](lean/docs/Reproduce.md) explains the reports and the trusted dependencies.
+
+</details>
 
 ## Citation and rights
 
-[Release v1.0](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/tag/v1.0) identifies this project snapshot. The [archive guide](docs/Archive.md) lists the original deposits, reading copies and checksums. Cite the work used, with [BibTeX](CITATION.bib) or [citation metadata](CITATION.cff).
+Use the identifier of the work you cite. [BibTeX](CITATION.bib) · [Citation metadata](CITATION.cff) · [Release v1.0](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/tag/v1.0) · [Archive and checksums](docs/Archive.md)
 
-**Both papers and their figures remain under copyright. All rights reserved.** The earlier PDF is the original arXiv download. The long paper links to its DOI beneath the title. Original code is under [MIT](lean/LICENSE). Original project documentation and companion diagrams are under [CC BY 4.0](lean/LICENSE-CC-BY-4.0.txt). See the [scope of each license](LICENSE.md) and [third-party notices](lean/THIRD_PARTY.md).
+**Both papers and their figures remain under copyright. All rights reserved.** Original code is under [MIT](lean/LICENSE). Original project documentation and standalone diagrams are under [CC BY 4.0](lean/LICENSE-CC-BY-4.0.txt). See [license scope](LICENSE.md) and [third-party notices](lean/THIRD_PARTY.md).
