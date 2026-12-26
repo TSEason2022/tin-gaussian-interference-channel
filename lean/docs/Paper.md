@@ -2,7 +2,7 @@
 
 Start with the [four main theorem statements](../TIN/Theorems.lean) and the [results overview](Results.md). The tables use page numbers from the original 26-page PDF and line numbers from its single-file LaTeX source. The [SHA-256 manifest](../reference/SHA256SUMS) identifies those two files and the original Overleaf archive.
 
-The [public paper on Zenodo](https://doi.org/10.5281/zenodo.25643817) adds a Lean acknowledgment on page 26. All other pages are unchanged. The [verification guide](Coverage.md) gives the public PDF’s SHA-256 digest. The authors reserve all rights to the paper.
+The [public paper on Zenodo](https://doi.org/10.5281/zenodo.25643817) identifies the curators on page 1 and includes the Lean acknowledgment and disclaimer on page 26. All other pages are unchanged. The [verification guide](Coverage.md) lists the PDF checksums. The authors reserve all rights to the paper.
 
 **Finding a declaration.** The tables omit the common `TIN.` prefix. Search the [theorem index](../evidence/Index.html) by name for the full type and axiom dependencies of a public theorem. Search the [dependency trace](../evidence/trace.log) by fully qualified name for definitions, auxiliary lemmas and direct references.
 
