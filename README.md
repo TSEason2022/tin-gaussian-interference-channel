@@ -1,9 +1,11 @@
-# When does treating interference as noise achieve sum capacity?
+# When is treating interference as noise optimal?
 
 **Shuo Tan and Syed A. Jafar** · University of California, Irvine  
 [Theorem statements](docs/Results.md) · [Derivations](docs/Derivations.md) · [Lean proofs](lean/TIN/Theorems.lean) · [Verification record](docs/Verification.md) · [BibTeX](CITATION.bib)
 
-In the real two-user Gaussian interference channel, **two channels with identical reduced parameters can give opposite answers**. We determine exactly when treating interference as noise (TIN) achieves sum capacity on every compatible channel, on some but not all, or on none. For a specified channel, we give increasingly strong ways to certify optimality.
+In the real two-user Gaussian interference channel, treating interference as noise (TIN) is optimal when independent full-power Gaussian codebooks and single-user decoding achieve **sum capacity**.
+
+Two channels can have **the same reduced parameters and opposite answers**. We classify the parameter pairs for which TIN is optimal on every compatible channel, on some but not all, or on none. We then ask what can be proved when the actual powers and gains are known.
 
 | Work | Read or reproduce | Persistent identifier |
 |---|---|---|
@@ -26,9 +28,9 @@ For unit direct gains and noise variances, write $Y_i=X_i+h_{ij}X_j+Z_i$ and $u_
 | Every compatible channel | $u_1^2+u_2^2\le 1$ |
 | At least one compatible channel | $\min(u_1,u_2)<1$ or $\max(u_1,u_2)<\sqrt e$ |
 
-The [earlier paper](https://doi.org/10.48550/arXiv.2612.33640), reference [6] in the long paper, established the dark quarter disk, including its arc. The second row gives the new outer boundary. **Some** means only the second test passes. The dashed boundary belongs to **None**. On either axis TIN is optimal through the unit intercept and fails beyond it.
+The [earlier paper](https://doi.org/10.48550/arXiv.2612.33640), reference [6] in the long paper, established the dark quarter disk, including its arc. The long paper establishes the second row. The light region contains both outcomes. The hatched region includes its dashed boundary. On either axis the answer changes directly from **Every** to **None** just beyond the unit intercept.
 
-**Why keep the individual powers and gains?** The weighted comparisons of Theorem 3 already recover both boundaries. A stronger sufficient condition can certify additional channels [only in the mixed region](lean/TIN/ProjectionConsequences.lean#L70-L99). The rest of the paper asks which channels those are.
+**Why keep the individual powers and gains?** The weighted comparisons of Theorem 3 already recover both boundaries. A stronger sufficient condition can certify additional channels [only in the mixed region](lean/TIN/ProjectionConsequences.lean#L70-L99).
 
 ## 2. How sharp is a single logarithmic test?
 
@@ -46,11 +48,17 @@ $$
 
 ![Symmetric thresholds in the reduced parameter u. The logarithmic sufficient threshold approaches square root of e, while the earlier sufficient threshold approaches one.](figures/thresholds.svg)
 
-*The shaded band shows the gain over the earlier sufficient test $u^2+gu\le1$. Both curves are sufficient thresholds. A point above them needs a separate argument. Open circles mark limits. The graph is [computed](figures/README.md). The [asymptotic result](lean/TIN/Theorems.lean#L90-L94) and the two marked examples have Lean proofs.*
+*The shaded band shows the gain over the [earlier sufficient test](https://arxiv.org/abs/2612.33640v1) $u^2+gu\le1$. Both curves are sufficient thresholds. A point above them needs a separate argument. Open circles mark limits. The graph is [computed](figures/README.md). The [asymptotic result](lean/TIN/Theorems.lean#L90-L94) and the two marked examples have Lean proofs.*
 
 ## 3. What can the entropy comparisons prove?
 
-**[Theorem 3](lean/TIN/Theorems.lean#L53-L63) · Unequal powers and gains.** A [sharp relative entropy inequality](lean/TIN/LemmaOne.lean#L261-L287) for martingale pairs yields a closed-form criterion for two weighted comparisons when both cross gains are nonzero. Diagonal Gaussian inputs already impose all necessary constraints. Even [allowing the weights to depend on block length](lean/TIN/DimensionWeights.lean#L215-L225) gives the same criterion.
+**[Theorem 3](lean/TIN/Theorems.lean#L53-L63) · Unequal powers and gains.** Let $E_i$ be the entropy deficit of receiver $i$’s output relative to its white Gaussian reference. Let $F_i$ be the corresponding deficit of user $i$’s interference plus noise at the other receiver. Can one choice of coefficients make both inequalities hold for every block length and every pair of independent, centered, full-power inputs?
+
+$$
+E_i+b_i F_j\ge a_i F_i,\qquad a_i\ge 1+b_j,\qquad i=1,2.
+$$
+
+For nonzero cross gains, a [sharp relative entropy inequality](lean/TIN/LemmaOne.lean#L261-L287) for martingale pairs yields a [closed-form answer](docs/Results.md). Diagonal Gaussian inputs already impose all necessary constraints. [Allowing the weights to depend on block length](lean/TIN/DimensionWeights.lean#L215-L225) gives the same criterion.
 
 The criterion is **necessary and sufficient for those comparisons** and **sufficient for TIN optimality**. Under symmetry it reduces to the [logarithmic test](lean/TIN/SymmetricRows.lean#L15-L35). A failed test leaves room for stronger converses.
 
@@ -67,7 +75,7 @@ The [derivations](docs/Derivations.md) explain how nonnegative tails replace exa
 
 **All four main theorems have Lean proofs.** The [recorded run](lean/evidence/summary.json) passed 21 of 21 steps. It indexed 2,421 named results in 239 TIN modules and inspected 331 selected statements. [Kernel replay](lean/evidence/kernel.log) matched 36,681 logical declarations across 1,408 modules. The [verification guide](docs/Verification.md) separates Lean proofs, finite arithmetic checks and the mathematical review needed to match the formal statements to the manuscript.
 
-The four main theorems do not invoke Wydaeghe’s sum-capacity theorem. A [separate refinement](lean/TIN/Wydaeghe.lean#L66-L89) uses that result to identify the exact symmetric threshold with the Gaussian benchmark for sufficiently small positive gains.
+The four main theorems do not invoke [Wydaeghe’s sum-capacity theorem](https://doi.org/10.5281/zenodo.25436840). A [separate refinement](lean/TIN/Wydaeghe.lean#L66-L89) uses it to identify the true TIN threshold with the Gaussian benchmark for sufficiently small positive symmetric gains.
 
 <details>
 <summary><strong>Reproduce the checks and browse the proofs offline</strong></summary>
