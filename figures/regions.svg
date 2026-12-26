@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420" role="img" aria-labelledby="title desc">
+  <title id="title">TIN optimality for a fixed pair of reduced parameters</title>
+  <desc id="desc">Every compatible channel is TIN-optimal on the closed quarter disk of Tan and Jafar. Both outcomes occur in the light region. No compatible channel is TIN-optimal in the hatched region, including its dashed boundary, or on an axis beyond one. At (1,1), time division improves on TIN for P = 9/8 and g = 2/3, but TIN achieves sum capacity for P = 100 and g = 1/5.</desc>
+  <defs>
+    <pattern id="hatch" patternUnits="userSpaceOnUse" width="9" height="9">
+      <path d="M-2 2L2 -2 M0 9L9 0 M7 11L11 7" stroke="#c89272" stroke-width="1" fill="none"/>
+    </pattern>
+  </defs>
+  <rect width="920" height="420" fill="#fbfaf6"/>
+  <g fill="#15374a" font-family="Georgia, 'Times New Roman', serif">
+    <g text-anchor="middle">
+      <rect x="66" y="46" width="320" height="320" fill="#d9ebe7"/>
+      <path d="M226 46H386V206H329.795403V102.204597H226Z" fill="#f3e4d6"/>
+      <path d="M226 46H386V206H329.795403V102.204597H226Z" fill="url(#hatch)"/>
+      <path d="M66 206H386 M226 46V366 M66 102.204597H226 M329.795403 206V366" fill="none" stroke="#668e8e" stroke-width="1.2" stroke-dasharray="3 4" opacity=".6"/>
+      <path d="M66 366V206A160 160 0 0 1 226 366Z" fill="#09655d"/>
+      <path d="M66 206A160 160 0 0 1 226 366" fill="none" stroke="#064946" stroke-width="2.8"/>
+      <path d="M226 46V102.204597H329.795403V206H386" fill="none" stroke="#a54d29" stroke-width="2.7" stroke-dasharray="7 4"/>
+      <path d="M66 36V366H398 M60 102.204597H66 M60 206H66 M226 366V372 M329.795403 366V372" stroke="#15374a" stroke-width="1.6" fill="none"/>
+      <path d="M66 46V206 M226 366H386" fill="none" stroke="#a54d29" stroke-width="3.6"/>
+      <g fill="#054a45" stroke="#fbfaf6" stroke-width="1.7">
+        <circle cx="66" cy="206" r="5"/>
+        <circle cx="226" cy="366" r="5"/>
+      </g>
+      <g font-size="19">
+        <text x="47" y="390">0</text>
+        <text x="226" y="394">1</text><text x="329.795403" y="394">√<tspan font-style="italic">e</tspan></text>
+        <text x="44" y="212">1</text><text x="39" y="109">√<tspan font-style="italic">e</tspan></text>
+        <text font-size="24" x="416" y="372"><tspan font-style="italic">u</tspan><tspan dy="5" font-size="15">1</tspan></text>
+        <text font-size="24" x="42" y="46"><tspan font-style="italic">u</tspan><tspan dy="5" font-size="15">2</tspan></text>
+      </g>
+      <g font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="17" letter-spacing="1.3">
+        <text x="131" y="299" fill="#ffffff">EVERY</text>
+        <text x="131" y="324" fill="#e3f4f2" font-weight="400" font-size="14" letter-spacing="0">Tan &amp; Jafar [6]</text>
+        <text x="157" y="159" fill="#155d59">SOME</text>
+        <rect x="268" y="60" width="76" height="28" fill="#f3e4d6"/>
+        <text x="306" y="80" fill="#84401f">NONE</text>
+      </g>
+      <circle cx="226" cy="206" r="8" fill="#ae4e25" stroke="#ffffff" stroke-width="2.6"/>
+      <text x="260" y="192" font-size="20" fill="#76351a">(1, 1)</text>
+    </g>
+    <path stroke="#c9d4d3" stroke-width="1.3" d="M450 38V381 M485 127H880 M485 256H880"/>
+    <text x="485" y="68" font-size="32">Two channels at (1, 1)</text>
+    <text x="486" y="105" font-size="22"><tspan font-style="italic">u</tspan><tspan dy="4" font-size="14">1</tspan><tspan dy="-4"> = </tspan><tspan font-style="italic">u</tspan><tspan dy="4" font-size="14">2</tspan><tspan dy="-4"> = </tspan><tspan font-style="italic">g</tspan>(1 + <tspan font-style="italic">g</tspan><tspan dy="-8" font-size="14">2</tspan><tspan dy="8" font-style="italic">P</tspan>) = 1</text>
+    <g font-size="22">
+      <text x="486" y="163"><tspan font-style="italic">P</tspan> = 9/8<tspan x="625" font-style="italic">g</tspan> = 2/3</text>
+      <text x="486" y="230">½ log(13/4) &gt; log(7/4)</text>
+      <text x="486" y="292"><tspan font-style="italic">P</tspan> = 100<tspan x="625" font-style="italic">g</tspan> = 1/5</text>
+      <text x="486" y="359"><tspan font-style="italic">C</tspan><tspan dy="5" font-size="15">Σ</tspan><tspan dy="-5"> = </tspan><tspan font-style="italic">R</tspan><tspan dy="5" font-size="14">TIN</tspan><tspan dy="-5"> = log 21</tspan></text>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22">
+      <text x="485" y="198" fill="#994321">Time division improves on TIN</text>
+      <text x="485" y="327" fill="#09655d">TIN achieves sum capacity</text>
+    </g>
+  </g>
+</svg>
