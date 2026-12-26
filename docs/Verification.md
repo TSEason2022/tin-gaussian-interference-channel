@@ -2,6 +2,8 @@
 
 ## Scope of verification for the long paper
 
+**Curated by Shuo Tan** · The [long paper](../papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf) includes the full disclaimer after the references on page 26.
+
 Under the authors’ guidance, GPT-6.2 and GPT-6.3 Astra generated the exploratory extensions in [*Treating Interference as Noise Beyond the Quarter Disk in the Two-User Gaussian Interference Channel*](../papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf). The authors have not completed a full manual review of the long paper. This disclosure concerns the extensions beyond the [earlier arXiv paper](https://arxiv.org/abs/2612.33640v1).
 
 **What Lean checked.** Lean 4 checked the proofs of the [formal statements corresponding to Theorems 1–4](../lean/TIN/Theorems.lean#L24-L85) under the definitions and hypotheses encoded in the formalization. Some formal proofs use different intermediate arguments from those in the manuscript.
@@ -48,4 +50,4 @@ Require exit code zero, the final `PASS` line and a new `lean/reports/summary.js
 
 Lean proves the tail bounds and capacity consequences for the embedded integer data. Python checks the correspondence to the external files. The search for paths, figure rendering and the correspondence between mathematical prose and formal statements require separate review. The [paper guide](../lean/docs/Paper.md) identifies alternative proof routes and intermediate steps without individual Lean proofs.
 
-The field `paper_files_verified: false` concerns the [fingerprints of the original manuscript files](../lean/reference/SHA256SUMS). The verifier checks that inventory only. The [PDF digests](Archive.md#reading-copies-and-original-files) distinguish the current GitHub and Zenodo copies from the files published before the correction to the acknowledgment on page 26. The mathematical statements and proofs are unchanged. The [project manifest](../SHA256SUMS) covers both PDFs in this checkout.
+The field `paper_files_verified: false` concerns the [fingerprints of the original manuscript files](../lean/reference/SHA256SUMS). The verifier checks that inventory only. The [PDF digests](Archive.md#reading-copies-and-original-files) distinguish the current GitHub and Zenodo copies from earlier copies. The changes to the acknowledgment and the addition of the disclaimer leave the mathematical statements and proofs unchanged. The [project manifest](../SHA256SUMS) covers both PDFs in this checkout.

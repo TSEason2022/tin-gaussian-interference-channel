@@ -14,13 +14,15 @@ The version label **v1.0** belongs to the GitHub research record. The two Zenodo
 
 The [earlier PDF](../papers/arxiv-2612.33640v1.pdf) is the unmodified arXiv download. The [GitHub copy of the long paper](../papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf) adds its DOI beneath the title and links to the proof archive and this project in the acknowledgment.
 
-The current GitHub and Zenodo copies revise the final sentence of the acknowledgment on page 26. The mathematical content and references are unchanged. The PDF attached to the immutable GitHub release v1.0 predates this correction. The Zenodo DOI remains the same.
+Both current copies of the long paper include a revised acknowledgment and a disclaimer after the references on page 26. The mathematical content and references are unchanged. The PDF attached to the immutable GitHub release v1.0 predates both edits. The Zenodo DOI remains the same.
 
 | File | SHA-256 |
 |---|---|
 | arXiv PDF, v1 | `28ca8d05c4930cd642da7a25a0f8226d7d7e63213f40faceb981ec76e154a44f` |
-| Zenodo PDF, current | `be01232f43d786391e30e8b699ea980f15fb371416b68df7a22e3ca40174333b` |
-| GitHub PDF, current | `5be26ca141fc8bea217c57b86b56774ed1ef4bd0d5e0d36f98d6a3b8c9566d08` |
+| Zenodo PDF, current | `d71ea4d25c208108de0c3918d95ed3c1a91cbffd130ff5468bff3f892089da54` |
+| GitHub PDF, current | `8d0a581ff7a40cfb041733f3aa8884be50b264c7876b2d84d34331de1ff8d542` |
+| Zenodo PDF, revised acknowledgment only | `be01232f43d786391e30e8b699ea980f15fb371416b68df7a22e3ca40174333b` |
+| GitHub PDF, revised acknowledgment only | `5be26ca141fc8bea217c57b86b56774ed1ef4bd0d5e0d36f98d6a3b8c9566d08` |
 | Zenodo PDF, initial deposit | `20c900f0e5ea851be7bf94f9a14a8c38624df7f140f7d13b03a10a7fd9ac7a34` |
 | GitHub PDF, release v1.0 | `d17275d36e404660ee19faa82710a63cbfd41112c3d04c214ce8b47a72db2d30` |
 | Zenodo Lean ZIP | `2f6480a467bae54cfdf38db16e4f65d9154dfca47673e5400d9002acfc5f0c0c` |
