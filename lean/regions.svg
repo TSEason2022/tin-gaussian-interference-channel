@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 464" role="img" aria-labelledby="title desc">
+<title id="title">The two projections of TIN optimality</title>
+<desc id="desc">The closed quarter disk of Tan and Jafar [6] is the universal region. The light area has both outcomes. The hatched area, including its dashed boundary and both axes above one, admits no TIN-optimal channel.</desc>
+<defs>
+ <pattern id="hatch" patternUnits="userSpaceOnUse" width="8" height="8"><path d="M-2 2L2 -2M0 8L8 0M6 10L10 6" stroke="#bc9172" opacity=".67" stroke-width="1.1"/></pattern>
+</defs>
+<rect width="500" height="464" fill="#fdfcf8" rx="10"/>
+<g font-family="Georgia,serif" fill="#123348" text-anchor="middle">
+ <path fill="#d6eae5" d="M56 26H436V406H56Z"/>
+ <path id="excluded" fill="#f3e4d6" d="M246 26H436V216H369.257V92.743H246Z"/>
+ <path fill="url(#hatch)" d="M246 26H436V216H369.257V92.743H246Z"/>
+ <path stroke="#517e7d" opacity=".3" stroke-dasharray="2 5" fill="none" d="M56 216H436M246 26V406M369.257 26V406M56 92.743H436"/>
+ <path d="M56 406V216A190 190 0 0 1 246 406Z" fill="#075c57"/>
+ <path d="M56 216A190 190 0 0 1 246 406" stroke="#043d3e" stroke-width="3" fill="none"/>
+ <path d="M246 26V92.743H369.257V216H436" stroke="#9b5024" stroke-width="2.5" fill="none" stroke-dasharray="6 4"/>
+ <path d="M56 17V406H451M50 92.743H56M50 216H56M246 406v6M369.257 406v6" stroke="#15374a" stroke-width="1.6" fill="none"/>
+ <path d="M56 26V216M246 406H436" stroke="#9b5024" stroke-width="3.1"/>
+ <g fill="#063d3d" stroke="#fff" stroke-width="1.3"><circle cx="56" cy="216" r="4.6"/><circle cx="246" cy="406" r="4.6"/></g>
+ <g font-size="19"><text x="40" y="429">0</text><text x="246" y="434">1</text><text x="369.257" y="434">√e</text><text x="34" y="222">1</text><text x="30" y="99">√e</text></g>
+ <g font-size="23" font-style="italic"><text x="466" y="414">u₁</text><text x="32" y="32">u₂</text></g>
+ <g font-family="system-ui, sans-serif" font-weight="650" font-size="16" letter-spacing="1.5">
+ <text x="129" y="341" fill="white">EVERY</text>
+ <text x="129" y="363" font-size="12" fill="#e4faf2" letter-spacing=".45">Tan &amp; Jafar [6]</text>
+ <text x="171" y="150" fill="#1c5758">SOME</text>
+ <rect x="359" y="39" width="70" height="29" fill="#f3e4d6" rx="4"/><text x="394" y="59" fill="#88421f">NONE</text>
+ </g>
+ <g id="point"><circle cx="246" cy="216" r="7" fill="#bf4b12" stroke="white" stroke-width="2.5"/><text x="278" y="205" font-size="19">(1, 1)</text></g>
+</g></svg>

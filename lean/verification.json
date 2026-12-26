@@ -1,0 +1,1576 @@
+{
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "modules": [
+    "TIN",
+    "TIN.ActualScores",
+    "TIN.AdditiveMI",
+    "TIN.AppendixC",
+    "TIN.AsymmetricSlack",
+    "TIN.Asymptotic",
+    "TIN.BalanceMargins",
+    "TIN.Balanced",
+    "TIN.BlockBooks",
+    "TIN.BlockBudget",
+    "TIN.BlockCoding",
+    "TIN.BlockFlatten",
+    "TIN.BlockInfo",
+    "TIN.BlockLLN",
+    "TIN.BlockMean",
+    "TIN.BlockScore",
+    "TIN.Boxes",
+    "TIN.BridgeDecoder",
+    "TIN.BridgeSupport",
+    "TIN.Capacity",
+    "TIN.CapacityTail",
+    "TIN.CertifiedTails",
+    "TIN.ChannelLaw",
+    "TIN.Chord",
+    "TIN.CodeAchieve",
+    "TIN.CodeBooks",
+    "TIN.CodeBudget",
+    "TIN.CodeConcat",
+    "TIN.CodeMiss",
+    "TIN.CodeScore",
+    "TIN.CodeShare",
+    "TIN.Coercive",
+    "TIN.CompactDensity",
+    "TIN.Comparison",
+    "TIN.Competitor",
+    "TIN.Contraction",
+    "TIN.Controls",
+    "TIN.Converse",
+    "TIN.Coordinates",
+    "TIN.Corner",
+    "TIN.Cost",
+    "TIN.CostBase",
+    "TIN.CostFirst",
+    "TIN.CostLocal",
+    "TIN.CostM",
+    "TIN.CostMono",
+    "TIN.CostScale",
+    "TIN.CostSecond",
+    "TIN.CostUniform",
+    "TIN.CostZ",
+    "TIN.Covariance",
+    "TIN.Crossover",
+    "TIN.DecoderDPI",
+    "TIN.DeficitIdentity",
+    "TIN.Deficits",
+    "TIN.DeterministicKL",
+    "TIN.DiagonalSufficiency",
+    "TIN.DimensionWeights",
+    "TIN.Dual",
+    "TIN.Edges",
+    "TIN.Encoding",
+    "TIN.Endpoint",
+    "TIN.EntropyKL",
+    "TIN.Envelope",
+    "TIN.EnvelopeCost",
+    "TIN.EnvelopeReceiver",
+    "TIN.Examples",
+    "TIN.Exclusion",
+    "TIN.Expurgate",
+    "TIN.Fano",
+    "TIN.Fibres",
+    "TIN.FiniteCost",
+    "TIN.FiniteEnvelope",
+    "TIN.FiniteInput",
+    "TIN.FiniteKernel",
+    "TIN.FinitePadding",
+    "TIN.FiniteReceiver",
+    "TIN.FirstTransition",
+    "TIN.FixedPower",
+    "TIN.FullQuantize",
+    "TIN.Gaussian",
+    "TIN.GaussianBenchmark",
+    "TIN.GaussianDet",
+    "TIN.GaussianTest",
+    "TIN.GeneralCurve",
+    "TIN.GeneralMixture",
+    "TIN.GeneralPath",
+    "TIN.Generator",
+    "TIN.Gram",
+    "TIN.GridCoverage",
+    "TIN.Heat",
+    "TIN.HeatAnalytic",
+    "TIN.HeatBoundary",
+    "TIN.HeatBounds",
+    "TIN.HeatEstimates",
+    "TIN.HeatFlow",
+    "TIN.HeatFlux",
+    "TIN.HeatLimit",
+    "TIN.HeatPrediction",
+    "TIN.Hessian",
+    "TIN.InteriorCurve",
+    "TIN.Interpolation",
+    "TIN.KernelCapacity",
+    "TIN.KernelDPI",
+    "TIN.KernelEndpoint",
+    "TIN.KernelLP",
+    "TIN.KnotData",
+    "TIN.Knots",
+    "TIN.LemmaOne",
+    "TIN.LocalData",
+    "TIN.LocalReceiver",
+    "TIN.LogCoordinates",
+    "TIN.LogRoot",
+    "TIN.Logarithmic",
+    "TIN.LowerSC",
+    "TIN.MainResults",
+    "TIN.Martingale",
+    "TIN.MatrixBoxes",
+    "TIN.MatrixContinuity",
+    "TIN.MatrixCurve",
+    "TIN.MatrixDiagonal",
+    "TIN.MatrixKL",
+    "TIN.MatrixMI",
+    "TIN.MatrixMono",
+    "TIN.MatrixProductLaw",
+    "TIN.MatrixTerminal",
+    "TIN.MeasureTails",
+    "TIN.MessageCount",
+    "TIN.Mixture",
+    "TIN.Model",
+    "TIN.Mollify",
+    "TIN.Necessity",
+    "TIN.NormMoments",
+    "TIN.Observation",
+    "TIN.OneEdge",
+    "TIN.Opening",
+    "TIN.Operational",
+    "TIN.Padding",
+    "TIN.PartitionKL",
+    "TIN.PathCheck",
+    "TIN.PathData",
+    "TIN.PathIntegral",
+    "TIN.PathLP",
+    "TIN.PhysicalCode",
+    "TIN.PhysicalDiagonal",
+    "TIN.PhysicalTwo",
+    "TIN.Pinsker",
+    "TIN.Posterior",
+    "TIN.ProbeBounds",
+    "TIN.Profiles",
+    "TIN.Projection",
+    "TIN.ProjectionConsequences",
+    "TIN.PsiEndpoint",
+    "TIN.PurePairs",
+    "TIN.Quantize",
+    "TIN.RampData",
+    "TIN.RampEntries",
+    "TIN.RampLibrary",
+    "TIN.RampPath",
+    "TIN.RampPure",
+    "TIN.RampSegment",
+    "TIN.RampSort",
+    "TIN.RampSweep",
+    "TIN.RampTables",
+    "TIN.RandomCode",
+    "TIN.RankOne",
+    "TIN.RateBound",
+    "TIN.RatePair",
+    "TIN.RatioStrict",
+    "TIN.RealKnots",
+    "TIN.Rectangles",
+    "TIN.Refinement",
+    "TIN.Regions",
+    "TIN.Rescale",
+    "TIN.ResidualGram",
+    "TIN.RestrictDecoder",
+    "TIN.Reveal",
+    "TIN.ScalarMMSE",
+    "TIN.ScalarNormalize",
+    "TIN.Scaling",
+    "TIN.Score",
+    "TIN.ScoreAlgebra",
+    "TIN.ScoreEnergy",
+    "TIN.ScoreReceiver",
+    "TIN.ScoreStationary",
+    "TIN.Separation",
+    "TIN.Sharp",
+    "TIN.SharpBracket",
+    "TIN.SingleRow",
+    "TIN.Smooth",
+    "TIN.SmoothContinuity",
+    "TIN.Smoothing",
+    "TIN.Spectrum",
+    "TIN.StabilitySequence",
+    "TIN.Stationary",
+    "TIN.Stein",
+    "TIN.StrictIntegral",
+    "TIN.Subcode",
+    "TIN.Suffix",
+    "TIN.Support",
+    "TIN.Symmetric",
+    "TIN.SymmetricRows",
+    "TIN.TableGaussian",
+    "TIN.TableLog",
+    "TIN.TableLogarithmic",
+    "TIN.TableOld",
+    "TIN.TableWitness",
+    "TIN.Tails",
+    "TIN.Tangent",
+    "TIN.TestDensity",
+    "TIN.Theorems",
+    "TIN.Threshold",
+    "TIN.ThresholdDecoder",
+    "TIN.ThresholdInterval",
+    "TIN.ThresholdShift",
+    "TIN.TimeDivision",
+    "TIN.Transition",
+    "TIN.TransitionAxes",
+    "TIN.TwoCompact",
+    "TIN.TwoComparison",
+    "TIN.TwoDown",
+    "TIN.TwoGainCompact",
+    "TIN.TwoGap",
+    "TIN.TwoLevels",
+    "TIN.TwoOpen",
+    "TIN.TwoOutput",
+    "TIN.TwoTails",
+    "TIN.Unbalanced",
+    "TIN.UniformFirst",
+    "TIN.UniformSecond",
+    "TIN.Users",
+    "TIN.VarianceKL",
+    "TIN.Variational",
+    "TIN.WeakConstant",
+    "TIN.WeakLaplacian",
+    "TIN.Weighted",
+    "TIN.Weights",
+    "TIN.Wydaeghe",
+    "TIN.ZeroCurve",
+    "TIN.ZeroSplit"
+  ],
+  "schema_version": 1,
+  "targets": [
+    {
+      "module": "TIN.Theorems",
+      "name": "TIN.Theorems.theorem_one"
+    },
+    {
+      "module": "TIN.Theorems",
+      "name": "TIN.Theorems.axis"
+    },
+    {
+      "module": "TIN.Theorems",
+      "name": "TIN.Theorems.theorem_two"
+    },
+    {
+      "module": "TIN.Theorems",
+      "name": "TIN.Theorems.theorem_three"
+    },
+    {
+      "module": "TIN.Theorems",
+      "name": "TIN.Theorems.theorem_four"
+    },
+    {
+      "module": "TIN.Theorems",
+      "name": "TIN.Theorems.theorem_four_lp"
+    },
+    {
+      "module": "TIN.Theorems",
+      "name": "TIN.Theorems.coding"
+    },
+    {
+      "module": "TIN.Theorems",
+      "name": "TIN.Theorems.symmetric_bounds"
+    },
+    {
+      "module": "TIN.Theorems",
+      "name": "TIN.Theorems.asymptotically_sharp"
+    },
+    {
+      "module": "TIN.LemmaOne",
+      "name": "TIN.LemmaOne.comparison"
+    },
+    {
+      "module": "TIN.LemmaOne",
+      "name": "TIN.LemmaOne.fixed_dimension"
+    },
+    {
+      "module": "TIN.LemmaOne",
+      "name": "TIN.LemmaOne.characterization"
+    },
+    {
+      "module": "TIN.GaussianBenchmark",
+      "name": "TIN.GaussianBenchmark.benchmark_iff"
+    },
+    {
+      "module": "TIN.GaussianBenchmark",
+      "name": "TIN.GaussianBenchmark.threshold"
+    },
+    {
+      "module": "TIN.GaussianBenchmark",
+      "name": "TIN.GaussianBenchmark.info_identity"
+    },
+    {
+      "module": "TIN.GaussianBenchmark",
+      "name": "TIN.GaussianBenchmark.strict_witness"
+    },
+    {
+      "module": "TIN.PhysicalTwo",
+      "name": "TIN.PhysicalTwo.proposition_two"
+    },
+    {
+      "module": "TIN.PhysicalTwo",
+      "name": "TIN.PhysicalTwo.lower_endpoint"
+    },
+    {
+      "module": "TIN.PhysicalTwo",
+      "name": "TIN.PhysicalTwo.thresholds"
+    },
+    {
+      "module": "TIN.TransitionAxes",
+      "name": "TIN.TransitionAxes.proposition_three"
+    },
+    {
+      "module": "TIN.TransitionAxes",
+      "name": "TIN.TransitionAxes.contact"
+    },
+    {
+      "module": "TIN.TransitionAxes",
+      "name": "TIN.TransitionAxes.fixed_m"
+    },
+    {
+      "module": "TIN.TransitionAxes",
+      "name": "TIN.TransitionAxes.fixed_power"
+    },
+    {
+      "module": "TIN.TransitionAxes",
+      "name": "TIN.TransitionAxes.fixed_gain"
+    },
+    {
+      "module": "TIN.GeneralPath",
+      "name": "TIN.GeneralPath.proposition4"
+    },
+    {
+      "module": "TIN.GeneralPath",
+      "name": "TIN.GeneralPath.pathBound_encode"
+    },
+    {
+      "module": "TIN.MatrixBoxes",
+      "name": "TIN.MatrixBoxes.corollary_one"
+    },
+    {
+      "module": "TIN.MatrixBoxes",
+      "name": "TIN.MatrixBoxes.corollary_ten"
+    },
+    {
+      "module": "TIN.Rectangles",
+      "name": "TIN.Rectangles.rectangles"
+    },
+    {
+      "module": "TIN.GeneralMixture",
+      "name": "TIN.GeneralMixture.optimal"
+    },
+    {
+      "module": "TIN.GeneralMixture",
+      "name": "TIN.GeneralMixture.sum_deficit"
+    },
+    {
+      "module": "TIN.PathLP",
+      "name": "TIN.PathLP.feasible_iff"
+    },
+    {
+      "module": "TIN.PathLP",
+      "name": "TIN.PathLP.right_limit"
+    },
+    {
+      "module": "TIN.PathLP",
+      "name": "TIN.PathLP.symmetric_iff"
+    },
+    {
+      "module": "TIN.PathLP",
+      "name": "TIN.PathLP.optimal"
+    },
+    {
+      "module": "TIN.KernelCapacity",
+      "name": "TIN.KernelCapacity.capacity_eq"
+    },
+    {
+      "module": "TIN.KernelCapacity",
+      "name": "TIN.KernelCapacity.capacity_eq_lp"
+    },
+    {
+      "module": "TIN.KernelCapacity",
+      "name": "TIN.KernelCapacity.capacity_eq_finite"
+    },
+    {
+      "module": "TIN.KernelLP",
+      "name": "TIN.KernelLP.feasible_iff"
+    },
+    {
+      "module": "TIN.KernelEndpoint",
+      "name": "TIN.KernelEndpoint.no_improvement"
+    },
+    {
+      "module": "TIN.KernelEndpoint",
+      "name": "TIN.KernelEndpoint.weighted_embedding"
+    },
+    {
+      "module": "TIN.SymmetricRows",
+      "name": "TIN.SymmetricRows.characterization"
+    },
+    {
+      "module": "TIN.DimensionWeights",
+      "name": "TIN.DimensionWeights.theorem_three"
+    },
+    {
+      "module": "TIN.Capacity",
+      "name": "TIN.Operational.achieves_tin"
+    },
+    {
+      "module": "TIN.Capacity",
+      "name": "TIN.Operational.outside_disk"
+    },
+    {
+      "module": "TIN.Capacity",
+      "name": "TIN.Operational.exclusion"
+    },
+    {
+      "module": "TIN.Capacity",
+      "name": "TIN.Operational.gaussian_necessary"
+    },
+    {
+      "module": "TIN.BlockCoding",
+      "name": "TIN.BlockCoding.pair"
+    },
+    {
+      "module": "TIN.BlockCoding",
+      "name": "TIN.BlockCoding.boundary_rate"
+    },
+    {
+      "module": "TIN.BlockCoding",
+      "name": "TIN.BlockCoding.full_bound"
+    },
+    {
+      "module": "TIN.BlockCoding",
+      "name": "TIN.BlockCoding.full_rate"
+    },
+    {
+      "module": "TIN.ThresholdInterval",
+      "name": "TIN.ThresholdInterval.optimal_iff_upper"
+    },
+    {
+      "module": "TIN.ThresholdInterval",
+      "name": "TIN.ThresholdInterval.interval"
+    },
+    {
+      "module": "TIN.ThresholdInterval",
+      "name": "TIN.ThresholdInterval.attained"
+    },
+    {
+      "module": "TIN.ThresholdInterval",
+      "name": "TIN.ThresholdInterval.strict_above"
+    },
+    {
+      "module": "TIN.TwoGap",
+      "name": "TIN.TwoGap.thresholds"
+    },
+    {
+      "module": "TIN.TwoGap",
+      "name": "TIN.TwoGap.strict"
+    },
+    {
+      "module": "TIN.TwoGainCompact",
+      "name": "TIN.TwoGainCompact.greatest"
+    },
+    {
+      "module": "TIN.TwoCompact",
+      "name": "TIN.TwoCompact.attained"
+    },
+    {
+      "module": "TIN.AppendixC",
+      "name": "TIN.Cost.uniform_expansion"
+    },
+    {
+      "module": "TIN.AppendixC",
+      "name": "TIN.Cost.localized"
+    },
+    {
+      "module": "TIN.AppendixC",
+      "name": "TIN.Cost.two_level_expansion"
+    },
+    {
+      "module": "TIN.AppendixC",
+      "name": "TIN.Cost.power_advantage"
+    },
+    {
+      "module": "TIN.AppendixC",
+      "name": "TIN.Cost.parameters_near_optimum"
+    },
+    {
+      "module": "TIN.Refinement",
+      "name": "TIN.Refinement.gaussian_expansion"
+    },
+    {
+      "module": "TIN.Refinement",
+      "name": "TIN.Refinement.logarithmic_expansion"
+    },
+    {
+      "module": "TIN.Refinement",
+      "name": "TIN.Refinement.gap_expansion"
+    },
+    {
+      "module": "TIN.SharpBracket",
+      "name": "TIN.SharpBracket.bracket"
+    },
+    {
+      "module": "TIN.FixedPower",
+      "name": "TIN.FixedPower.thresholds"
+    },
+    {
+      "module": "TIN.TableOld",
+      "name": "TIN.TableOld.six_decimals"
+    },
+    {
+      "module": "TIN.TableGaussian",
+      "name": "TIN.TableGaussian.roundings"
+    },
+    {
+      "module": "TIN.TableLogarithmic",
+      "name": "TIN.TableLogarithmic.roundings"
+    },
+    {
+      "module": "TIN.TableWitness",
+      "name": "TIN.TableWitness.gains"
+    },
+    {
+      "module": "TIN.TableWitness",
+      "name": "TIN.TableWitness.logarithmic_margins"
+    },
+    {
+      "module": "TIN.TableWitness",
+      "name": "TIN.TableWitness.supplement"
+    },
+    {
+      "module": "TIN.FiniteCost",
+      "name": "TIN.FiniteCost.measure_minimum"
+    },
+    {
+      "module": "TIN.Generator",
+      "name": "TIN.Generator.poincare"
+    },
+    {
+      "module": "TIN.ActualScores",
+      "name": "TIN.ActualScores.scores"
+    },
+    {
+      "module": "TIN.HeatAnalytic",
+      "name": "TIN.HeatAnalytic.flows"
+    },
+    {
+      "module": "TIN.FiniteEnvelope",
+      "name": "TIN.FiniteEnvelope.envelope_realized"
+    },
+    {
+      "module": "TIN.ScoreReceiver",
+      "name": "TIN.ScoreReceiver.envelopes"
+    },
+    {
+      "module": "TIN.ScoreReceiver",
+      "name": "TIN.ScoreReceiver.full_facts"
+    },
+    {
+      "module": "TIN.PartitionKL",
+      "name": "TIN.PartitionKL.physical_cost_le"
+    },
+    {
+      "module": "TIN.DeterministicKL",
+      "name": "TIN.DeterministicKL.necessary"
+    },
+    {
+      "module": "TIN.MatrixBoxes",
+      "name": "TIN.MatrixBoxes.finite_path"
+    },
+    {
+      "module": "TIN.MatrixBoxes",
+      "name": "TIN.MatrixBoxes.capacity_one"
+    },
+    {
+      "module": "TIN.MatrixBoxes",
+      "name": "TIN.MatrixBoxes.capacity_ten"
+    },
+    {
+      "module": "TIN.FullQuantize",
+      "name": "TIN.FullQuantize.exists_family"
+    },
+    {
+      "module": "TIN.SmoothContinuity",
+      "name": "TIN.SmoothContinuity.entropy_tendsto"
+    },
+    {
+      "module": "TIN.GeneralCurve",
+      "name": "TIN.GeneralCurve.curve_exists"
+    },
+    {
+      "module": "TIN.ZeroCurve",
+      "name": "TIN.ZeroCurve.at_zero"
+    },
+    {
+      "module": "TIN.CertifiedTails",
+      "name": "TIN.CertifiedTails.entries5813"
+    },
+    {
+      "module": "TIN.CertifiedTails",
+      "name": "TIN.CertifiedTails.entries3821"
+    },
+    {
+      "module": "TIN.CertifiedTails",
+      "name": "TIN.CertifiedTails.margin5813"
+    },
+    {
+      "module": "TIN.CertifiedTails",
+      "name": "TIN.CertifiedTails.margin3821"
+    },
+    {
+      "module": "TIN.CertifiedTails",
+      "name": "TIN.CertifiedTails.asymmetric5813"
+    },
+    {
+      "module": "TIN.CertifiedTails",
+      "name": "TIN.CertifiedTails.asymmetric3821"
+    },
+    {
+      "module": "TIN.RampPure",
+      "name": "TIN.RampPure.fails5813"
+    },
+    {
+      "module": "TIN.RampPure",
+      "name": "TIN.RampPure.fails3821"
+    },
+    {
+      "module": "TIN.Opening",
+      "name": "TIN.Opening.zero_gain"
+    },
+    {
+      "module": "TIN.Opening",
+      "name": "TIN.Opening.previous_limit"
+    },
+    {
+      "module": "TIN.Opening",
+      "name": "TIN.Opening.same_pair_opposite_answers"
+    },
+    {
+      "module": "TIN.SingleRow",
+      "name": "TIN.SingleRow.receiver_one"
+    },
+    {
+      "module": "TIN.SingleRow",
+      "name": "TIN.SingleRow.receiver_two"
+    },
+    {
+      "module": "TIN.UniformFirst",
+      "name": "TIN.Cost.uniform_first"
+    },
+    {
+      "module": "TIN.UniformSecond",
+      "name": "TIN.Cost.uniform_second"
+    },
+    {
+      "module": "TIN.StabilitySequence",
+      "name": "TIN.Cost.parameters_near_optimum_sequence"
+    },
+    {
+      "module": "TIN.ProbeBounds",
+      "name": "TIN.ProbeBounds.lower_probe"
+    },
+    {
+      "module": "TIN.ProbeBounds",
+      "name": "TIN.ProbeBounds.upper_probe"
+    },
+    {
+      "module": "TIN.OneEdge",
+      "name": "TIN.OneEdge.chord"
+    },
+    {
+      "module": "TIN.TwoTails",
+      "name": "TIN.TwoTails.embedding"
+    },
+    {
+      "module": "TIN.DeficitIdentity",
+      "name": "TIN.DeficitIdentity.proposition4"
+    },
+    {
+      "module": "TIN.DeficitIdentity",
+      "name": "TIN.DeficitIdentity.full_endpoint"
+    },
+    {
+      "module": "TIN.DeficitIdentity",
+      "name": "TIN.DeficitIdentity.regularity"
+    },
+    {
+      "module": "TIN.FirstTransition",
+      "name": "TIN.FirstTransition.contact_equations"
+    },
+    {
+      "module": "TIN.FirstTransition",
+      "name": "TIN.FirstTransition.identify"
+    },
+    {
+      "module": "TIN.Expurgate",
+      "name": "TIN.Expurgate.subset_peak"
+    },
+    {
+      "module": "TIN.Subcode",
+      "name": "TIN.Subcode.subcode"
+    },
+    {
+      "module": "TIN.Asymptotic",
+      "name": "TIN.Asymptotic.tendsto_P_W"
+    },
+    {
+      "module": "TIN.BalanceMargins",
+      "name": "TIN.BalanceMargins.eventually_beyond"
+    },
+    {
+      "module": "TIN.Balanced",
+      "name": "TIN.Balanced.exists_normalized"
+    },
+    {
+      "module": "TIN.Chord",
+      "name": "TIN.Chord.all_previous_iff_disk"
+    },
+    {
+      "module": "TIN.Controls",
+      "name": "TIN.Controls.wrong_pair"
+    },
+    {
+      "module": "TIN.Converse",
+      "name": "TIN.Converse.test_iff_scalar_rows"
+    },
+    {
+      "module": "TIN.Coordinates",
+      "name": "TIN.Coordinates.test_iff_sorted"
+    },
+    {
+      "module": "TIN.Corner",
+      "name": "TIN.Corner.transfer_one"
+    },
+    {
+      "module": "TIN.Corner",
+      "name": "TIN.Corner.transfer_ten"
+    },
+    {
+      "module": "TIN.Covariance",
+      "name": "TIN.Covariance.opposite_maximizes_both"
+    },
+    {
+      "module": "TIN.Covariance",
+      "name": "TIN.Covariance.exists_commuting_max_logdet"
+    },
+    {
+      "module": "TIN.Deficits",
+      "name": "TIN.Deficits.weighted_capacity_bound"
+    },
+    {
+      "module": "TIN.Edges",
+      "name": "TIN.Edges.correction_isLeast"
+    },
+    {
+      "module": "TIN.Examples",
+      "name": "TIN.Examples.two_level_examples_fail"
+    },
+    {
+      "module": "TIN.Exclusion",
+      "name": "TIN.Exclusion.axis_support_violation"
+    },
+    {
+      "module": "TIN.Fano",
+      "name": "TIN.Fano.finite_fano"
+    },
+    {
+      "module": "TIN.Fibres",
+      "name": "TIN.Fibres.same_projections"
+    },
+    {
+      "module": "TIN.Gaussian",
+      "name": "TIN.Gaussian.diagonal_bound_iff"
+    },
+    {
+      "module": "TIN.KernelDPI",
+      "name": "TIN.KernelDPI.axis_deficit_sum_nonneg"
+    },
+    {
+      "module": "TIN.KnotData",
+      "name": "TIN.KnotData.bounds5813"
+    },
+    {
+      "module": "TIN.KnotData",
+      "name": "TIN.KnotData.bounds3821"
+    },
+    {
+      "module": "TIN.Knots",
+      "name": "TIN.Knots.box_iff"
+    },
+    {
+      "module": "TIN.LogRoot",
+      "name": "TIN.Gaussian.F_threshold"
+    },
+    {
+      "module": "TIN.Logarithmic",
+      "name": "TIN.Logarithmic.symmetric_specialization"
+    },
+    {
+      "module": "TIN.MeasureTails",
+      "name": "TIN.MeasureTails.nonnegative_tails"
+    },
+    {
+      "module": "TIN.Model",
+      "name": "TIN.Model.theorem_one"
+    },
+    {
+      "module": "TIN.Model",
+      "name": "TIN.Model.axis"
+    },
+    {
+      "module": "TIN.Necessity",
+      "name": "TIN.Necessity.closed_of_diagonal"
+    },
+    {
+      "module": "TIN.PathCheck",
+      "name": "TIN.PathCheck.geometry5813"
+    },
+    {
+      "module": "TIN.PathCheck",
+      "name": "TIN.PathCheck.geometry3821"
+    },
+    {
+      "module": "TIN.Projection",
+      "name": "TIN.Projection.test_witness"
+    },
+    {
+      "module": "TIN.Projection",
+      "name": "TIN.Projection.excluded_improvement"
+    },
+    {
+      "module": "TIN.Projection",
+      "name": "TIN.Projection.classification"
+    },
+    {
+      "module": "TIN.PurePairs",
+      "name": "TIN.PurePairs.fails5813"
+    },
+    {
+      "module": "TIN.PurePairs",
+      "name": "TIN.PurePairs.fails3821"
+    },
+    {
+      "module": "TIN.RealKnots",
+      "name": "TIN.RealKnots.mixture_inf_strict"
+    },
+    {
+      "module": "TIN.Regions",
+      "name": "TIN.Regions.diagonal"
+    },
+    {
+      "module": "TIN.Scaling",
+      "name": "TIN.Scaling.box_transfer"
+    },
+    {
+      "module": "TIN.Sharp",
+      "name": "TIN.Sharp.deterministic_iff"
+    },
+    {
+      "module": "TIN.Smooth",
+      "name": "TIN.Sharp.smooth_interpolation"
+    },
+    {
+      "module": "TIN.Suffix",
+      "name": "TIN.Suffix.sound"
+    },
+    {
+      "module": "TIN.Support",
+      "name": "TIN.Support.supports_iff_not_improvable"
+    },
+    {
+      "module": "TIN.Symmetric",
+      "name": "TIN.Symmetric.theorem_two"
+    },
+    {
+      "module": "TIN.Tails",
+      "name": "TIN.Tails.atomic_duality"
+    },
+    {
+      "module": "TIN.Tangent",
+      "name": "TIN.Tangent.beyond_iff"
+    },
+    {
+      "module": "TIN.Threshold",
+      "name": "TIN.Threshold.strict_thresholds"
+    },
+    {
+      "module": "TIN.Threshold",
+      "name": "TIN.Threshold.tendsto_P_W_div_P_G"
+    },
+    {
+      "module": "TIN.TimeDivision",
+      "name": "TIN.TimeDivision.exists_strict_td_gain_iff"
+    },
+    {
+      "module": "TIN.Transition",
+      "name": "TIN.Transition.jensen"
+    },
+    {
+      "module": "TIN.TwoLevels",
+      "name": "TIN.TwoLevels.feasible_iff"
+    },
+    {
+      "module": "TIN.Unbalanced",
+      "name": "TIN.Unbalanced.exists_normalized"
+    },
+    {
+      "module": "TIN.Weights",
+      "name": "TIN.Weights.coefficients_iff"
+    },
+    {
+      "module": "TIN.Weighted",
+      "name": "TIN.Weighted.theorem_three"
+    },
+    {
+      "module": "TIN.AdditiveMI",
+      "name": "TIN.AdditiveMI.mutualInfo_eq"
+    },
+    {
+      "module": "TIN.BlockBooks",
+      "name": "TIN.BlockBooks.one_shot"
+    },
+    {
+      "module": "TIN.BlockBudget",
+      "name": "TIN.BlockBudget.budget"
+    },
+    {
+      "module": "TIN.BlockFlatten",
+      "name": "TIN.BlockFlatten.unnoise"
+    },
+    {
+      "module": "TIN.BlockInfo",
+      "name": "TIN.BlockInfo.moment"
+    },
+    {
+      "module": "TIN.BlockLLN",
+      "name": "TIN.BlockLLN.upper"
+    },
+    {
+      "module": "TIN.BlockMean",
+      "name": "TIN.BlockMean.entropy_difference_nonneg"
+    },
+    {
+      "module": "TIN.BlockScore",
+      "name": "TIN.BlockScore.miss_tendsto"
+    },
+    {
+      "module": "TIN.Boxes",
+      "name": "TIN.Boxes.capacity_ten"
+    },
+    {
+      "module": "TIN.BridgeDecoder",
+      "name": "TIN.BridgeDecoder.error_eq"
+    },
+    {
+      "module": "TIN.BridgeSupport",
+      "name": "TIN.BridgeSupport.commonSupport"
+    },
+    {
+      "module": "TIN.CapacityTail",
+      "name": "TIN.CapacityTail.inputs_capacity_eq"
+    },
+    {
+      "module": "TIN.ChannelLaw",
+      "name": "TIN.ChannelLaw.centered_block_bound"
+    },
+    {
+      "module": "TIN.CodeAchieve",
+      "name": "TIN.CodeAchieve.sharing"
+    },
+    {
+      "module": "TIN.CodeBooks",
+      "name": "TIN.CodeBooks.map_triple_swap"
+    },
+    {
+      "module": "TIN.CodeBudget",
+      "name": "TIN.CodeBudget.budget"
+    },
+    {
+      "module": "TIN.CodeConcat",
+      "name": "TIN.CodeConcat.concat"
+    },
+    {
+      "module": "TIN.CodeMiss",
+      "name": "TIN.CodeMiss.miss"
+    },
+    {
+      "module": "TIN.CodeScore",
+      "name": "TIN.CodeScore.unit_moment"
+    },
+    {
+      "module": "TIN.CodeShare",
+      "name": "TIN.CodeShare.sharing"
+    },
+    {
+      "module": "TIN.Coercive",
+      "name": "TIN.Coercive.comparison_minimum"
+    },
+    {
+      "module": "TIN.CompactDensity",
+      "name": "TIN.CompactDensity.approx"
+    },
+    {
+      "module": "TIN.Comparison",
+      "name": "TIN.Comparison.receiver_of_paths"
+    },
+    {
+      "module": "TIN.Competitor",
+      "name": "TIN.Competitor.physical_mse"
+    },
+    {
+      "module": "TIN.Contraction",
+      "name": "TIN.Contraction.condExp_bounds"
+    },
+    {
+      "module": "TIN.Cost",
+      "name": "TIN.Cost.half_gain"
+    },
+    {
+      "module": "TIN.CostBase",
+      "name": "TIN.Cost.base_limit"
+    },
+    {
+      "module": "TIN.CostFirst",
+      "name": "TIN.Cost.first_sequence"
+    },
+    {
+      "module": "TIN.CostLocal",
+      "name": "TIN.Cost.localized_of_uniform"
+    },
+    {
+      "module": "TIN.CostM",
+      "name": "TIN.Cost.M_limit"
+    },
+    {
+      "module": "TIN.CostMono",
+      "name": "TIN.CostMono.power_down"
+    },
+    {
+      "module": "TIN.CostScale",
+      "name": "TIN.Cost.scale_remainder"
+    },
+    {
+      "module": "TIN.CostSecond",
+      "name": "TIN.Cost.second_expansion"
+    },
+    {
+      "module": "TIN.CostUniform",
+      "name": "TIN.Cost.uniform_of_sequences"
+    },
+    {
+      "module": "TIN.CostZ",
+      "name": "TIN.Cost.Z_limit"
+    },
+    {
+      "module": "TIN.Crossover",
+      "name": "TIN.Crossover.crossover"
+    },
+    {
+      "module": "TIN.DecoderDPI",
+      "name": "TIN.DecoderDPI.processing"
+    },
+    {
+      "module": "TIN.DiagonalSufficiency",
+      "name": "TIN.DiagonalSufficiency.theorem_three"
+    },
+    {
+      "module": "TIN.Dual",
+      "name": "TIN.Dual.log_stationarity"
+    },
+    {
+      "module": "TIN.Encoding",
+      "name": "TIN.Encoding.theorem_two"
+    },
+    {
+      "module": "TIN.Endpoint",
+      "name": "TIN.Endpoint.arbitrary_input"
+    },
+    {
+      "module": "TIN.EntropyKL",
+      "name": "TIN.EntropyKL.axis_block_bound"
+    },
+    {
+      "module": "TIN.Envelope",
+      "name": "TIN.Comparison.receiver_of_envelopes"
+    },
+    {
+      "module": "TIN.EnvelopeCost",
+      "name": "TIN.EnvelopeCost.regularity"
+    },
+    {
+      "module": "TIN.EnvelopeReceiver",
+      "name": "TIN.EnvelopeReceiver.full_facts"
+    },
+    {
+      "module": "TIN.FiniteInput",
+      "name": "TIN.FiniteInput.represent"
+    },
+    {
+      "module": "TIN.FiniteKernel",
+      "name": "TIN.FiniteKernel.weakReference"
+    },
+    {
+      "module": "TIN.FinitePadding",
+      "name": "TIN.FinitePadding.capacity_le"
+    },
+    {
+      "module": "TIN.FiniteReceiver",
+      "name": "TIN.FiniteReceiver.centered_block_bound"
+    },
+    {
+      "module": "TIN.GaussianDet",
+      "name": "TIN.GaussianDet.entropy_bound_iff"
+    },
+    {
+      "module": "TIN.GaussianTest",
+      "name": "TIN.GaussianTest.stein"
+    },
+    {
+      "module": "TIN.Gram",
+      "name": "TIN.Gram.observation_pairing"
+    },
+    {
+      "module": "TIN.GridCoverage",
+      "name": "TIN.GridCoverage.transfer3821"
+    },
+    {
+      "module": "TIN.Heat",
+      "name": "TIN.Heat.value_antitoneOn"
+    },
+    {
+      "module": "TIN.HeatBoundary",
+      "name": "TIN.HeatBoundary.weighted_integrable"
+    },
+    {
+      "module": "TIN.HeatBounds",
+      "name": "TIN.HeatBounds.uniform_log"
+    },
+    {
+      "module": "TIN.HeatEstimates",
+      "name": "TIN.HeatEstimates.domination"
+    },
+    {
+      "module": "TIN.HeatFlow",
+      "name": "TIN.HeatFlow.canonical_flows"
+    },
+    {
+      "module": "TIN.HeatFlux",
+      "name": "TIN.HeatFlux.flux_pair"
+    },
+    {
+      "module": "TIN.HeatLimit",
+      "name": "TIN.HeatLimit.final_white"
+    },
+    {
+      "module": "TIN.HeatPrediction",
+      "name": "TIN.HeatPrediction.predictedNorm_project"
+    },
+    {
+      "module": "TIN.Hessian",
+      "name": "TIN.Hessian.minimizer_unique"
+    },
+    {
+      "module": "TIN.InteriorCurve",
+      "name": "TIN.InteriorCurve.interior"
+    },
+    {
+      "module": "TIN.Interpolation",
+      "name": "TIN.Interpolation.transfer3821"
+    },
+    {
+      "module": "TIN.LocalData",
+      "name": "TIN.LocalData.local_of_scores"
+    },
+    {
+      "module": "TIN.LocalReceiver",
+      "name": "TIN.LocalReceiver.full_facts"
+    },
+    {
+      "module": "TIN.LogCoordinates",
+      "name": "TIN.LogCoordinates.power_iff"
+    },
+    {
+      "module": "TIN.LowerSC",
+      "name": "TIN.Endpoint.lowerSemicontinuous_D"
+    },
+    {
+      "module": "TIN.MainResults",
+      "name": "TIN.MainResults.theorem_three"
+    },
+    {
+      "module": "TIN.Martingale",
+      "name": "TIN.Martingale.gradient_increment"
+    },
+    {
+      "module": "TIN.MatrixContinuity",
+      "name": "TIN.MatrixContinuity.boundary"
+    },
+    {
+      "module": "TIN.MatrixCurve",
+      "name": "TIN.MatrixCurve.chain"
+    },
+    {
+      "module": "TIN.MatrixDiagonal",
+      "name": "TIN.MatrixDiagonal.offdiag"
+    },
+    {
+      "module": "TIN.MatrixKL",
+      "name": "TIN.MatrixKL.gram_path"
+    },
+    {
+      "module": "TIN.MatrixMI",
+      "name": "TIN.MatrixMI.gram_path_within"
+    },
+    {
+      "module": "TIN.MatrixMono",
+      "name": "TIN.MatrixMono.mono"
+    },
+    {
+      "module": "TIN.MatrixProductLaw",
+      "name": "TIN.MatrixProductLaw.add"
+    },
+    {
+      "module": "TIN.MatrixTerminal",
+      "name": "TIN.MatrixTerminal.terminal"
+    },
+    {
+      "module": "TIN.MessageCount",
+      "name": "TIN.MessageCount.exists_counts"
+    },
+    {
+      "module": "TIN.Mixture",
+      "name": "TIN.Mixture.noAtoms3821"
+    },
+    {
+      "module": "TIN.Mollify",
+      "name": "TIN.Mollify.approximate"
+    },
+    {
+      "module": "TIN.NormMoments",
+      "name": "TIN.NormMoments.centered_moment"
+    },
+    {
+      "module": "TIN.Observation",
+      "name": "TIN.Observation.finite_input_second"
+    },
+    {
+      "module": "TIN.Operational",
+      "name": "TIN.Operational.axis_pair"
+    },
+    {
+      "module": "TIN.Padding",
+      "name": "TIN.Padding.padding"
+    },
+    {
+      "module": "TIN.PathIntegral",
+      "name": "TIN.PathIntegral.mixture_bound"
+    },
+    {
+      "module": "TIN.PhysicalCode",
+      "name": "TIN.PhysicalCode.trial_realizes"
+    },
+    {
+      "module": "TIN.PhysicalDiagonal",
+      "name": "TIN.PhysicalDiagonal.theorem_three"
+    },
+    {
+      "module": "TIN.Pinsker",
+      "name": "TIN.Pinsker.endpoint"
+    },
+    {
+      "module": "TIN.Posterior",
+      "name": "TIN.Posterior.block_mmse_order"
+    },
+    {
+      "module": "TIN.Profiles",
+      "name": "TIN.Profiles.deficit3821"
+    },
+    {
+      "module": "TIN.Quantize",
+      "name": "TIN.Quantize.receiver_of_finite"
+    },
+    {
+      "module": "TIN.RampEntries",
+      "name": "TIN.RampData.lower_entries"
+    },
+    {
+      "module": "TIN.RampLibrary",
+      "name": "TIN.RampData.library_bound"
+    },
+    {
+      "module": "TIN.RampPath",
+      "name": "TIN.RampData.path_bound"
+    },
+    {
+      "module": "TIN.RampSegment",
+      "name": "TIN.RampData.segment_bound"
+    },
+    {
+      "module": "TIN.RampSort",
+      "name": "TIN.RampData.sorted_sound"
+    },
+    {
+      "module": "TIN.RampSweep",
+      "name": "TIN.RampData.from_sweep"
+    },
+    {
+      "module": "TIN.RampTables",
+      "name": "TIN.RampData.cross3821"
+    },
+    {
+      "module": "TIN.RandomCode",
+      "name": "TIN.RandomCode.deterministic"
+    },
+    {
+      "module": "TIN.RankOne",
+      "name": "TIN.RankOne.full_endpoint"
+    },
+    {
+      "module": "TIN.RateBound",
+      "name": "TIN.RateBound.axis_capacity_le"
+    },
+    {
+      "module": "TIN.RatePair",
+      "name": "TIN.RatePair.split"
+    },
+    {
+      "module": "TIN.Rescale",
+      "name": "TIN.Rescale.transition"
+    },
+    {
+      "module": "TIN.ResidualGram",
+      "name": "TIN.ResidualGram.block_gram"
+    },
+    {
+      "module": "TIN.RestrictDecoder",
+      "name": "TIN.RestrictDecoder.exists_decoder"
+    },
+    {
+      "module": "TIN.Reveal",
+      "name": "TIN.Reveal.bound"
+    },
+    {
+      "module": "TIN.ScalarMMSE",
+      "name": "TIN.ScalarMMSE.smoothing"
+    },
+    {
+      "module": "TIN.ScalarNormalize",
+      "name": "TIN.ScalarNormalize.curve_entropy"
+    },
+    {
+      "module": "TIN.Score",
+      "name": "TIN.GroundState.caccioppoli"
+    },
+    {
+      "module": "TIN.ScoreAlgebra",
+      "name": "TIN.ScoreAlgebra.weighted"
+    },
+    {
+      "module": "TIN.ScoreEnergy",
+      "name": "TIN.ScoreEnergy.weighted"
+    },
+    {
+      "module": "TIN.ScoreStationary",
+      "name": "TIN.ScoreStationary.scalar"
+    },
+    {
+      "module": "TIN.Separation",
+      "name": "TIN.Separation.ten_no_admissible"
+    },
+    {
+      "module": "TIN.Smoothing",
+      "name": "TIN.Smoothing.convex_of_mmse"
+    },
+    {
+      "module": "TIN.Spectrum",
+      "name": "TIN.Spectrum.covariance_threshold"
+    },
+    {
+      "module": "TIN.Stationary",
+      "name": "TIN.Stationary.minimizes"
+    },
+    {
+      "module": "TIN.Stein",
+      "name": "TIN.Stein.second"
+    },
+    {
+      "module": "TIN.TableLog",
+      "name": "TIN.TableLog.log_upper"
+    },
+    {
+      "module": "TIN.TestDensity",
+      "name": "TIN.TestDensity.posterior_component"
+    },
+    {
+      "module": "TIN.ThresholdDecoder",
+      "name": "TIN.ThresholdDecoder.trial_realizes"
+    },
+    {
+      "module": "TIN.ThresholdShift",
+      "name": "TIN.ThresholdShift.admissible_downward"
+    },
+    {
+      "module": "TIN.TwoComparison",
+      "name": "TIN.TwoComparison.capacity_of_lower_endpoint"
+    },
+    {
+      "module": "TIN.TwoDown",
+      "name": "TIN.TwoDown.log_down"
+    },
+    {
+      "module": "TIN.TwoOpen",
+      "name": "TIN.TwoOpen.gain"
+    },
+    {
+      "module": "TIN.TwoOutput",
+      "name": "TIN.TwoOutput.profile_eq"
+    },
+    {
+      "module": "TIN.Users",
+      "name": "TIN.Users.le_sumCapacity_of_ne_zero"
+    },
+    {
+      "module": "TIN.VarianceKL",
+      "name": "TIN.VarianceKL.change"
+    },
+    {
+      "module": "TIN.Variational",
+      "name": "TIN.Variational.gaussian_tilt_minimizes"
+    },
+    {
+      "module": "TIN.WeakConstant",
+      "name": "TIN.WeakConstant.cutoff"
+    },
+    {
+      "module": "TIN.WeakLaplacian",
+      "name": "TIN.WeakLaplace.approximate"
+    },
+    {
+      "module": "TIN.ZeroSplit",
+      "name": "TIN.ZeroSplit.split_le"
+    },
+    {
+      "module": "TIN.Wydaeghe",
+      "name": "TIN.Wydaeghe.cited_first_branch"
+    },
+    {
+      "module": "TIN.Wydaeghe",
+      "name": "TIN.Wydaeghe.eventual"
+    },
+    {
+      "module": "TIN.Wydaeghe",
+      "name": "TIN.Wydaeghe.first_branch"
+    },
+    {
+      "module": "TIN.Wydaeghe",
+      "name": "TIN.Wydaeghe.threshold_expansion"
+    },
+    {
+      "module": "TIN.Wydaeghe",
+      "name": "TIN.Wydaeghe.gap_expansion"
+    },
+    {
+      "module": "TIN.Wydaeghe",
+      "name": "TIN.Wydaeghe.gap_limit"
+    },
+    {
+      "module": "TIN.Wydaeghe",
+      "name": "TIN.Wydaeghe.upper"
+    },
+    {
+      "module": "TIN.Users",
+      "name": "TIN.Users.mem_sum"
+    },
+    {
+      "module": "TIN.AsymmetricSlack",
+      "name": "TIN.AsymmetricSlack.parameters"
+    },
+    {
+      "module": "TIN.AsymmetricSlack",
+      "name": "TIN.AsymmetricSlack.bounds"
+    },
+    {
+      "module": "TIN.AsymmetricSlack",
+      "name": "TIN.AsymmetricSlack.roundings"
+    },
+    {
+      "module": "TIN.AsymmetricSlack",
+      "name": "TIN.AsymmetricSlack.signs"
+    },
+    {
+      "module": "TIN.AsymmetricSlack",
+      "name": "TIN.AsymmetricSlack.weights"
+    },
+    {
+      "module": "TIN.AsymmetricSlack",
+      "name": "TIN.AsymmetricSlack.channel_test"
+    },
+    {
+      "module": "TIN.RatioStrict",
+      "name": "TIN.RatioStrict.phi_ratio_strict"
+    },
+    {
+      "module": "TIN.RatioStrict",
+      "name": "TIN.RatioStrict.strictAntiOn"
+    },
+    {
+      "module": "TIN.StrictIntegral",
+      "name": "TIN.StrictIntegral.kernel_lt"
+    },
+    {
+      "module": "TIN.StrictIntegral",
+      "name": "TIN.StrictIntegral.integral_lt"
+    },
+    {
+      "module": "TIN.StrictIntegral",
+      "name": "TIN.StrictIntegral.integral_lt_of_pi_lt"
+    },
+    {
+      "module": "TIN.StrictIntegral",
+      "name": "TIN.StrictIntegral.comparisons_lt_of_pi_lt"
+    },
+    {
+      "module": "TIN.ProjectionConsequences",
+      "name": "TIN.ProjectionConsequences.classification"
+    },
+    {
+      "module": "TIN.ProjectionConsequences",
+      "name": "TIN.ProjectionConsequences.triangle"
+    },
+    {
+      "module": "TIN.ProjectionConsequences",
+      "name": "TIN.ProjectionConsequences.triangle_physical"
+    },
+    {
+      "module": "TIN.ProjectionConsequences",
+      "name": "TIN.ProjectionConsequences.same_boundaries"
+    },
+    {
+      "module": "TIN.ProjectionConsequences",
+      "name": "TIN.ProjectionConsequences.improvement_only_mixed"
+    },
+    {
+      "module": "TIN.PsiEndpoint",
+      "name": "TIN.PsiEndpoint.at_zero"
+    },
+    {
+      "module": "TIN.PsiEndpoint",
+      "name": "TIN.PsiEndpoint.at_one"
+    },
+    {
+      "module": "TIN.PsiEndpoint",
+      "name": "TIN.PsiEndpoint.characterization"
+    }
+  ]
+}

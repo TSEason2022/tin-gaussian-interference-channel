@@ -1,0 +1,20 @@
+name = "TIN"
+version = "1.0.0"
+defaultTargets = ["TIN"]
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "TIN"
+
+[[require]]
+name = "Six"
+git = "https://github.com/rwydaegh/sum-capacity.git"
+rev = "99a22b02118beac3b9d047be315c71d2b9b12c79"
+subDir = "formal/six/lean"
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"

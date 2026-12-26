@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.lean linguist-language=Lean
+TIN/KnotData.lean linguist-generated
+TIN/PathData.lean linguist-generated
+TIN/PurePairs.lean linguist-generated
+evidence/** linguist-generated
+certificates/** -text
+reference/SHA256SUMS -text
