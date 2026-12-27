@@ -5,7 +5,9 @@
 >
 > **Curated by Shuo Tan and Syed A. Jafar** · Supplemental material for [arXiv:2612.33640](https://arxiv.org/abs/2612.33640)
 >
-> Building on the universal quarter-disk criterion in the original article, Shuo Tan explored possible extensions through successive exchanges with GPT-6.2 and GPT-6.3 Astra. The curators have not verified the proposed extensions, proof strategies or derivations in the [AI-generated supplemental material](Tan-Jafar-Beyond-the-Quarter-Disk.pdf).
+> The authors established the universal quarter-disk criterion for TIN optimality in [\[6\]](https://arxiv.org/abs/2612.33640). To facilitate further investigation of possible extensions, they curated this AI-generated supplemental material from a series of guided exchanges with GPT-6.2 and GPT-6.3 Astra.
+>
+> The curators have not verified the proposed extensions, proof strategies or derivations in the [AI-generated supplemental material](Tan-Jafar-Beyond-the-Quarter-Disk.pdf).
 >
 > Lean 4 checked the proofs of the [formal statements labeled Theorems 1–4](../lean/TIN/Theorems.lean#L24-L85). This check does not establish that the formal statements capture every intended assumption or that every step in the written proofs is valid.
 >
