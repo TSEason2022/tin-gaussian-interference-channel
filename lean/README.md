@@ -1,6 +1,6 @@
 # Treating Interference as Noise Beyond the Quarter Disk in the Two-User Gaussian Interference Channel
 
-> **Note.** Shuo Tan and Syed A. Jafar curated AI-generated suggestions for extending their universal quarter-disk criterion. The proposed extensions remain unverified by the curators. Lean checks the formal proofs under the definitions and assumptions encoded in the files.
+> **Note.** The authors established the universal quarter-disk criterion for TIN optimality in [\[6\]](https://arxiv.org/abs/2612.33640). To facilitate further investigation of possible extensions, they curated this AI-generated supplemental material from a series of guided exchanges with GPT-6.2 and GPT-6.3 Astra. The proposed extensions remain unverified by the curators. Lean checks the formal proofs under the definitions and assumptions encoded in the files.
 
 **Lean companion** · Curated by Shuo Tan and Syed A. Jafar · University of California, Irvine
 
