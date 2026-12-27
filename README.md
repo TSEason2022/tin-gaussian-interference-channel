@@ -1,29 +1,29 @@
 # When is treating interference as noise optimal?
 
-**Shuo Tan and Syed A. Jafar** · University of California, Irvine
+[Original arXiv article](https://arxiv.org/abs/2612.33640) by Shuo Tan and Syed A. Jafar · University of California, Irvine
 
-> [!IMPORTANT]
-> **AI use and verification status of the long paper**
+> [!NOTE]
+> **Provenance and disclaimer for the [AI-generated supplemental material](papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf)**
 >
-> **Curated by Shuo Tan and Syed A. Jafar** · Supplemental material for [arXiv:2612.33640](https://arxiv.org/abs/2612.33640)
+> Shuo Tan and Syed A. Jafar established the universal quarter-disk criterion in the [original article](https://arxiv.org/abs/2612.33640). Shuo Tan guided the exploration of possible extensions through successive exchanges with GPT-6.2 and GPT-6.3 Astra. Both researchers curated the resulting material for further investigation.
 >
-> Under the authors’ guidance, GPT-6.2 and GPT-6.3 Astra generated the exploratory extensions in the [long paper](papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf). **The authors have not completed a full manual review of the paper.**
+> **The curators have not verified the proposed extensions, proof strategies or derivations.** AI-generated arguments may omit assumptions, overlook boundary cases or contain logical or algebraic errors. Please check the claims and citations independently.
 >
-> Lean 4 checked the proofs of the [formal statements corresponding to Theorems 1–4](lean/TIN/Theorems.lean#L24-L85). This check does not establish that the formal statements capture every intended assumption or that every step in the written proofs is valid.
->
-> AI-generated arguments can contain subtle logical gaps, unstated assumptions, errors in boundary cases, or invalid algebraic steps. References and citations in the original AI output have not been independently verified. Please check them against the primary sources before relying on them.
+> Lean 4 checked the proofs of the [formal statements labeled Theorems 1–4](lean/TIN/Theorems.lean#L24-L85) under the assumptions encoded in Lean. The correspondence with the written claims still requires independent review. [Scope of the checks](docs/Verification.md#supplemental-material)
 
 [Theorem statements](docs/Results.md) · [Derivations](docs/Derivations.md) · [Lean proofs](lean/TIN/Theorems.lean) · [Verification record](docs/Verification.md) · [BibTeX](CITATION.bib)
 
 In the real two-user Gaussian interference channel, treating interference as noise (TIN) is optimal when independent full-power Gaussian codebooks and single-user decoding achieve **sum capacity**.
 
-Two channels can have **the same reduced parameters and opposite answers**. We classify the parameter pairs for which TIN is optimal on every compatible channel, on some but not all, or on none. We then ask what can be proved when the actual powers and gains are known.
+Two channels can have **the same reduced parameters and opposite answers**. The supplemental material proposes a classification of parameter pairs according to whether TIN is optimal on every compatible channel, on some but not all, or on none. It also explores tests for specified powers and gains.
 
 | Work | Read or reproduce | Persistent identifier |
 |---|---|---|
 | The universal quarter disk | [Original arXiv PDF · 13 pages](papers/arxiv-2612.33640v1.pdf) | [arXiv:2612.33640v1](https://arxiv.org/abs/2612.33640v1) |
-| Beyond the quarter disk | [Long paper · 26 pages](papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf) · [Review status](docs/Verification.md) | [10.5281/zenodo.25643817](https://doi.org/10.5281/zenodo.25643817) |
-| Lean 4 formalization | [Browse](lean/) · [Download ZIP](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/download/v1.0/TIN-Lean.zip) | [10.5281/zenodo.25643783](https://doi.org/10.5281/zenodo.25643783) |
+| Beyond the quarter disk | [Supplemental material · 26 pages](papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf) · [Review status](docs/Verification.md) | [10.5281/zenodo.25643817](https://doi.org/10.5281/zenodo.25643817) |
+| Lean 4 formalization | [Browse](lean/) · [v1.0 ZIP](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/download/v1.0/TIN-Lean.zip) | [10.5281/zenodo.25643783](https://doi.org/10.5281/zenodo.25643783) |
+
+The GitHub PDF includes the updated notice on page 26. The files attached to the immutable release v1.0 predate this clarification.
 
 ## 1. What do two reduced parameters determine?
 
@@ -40,7 +40,7 @@ For unit direct gains and noise variances, write $Y_i=X_i+h_{ij}X_j+Z_i$ and $u_
 | Every compatible channel | $u_1^2+u_2^2\le 1$ |
 | At least one compatible channel | $\min(u_1,u_2)<1$ or $\max(u_1,u_2)<\sqrt e$ |
 
-The [earlier paper](https://doi.org/10.48550/arXiv.2612.33640), reference [6] in the long paper, established the dark quarter disk, including its arc. The long paper establishes the second row. The light region contains both outcomes. The hatched region includes its dashed boundary. On either axis the answer changes directly from **Every** to **None** just beyond the unit intercept.
+The [original arXiv article](https://doi.org/10.48550/arXiv.2612.33640) established the dark quarter disk, including its arc. The second row is the proposed extension in the supplemental material. The light region contains both outcomes. The hatched region includes its dashed boundary. On either axis the answer changes directly from **Every** to **None** just beyond the unit intercept.
 
 **Why keep the individual powers and gains?** The weighted comparisons of Theorem 3 already recover both boundaries. A stronger sufficient condition can certify additional channels [only in the mixed region](lean/TIN/ProjectionConsequences.lean#L70-L99).
 
@@ -85,7 +85,7 @@ The [derivations](docs/Derivations.md) explain how nonnegative tails replace exa
 
 ## What has been verified?
 
-**Lean 4 verified the formal proofs corresponding to Theorems 1–4.** The [recorded run](lean/evidence/summary.json) passed 21 of 21 steps. It indexed 2,421 named results in 239 TIN modules and inspected 331 selected statements. [Kernel replay](lean/evidence/kernel.log) matched 36,681 logical declarations across 1,408 modules. The [verification guide](docs/Verification.md) separates Lean proofs, finite arithmetic checks and the mathematical review needed to match the formal statements to the manuscript.
+**Lean 4 checked the formal proofs labeled Theorems 1–4.** The [recorded run](lean/evidence/summary.json) passed 21 of 21 steps. It indexed 2,421 named results in 239 TIN modules and inspected 331 selected statements. [Kernel replay](lean/evidence/kernel.log) matched 36,681 logical declarations across 1,408 modules. The [verification guide](docs/Verification.md) separates Lean proofs, finite arithmetic checks and the mathematical review needed to match the formal statements to the supplemental material.
 
 The four main theorems do not invoke [Wydaeghe’s sum-capacity theorem](https://doi.org/10.5281/zenodo.25436840). A [separate refinement](lean/TIN/Wydaeghe.lean#L66-L89) uses it to identify the true TIN threshold with the Gaussian benchmark for sufficiently small positive symmetric gains.
 
@@ -100,7 +100,7 @@ lake exe cache get
 sh ./check.sh
 ```
 
-Open `lean/index.html` locally for the interactive diagram or `lean/evidence/Index.html` for the searchable theorem index. The [paper guide](lean/docs/Paper.md) maps individual statements to the formal proofs. The [reproduction guide](lean/docs/Reproduce.md) explains the reports and the trusted dependencies.
+Open `lean/index.html` locally for the interactive diagram or `lean/evidence/Index.html` for the searchable theorem index. The [section guide](lean/docs/Paper.md) maps individual statements to the formal proofs. The [reproduction guide](lean/docs/Reproduce.md) explains the reports and the trusted dependencies.
 
 </details>
 
@@ -108,4 +108,4 @@ Open `lean/index.html` locally for the interactive diagram or `lean/evidence/Ind
 
 Use the identifier of the work you cite. [BibTeX](CITATION.bib) · [Citation metadata](CITATION.cff) · [Release v1.0](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/tag/v1.0) · [Archive and checksums](docs/Archive.md)
 
-**Both papers and their figures remain under copyright. All rights reserved.** Original code is under [MIT](lean/LICENSE). Original project documentation and standalone diagrams are under [CC BY 4.0](lean/LICENSE-CC-BY-4.0.txt). See [license scope](LICENSE.md) and [third-party notices](lean/THIRD_PARTY.md).
+**The original article, the supplemental material and their figures remain under copyright. All rights reserved.** Original code is under [MIT](lean/LICENSE). Original project documentation and standalone diagrams are under [CC BY 4.0](lean/LICENSE-CC-BY-4.0.txt). See [license scope](LICENSE.md) and [third-party notices](lean/THIRD_PARTY.md).
