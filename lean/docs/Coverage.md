@@ -2,13 +2,14 @@
 
 The [reference fingerprints](../reference/SHA256SUMS) identify the original PDF, single-file LaTeX source and Overleaf archive used for the [section guide](Paper.md). To verify the three originals, use the filenames listed in the manifest and run `shasum -a 256 -c /path/to/reference/SHA256SUMS` from the directory containing them.
 
-The checksums below refer to copies of the [supplemental material on Zenodo](https://doi.org/10.5281/zenodo.25643817). The GitHub PDF carries a revised disclaimer on its final page.
+The checksums below refer to copies of the [supplemental material on Zenodo](https://doi.org/10.5281/zenodo.25643817). The revised notice on page 26 distinguishes the original result, the AI-generated extensions and the scope of the Lean checks.
 
 To check the PDF, run `shasum -a 256 /path/to/downloaded.pdf` and compare the result with the appropriate digest.
 
 | Zenodo PDF | SHA-256 |
 |---|---|
-| Archived copy with the DOI beneath the title | `8fb827de637fbcfa22e23d22030cf0ae46230c9715354b354af2ac74193a3265` |
+| Revised provenance and disclaimer on page 26 | `80dc4229e34e47a9881e264511406d7f1dae5fa577a273b7fccaf8f32b517402` |
+| Earlier copy with the DOI beneath the title | `8fb827de637fbcfa22e23d22030cf0ae46230c9715354b354af2ac74193a3265` |
 | Curator names and disclaimer, before the title-page DOI | `70203d1c29cbd8e75be464b5fbd32a29f7a8683d420ac21b35f06080caa42da5` |
 | Disclaimer before curator names | `d71ea4d25c208108de0c3918d95ed3c1a91cbffd130ff5468bff3f892089da54` |
 | Revised acknowledgment only | `be01232f43d786391e30e8b699ea980f15fb371416b68df7a22e3ca40174333b` |
