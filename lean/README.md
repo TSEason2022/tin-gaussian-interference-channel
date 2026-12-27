@@ -4,7 +4,7 @@
 
 **Lean companion** · Curated by Shuo Tan and Syed A. Jafar · University of California, Irvine
 
-Lean 4.36.0 · [Supplemental material](https://github.com/TSEason2022/tin-gaussian-interference-channel/blob/main/papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf) · [Download the v1.0 proofs (ZIP)](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/download/v1.0/TIN-Lean.zip)
+Lean 4.36.0 · [Supplemental material](https://github.com/TSEason2022/tin-gaussian-interference-channel/blob/main/papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf) · [Download the Lean package (v1.0.1 ZIP)](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/download/v1.0.1/TIN-Lean.zip)
 
 [Main results](docs/Results.md) · [Lean statements](TIN/Theorems.lean) · [Guide to Lean proofs](docs/Paper.md) · [Reproduce the checks](docs/Reproduce.md)
 
@@ -51,7 +51,7 @@ The four main results have proofs independent of Wydaeghe [10]. The [refined wea
 
 ## Read or reproduce the verification
 
-[Download the proof archive](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/download/v1.0/TIN-Lean.zip) and extract it. Open `index.html` locally to explore the diagram, or `evidence/Index.html` to search theorem statements, source locations and axioms. Both pages work offline.
+[Download the v1.0.1 proof archive](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/download/v1.0.1/TIN-Lean.zip) and extract it. Open `index.html` locally to explore the diagram, or `evidence/Index.html` to search theorem statements, source locations and axioms. Both pages work offline.
 
 With Git, Elan and Python 3.12 available, run these commands from the project directory.
 
