@@ -8,7 +8,7 @@ To check the PDF, run `shasum -a 256 /path/to/downloaded.pdf` and compare the re
 
 | Zenodo PDF | SHA-256 |
 |---|---|
-| Revised provenance and disclaimer on page 26 | `80dc4229e34e47a9881e264511406d7f1dae5fa577a273b7fccaf8f32b517402` |
+| Revised provenance and disclaimer on page 26 | `70a8e73b835a484866cce43776b919ac806b1acbb63d0611914e181144dd1620` |
 | Earlier copy with the DOI beneath the title | `8fb827de637fbcfa22e23d22030cf0ae46230c9715354b354af2ac74193a3265` |
 | Curator names and disclaimer, before the title-page DOI | `70203d1c29cbd8e75be464b5fbd32a29f7a8683d420ac21b35f06080caa42da5` |
 | Disclaimer before curator names | `d71ea4d25c208108de0c3918d95ed3c1a91cbffd130ff5468bff3f892089da54` |
