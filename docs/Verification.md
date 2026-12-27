@@ -1,4 +1,4 @@
-# Verification record for v1.0
+# Verification record for v1.0.1
 
 ## Supplemental material
 
@@ -14,7 +14,7 @@ The authors established the universal quarter-disk criterion for TIN optimality 
 
 ## Software and evidence
 
-The [Zenodo software archive](https://doi.org/10.5281/zenodo.25643783) passed all 21 verification steps on replay. The GitHub project tag `v1.0` identifies the research record. This project uses [`TIN.Theorems`](../lean/TIN/Theorems.lean) as the main module and preserves the mathematical statements of the deposited formalization. The verification reports below refer to the project sources.
+The [Zenodo software archive](https://doi.org/10.5281/zenodo.25643783) preserves its recorded 21-step verification run. GitHub v1.0.1 corrects the documentation and includes the revised supplemental PDF. It preserves the Lean sources, certificates and recorded evidence from the GitHub project. This project uses [`TIN.Theorems`](../lean/TIN/Theorems.lean) as the main module and preserves the mathematical statements of the deposited formalization. The verification reports below refer to the project sources.
 
 ## Which statements were checked in Lean?
 
@@ -34,7 +34,7 @@ The four main theorems do not invoke Wydaeghe’s small-gain capacity theorem. T
 
 ## How to reproduce the checks
 
-Start at the root of a clean checkout of `v1.0` with Git, a POSIX shell, Elan and Python 3.12. Keep Python assertions enabled. The first run needs network access. Preserve the [Lake manifest](../lean/lake-manifest.json).
+Start at the root of a clean checkout of `v1.0.1` with Git, a POSIX shell, Elan and Python 3.12. Keep Python assertions enabled. The first run needs network access. Preserve the [Lake manifest](../lean/lake-manifest.json).
 
 ```sh
 cd lean
