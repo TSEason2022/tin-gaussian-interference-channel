@@ -4,7 +4,7 @@
 
 **Curated by Shuo Tan and Syed A. Jafar** · See the disclaimer on page 26 of the [GitHub PDF](../papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf).
 
-GPT-6.2 and GPT-6.3 Astra generated [*Treating Interference as Noise Beyond the Quarter Disk in the Two-User Gaussian Interference Channel*](../papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf) for readers interested in exploring possible extensions of the [original arXiv article](https://arxiv.org/abs/2612.33640v1). The curators have not verified the supplemental material and claim no credit for the proposed extensions.
+The [original arXiv article](https://arxiv.org/abs/2612.33640v1) by Shuo Tan and Syed A. Jafar established the universal quarter-disk criterion. Shuo Tan guided the exploration of possible extensions through successive exchanges with GPT-6.2 and GPT-6.3 Astra. Both researchers curated the [AI-generated supplemental material](../papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf) for further investigation. They have not verified the proposed extensions, proof strategies or derivations.
 
 **What Lean checked.** Lean 4 checked the proofs of the [formal statements labeled Theorems 1–4](../lean/TIN/Theorems.lean#L24-L85) under the definitions and hypotheses encoded in the formalization. Some formal proofs use different intermediate arguments from those in the supplemental material.
 

@@ -20,7 +20,7 @@ Use [SHA256SUMS](../SHA256SUMS) for the files in this checkout. The following di
 |---|---|
 | arXiv PDF, v1 | `28ca8d05c4930cd642da7a25a0f8226d7d7e63213f40faceb981ec76e154a44f` |
 | Zenodo PDF, before the GitHub disclaimer revision | `8fb827de637fbcfa22e23d22030cf0ae46230c9715354b354af2ac74193a3265` |
-| Supplemental PDF with the revised notice on page 26 | `3cb9f3b8d22c3d9024561ea4a3d22aba0198aebca809331981b5a5539b123ed7` |
+| Supplemental PDF with the revised notice on page 26 | `80dc4229e34e47a9881e264511406d7f1dae5fa577a273b7fccaf8f32b517402` |
 | GitHub PDF, before the disclaimer revision | `ebd9a00289e3febcfb91bb5843f725304e1719c38c45220f1ca91771f26d3ad7` |
 | Zenodo PDF, curator line without a title-page DOI | `70203d1c29cbd8e75be464b5fbd32a29f7a8683d420ac21b35f06080caa42da5` |
 | GitHub PDF, curator line with the earlier DOI styling | `e142dbc68ade757b7388c0fcf9dc514d8a20ca6bcf3d2491c7b793370964f0a6` |
