@@ -21,9 +21,9 @@ Two channels can have **the same reduced parameters and opposite answers**. The 
 |---|---|---|
 | The universal quarter disk | [Original arXiv PDF · 13 pages](papers/arxiv-2612.33640v1.pdf) | [arXiv:2612.33640v1](https://arxiv.org/abs/2612.33640v1) |
 | Beyond the quarter disk | [Supplemental material · 26 pages](papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf) · [Review status](docs/Verification.md) | [10.5281/zenodo.25643817](https://doi.org/10.5281/zenodo.25643817) |
-| Lean 4 formalization | [Browse](lean/) · [v1.0 ZIP](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/download/v1.0/TIN-Lean.zip) | [10.5281/zenodo.25643783](https://doi.org/10.5281/zenodo.25643783) |
+| Lean 4 formalization | [Browse](lean/) · [Download v1.0.1 ZIP](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/download/v1.0.1/TIN-Lean.zip) | [10.5281/zenodo.25643783](https://doi.org/10.5281/zenodo.25643783) |
 
-The GitHub PDF includes the updated notice on page 26. The files attached to the immutable release v1.0 predate this clarification.
+Use [v1.0.1](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/tag/v1.0.1) for the current supplemental PDF and Lean package. It corrects the attribution and verification notices in v1.0. The Lean sources and recorded checks are unchanged.
 
 ## 1. What do two reduced parameters determine?
 
@@ -106,6 +106,6 @@ Open `lean/index.html` locally for the interactive diagram or `lean/evidence/Ind
 
 ## Citation and rights
 
-Use the identifier of the work you cite. [BibTeX](CITATION.bib) · [Citation metadata](CITATION.cff) · [Release v1.0](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/tag/v1.0) · [Archive and checksums](docs/Archive.md)
+Use the identifier of the work you cite. [BibTeX](CITATION.bib) · [Citation metadata](CITATION.cff) · [Release v1.0.1](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/tag/v1.0.1) · [Archive and checksums](docs/Archive.md)
 
 **The original article, the supplemental material and their figures remain under copyright. All rights reserved.** Original code is under [MIT](lean/LICENSE). Original project documentation and standalone diagrams are under [CC BY 4.0](lean/LICENSE-CC-BY-4.0.txt). See [license scope](LICENSE.md) and [third-party notices](lean/THIRD_PARTY.md).
