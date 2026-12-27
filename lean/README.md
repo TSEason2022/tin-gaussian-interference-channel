@@ -1,9 +1,12 @@
 # Treating Interference as Noise Beyond the Quarter Disk in the Two-User Gaussian Interference Channel
 
-**Shuo Tan and Syed A. Jafar** · University of California, Irvine  
-Lean 4.36.0 · [Read the paper](https://doi.org/10.5281/zenodo.25643817) · [Download the proofs (ZIP)](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/download/v1.0/TIN-Lean.zip)
+> **Note.** The AI-generated supplemental material is shared for readers who wish to explore the suggestions independently. The curators have not verified the material and claim no credit for the proposed results or proofs. Lean checks only the proofs of the statements as encoded in the companion files.
 
-[Main results](docs/Results.md) · [Lean statements](TIN/Theorems.lean) · [Paper to proof](docs/Paper.md) · [Reproduce the checks](docs/Reproduce.md)
+**Lean companion** · Curated by Shuo Tan and Syed A. Jafar · University of California, Irvine
+
+Lean 4.36.0 · [Supplemental material](https://github.com/TSEason2022/tin-gaussian-interference-channel/blob/main/papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf) · [Download the v1.0 proofs (ZIP)](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/download/v1.0/TIN-Lean.zip)
+
+[Main results](docs/Results.md) · [Lean statements](TIN/Theorems.lean) · [Guide to Lean proofs](docs/Paper.md) · [Reproduce the checks](docs/Reproduce.md)
 
 ## One point, two answers
 
@@ -61,15 +64,15 @@ This project edition names the main module `TIN.Theorems`. The [Zenodo deposit](
 
 The [recorded run](evidence/summary.json) passed all 21 steps. It indexed 2,421 named results in 239 TIN modules and inspected 331 selected statements. [Joint kernel replay](evidence/kernel.log) matched all 36,681 logical declarations across 1,408 TIN, Six and Letters modules. The transitive axiom set was `propext`, `Classical.choice` and `Quot.sound`. The Lean toolchain, mathlib and its dependencies remain trusted.
 
-The [paper guide](docs/Paper.md) identifies alternative proof routes and computed figure values. The [arithmetic checks](evidence/finite.json) and interactive diagram are separate from the Lean proofs. Matching the formal statements to the intended manuscript claims requires mathematical review.
+The [section guide](docs/Paper.md) identifies alternative proof routes and computed figure values. The [arithmetic checks](evidence/finite.json) and interactive diagram are separate from the Lean proofs. Matching the formal statements to the claims in the supplemental material requires mathematical review.
 
 ## Citation and reuse
 
-Cite Shuo Tan and Syed A. Jafar in the order given in [CITATION.cff](CITATION.cff). The paper and its formalization have separate identifiers.
+[CITATION.cff](CITATION.cff) identifies the software. The supplemental material has a separate DOI.
 
 | Work | Version DOI | Terms |
 |---|---|---|
-| Preprint | [10.5281/zenodo.25643817](https://doi.org/10.5281/zenodo.25643817) | All rights reserved, including the manuscript figures |
+| Supplemental material | [10.5281/zenodo.25643817](https://doi.org/10.5281/zenodo.25643817) | All rights reserved, including the figures in the PDF |
 | Lean companion | [10.5281/zenodo.25643783](https://doi.org/10.5281/zenodo.25643783) | [MIT](LICENSE) for original code · [CC BY 4.0](LICENSE-CC-BY-4.0.txt) for original documentation and diagrams |
 
-See [Copyright and licensing](COPYRIGHT.md) for the scope of each license and an attribution example. [Third-party sources](THIRD_PARTY.md) retain their own terms. The [file inventory](SHA256SUMS) covers this release. The [paper guide](docs/Paper.md) distinguishes the original manuscript fingerprints from the deposited PDF.
+See [Copyright and licensing](COPYRIGHT.md) for the scope of each license and an attribution example. [Third-party sources](THIRD_PARTY.md) retain their own terms. The [file inventory](SHA256SUMS) covers this release. The [section guide](docs/Paper.md) distinguishes the original file fingerprints from the deposited PDF.

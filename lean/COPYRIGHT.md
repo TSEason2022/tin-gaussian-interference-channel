@@ -18,16 +18,16 @@ When sharing this material, credit the creators, retain the applicable notices, 
 
 > Adapted from Shuo Tan and Syed A. Jafar, [TIN Lean companion](https://doi.org/10.5281/zenodo.25643783), © 2026 The TIN Lean contributors, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Colors and labels changed.
 
-## Manuscript · All rights reserved
+## Supplemental material · All rights reserved
 
-The [long paper](https://doi.org/10.5281/zenodo.25643817), *Treating Interference as Noise Beyond the Quarter Disk in the Two-User Gaussian Interference Channel*, is a separate work. Its copyright remains with the respective rights holders. The licenses above exclude the manuscript, its source, text and figures. Public access to the PDF grants no additional reuse license. Applicable statutory exceptions and any separate permissions remain in effect.
+The [supplemental material](https://doi.org/10.5281/zenodo.25643817), *Treating Interference as Noise Beyond the Quarter Disk in the Two-User Gaussian Interference Channel*, is a separate work. Its copyright remains with the respective rights holders. The licenses above exclude the supplemental material, its source, text and figures. Public access to the PDF grants no additional reuse license. Applicable statutory exceptions and any separate permissions remain in effect.
 
 ## Third-party material and provenance
 
 [Third-party material](THIRD_PARTY.md) remains subject to its own terms. In particular, the licenses above do not extend to separately fetched packages or excerpts owned by others. This notice makes no exclusive claim to mathematical facts, ideas or methods.
 
-The [paper guide](docs/Paper.md) identifies the paper versions. The [source lock](source-lock.json) identifies the verification inputs. Use [CITATION.cff](CITATION.cff) for the author order and version identifiers.
+The [section guide](docs/Paper.md) identifies the reference files. The [source lock](source-lock.json) identifies the verification inputs. Use [CITATION.cff](CITATION.cff) for the software citation.
 
 ## Research tools
 
-The acknowledgment records assistance from GPT-6.2 and GPT-6.3 Astra with literature review, proof development, figure plotting and manuscript editing, especially in the appendices. The authors take responsibility for the formulation, proof strategy and correctness of the mathematical results. AI tools also assisted with Lean implementation, checking and preparation of this companion. Lean checks the formal statements under the [recorded assumptions](docs/Coverage.md). Readers should assess the correspondence with the manuscript separately.
+GPT-6.2 and GPT-6.3 Astra generated the supplemental material. The curators have not verified the suggestions and claim no credit for them. AI tools also assisted with this Lean companion. Lean checks formal proofs under the [recorded assumptions](docs/Coverage.md). Readers should independently check how the formal statements correspond to the supplemental material.
