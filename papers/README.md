@@ -5,7 +5,7 @@
 >
 > **Curated by Shuo Tan and Syed A. Jafar** · Supplemental material for [arXiv:2612.33640](https://arxiv.org/abs/2612.33640)
 >
-> GPT-6.2 and GPT-6.3 Astra generated the [supplemental material](Tan-Jafar-Beyond-the-Quarter-Disk.pdf) for readers interested in exploring possible extensions. The curators have not verified this material and claim no credit for the proposed extensions.
+> Building on the universal quarter-disk criterion in the original article, Shuo Tan explored possible extensions through successive exchanges with GPT-6.2 and GPT-6.3 Astra. The curators have not verified the proposed extensions, proof strategies or derivations in the [AI-generated supplemental material](Tan-Jafar-Beyond-the-Quarter-Disk.pdf).
 >
 > Lean 4 checked the proofs of the [formal statements labeled Theorems 1–4](../lean/TIN/Theorems.lean#L24-L85). This check does not establish that the formal statements capture every intended assumption or that every step in the written proofs is valid.
 >
