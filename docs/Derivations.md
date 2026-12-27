@@ -1,10 +1,10 @@
 # From a rate comparison to a sum-capacity proof
 
-[AI use and verification status of the long paper](Verification.md#scope-of-verification-for-the-long-paper)
+[AI-generated supplemental material · Disclaimer and scope of the Lean checks](Verification.md#supplemental-material)
 
 Two channels can have identical reduced parameters and opposite answers to the TIN question. A better achievable rate settles the negative case. The positive case requires an upper bound valid for every admissible code.
 
-Equation numbers refer to the [long paper](https://doi.org/10.5281/zenodo.25643817). The links below identify formal statements and supporting proofs. The [proof map](../lean/docs/Paper.md) records differences between the written and formal arguments.
+Equation numbers refer to the [supplemental material](https://doi.org/10.5281/zenodo.25643817). The links below identify formal statements and supporting proofs. The [proof map](../lean/docs/Paper.md) records differences between the written and formal arguments.
 
 ## 1. Two channels at the same point
 

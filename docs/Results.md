@@ -1,8 +1,8 @@
 # When does treating interference as noise achieve sum capacity?
 
-Shuo Tan and Syed A. Jafar · [Earlier paper](https://arxiv.org/abs/2612.33640v1) · [Long paper](https://doi.org/10.5281/zenodo.25643817) · [Lean archive](https://doi.org/10.5281/zenodo.25643783)
+Shuo Tan and Syed A. Jafar · [Original arXiv article](https://arxiv.org/abs/2612.33640v1) · [Supplemental material](https://doi.org/10.5281/zenodo.25643817) · [Lean archive](https://doi.org/10.5281/zenodo.25643783)
 
-[AI use and verification status of the long paper](Verification.md#scope-of-verification-for-the-long-paper)
+[AI-generated supplemental material · Disclaimer and scope of the Lean checks](Verification.md#supplemental-material)
 
 **What can two numbers tell us about an entire family of channels?** Theorem 1 determines whether treating interference as noise (TIN) achieves sum capacity on all, some or none of the channels with a given pair of reduced parameters. For a specified channel, Theorem 2 gives a single logarithmic test under symmetry, Theorem 3 characterizes the weighted entropy comparisons for general powers and gains, and Theorem 4 extends the converse by mixing comparisons.
 
@@ -27,7 +27,7 @@ Fix the cross-gain signs and vary the powers and gain magnitudes while keeping $
 | Every compatible channel | $u_1^2+u_2^2\le 1$ |
 | At least one compatible channel | $\min(u_1,u_2)<1$ or $\max(u_1,u_2)<\sqrt e$ |
 
-The [earlier Theorem 1](https://arxiv.org/abs/2612.33640v1) established the closed quarter disk. The long paper answers the second question. Where only the second test passes, TIN is optimal on one channel and time division strictly improves on TIN on another. Where both fail, TIN is optimal on none. On either axis, both answers are affirmative exactly up to and including the unit intercept. The two weighted comparisons of Theorem 3 recover the same regions when the weights may depend on the channel.
+The [earlier Theorem 1](https://arxiv.org/abs/2612.33640v1) established the closed quarter disk. The supplemental material proposes the second criterion. Where only the second test passes, TIN is optimal on one channel and time division strictly improves on TIN on another. Where both fail, TIN is optimal on none. On either axis, both answers are affirmative exactly up to and including the unit intercept. The two weighted comparisons of Theorem 3 recover the same regions when the weights may depend on the channel.
 
 **Why the distinction matters.** Under symmetry, $P_i=P$ and $|h_{ij}|=g$. Both rows below have $u_1=u_2=g(1+g^2P)=1$.
 
@@ -143,4 +143,4 @@ This includes asymmetric channels and zero cross gains. At both symmetric corner
 
 ## Verification scope
 
-The [recorded check](../lean/evidence/summary.json) covers the formal statements of Theorems 1–4. None uses Wydaeghe’s small-gain capacity theorem. A [separate refinement](../lean/TIN/Wydaeghe.lean) uses that theorem to identify the Gaussian benchmark with $P_\star$ for sufficiently small positive gains, without specifying a numerical cutoff. The [proof map](../lean/docs/Paper.md) separates formal proofs, auxiliary calculations and plotted values. Matching each formal statement to the manuscript remains a mathematical judgment.
+The [recorded check](../lean/evidence/summary.json) covers the formal statements of Theorems 1–4. None uses Wydaeghe’s small-gain capacity theorem. A [separate refinement](../lean/TIN/Wydaeghe.lean) uses that theorem to identify the Gaussian benchmark with $P_\star$ for sufficiently small positive gains, without specifying a numerical cutoff. The [proof map](../lean/docs/Paper.md) separates formal proofs, auxiliary calculations and plotted values. Whether the Lean statements match the claims in the supplemental material requires independent review.
