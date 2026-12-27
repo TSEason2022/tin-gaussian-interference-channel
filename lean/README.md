@@ -1,6 +1,6 @@
 # Treating Interference as Noise Beyond the Quarter Disk in the Two-User Gaussian Interference Channel
 
-> **Note.** The AI-generated supplemental material is shared for readers who wish to explore the suggestions independently. The curators have not verified the material and claim no credit for the proposed results or proofs. Lean checks only the proofs of the statements as encoded in the companion files.
+> **Note.** Shuo Tan and Syed A. Jafar curated AI-generated suggestions for extending their universal quarter-disk criterion. The proposed extensions remain unverified by the curators. Lean checks the formal proofs under the definitions and assumptions encoded in the files.
 
 **Lean companion** · Curated by Shuo Tan and Syed A. Jafar · University of California, Irvine
 

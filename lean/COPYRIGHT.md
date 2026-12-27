@@ -30,4 +30,4 @@ The [section guide](docs/Paper.md) identifies the reference files. The [source l
 
 ## Research tools
 
-GPT-6.2 and GPT-6.3 Astra generated the supplemental material. The curators have not verified the suggestions and claim no credit for them. AI tools also assisted with this Lean companion. Lean checks formal proofs under the [recorded assumptions](docs/Coverage.md). Readers should independently check how the formal statements correspond to the supplemental material.
+Shuo Tan guided the exploration through successive exchanges with GPT-6.2 and GPT-6.3 Astra. Shuo Tan and Syed A. Jafar curated the AI-generated supplemental material for further investigation. They have not verified the proposed extensions or derivations. AI tools also assisted with this Lean companion. Lean checks formal proofs under the [recorded assumptions](docs/Coverage.md). Readers should independently check how the formal statements correspond to the supplemental material.
