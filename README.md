@@ -5,7 +5,7 @@
 > [!NOTE]
 > **Provenance and disclaimer for the [AI-generated supplemental material](papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf)**
 >
-> Shuo Tan and Syed A. Jafar established the universal quarter-disk criterion in the [original article](https://arxiv.org/abs/2612.33640). Shuo Tan guided the exploration of possible extensions through successive exchanges with GPT-6.2 and GPT-6.3 Astra. Both researchers curated the resulting material for further investigation.
+> The authors established the universal quarter-disk criterion for TIN optimality in [\[6\]](https://arxiv.org/abs/2612.33640). To facilitate further investigation of possible extensions, they curated this AI-generated supplemental material from a series of guided exchanges with GPT-6.2 and GPT-6.3 Astra.
 >
 > **The curators have not verified the proposed extensions, proof strategies or derivations.** AI-generated arguments may omit assumptions, overlook boundary cases or contain logical or algebraic errors. Please check the claims and citations independently.
 >
