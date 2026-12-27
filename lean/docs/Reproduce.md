@@ -27,6 +27,6 @@ For Lean checks alone, run `sh ./check.sh --lean-only`. This still uses Python b
 
 ## Scope
 
-The replay checks the combined axiom inventory against `propext`, `Classical.choice` and `Quot.sound`. The Lean toolchain, mathlib and its dependencies remain trusted. See [Coverage](Coverage.md) for the correspondence between formal statements and the paper.
+The replay checks the combined axiom inventory against `propext`, `Classical.choice` and `Quot.sound`. The Lean toolchain, mathlib and its dependencies remain trusted. See [Coverage](Coverage.md) for the scope of the checks.
 
-Keep only [SHA256SUMS](../reference/SHA256SUMS) in `reference/`. The verifier checks the three manuscript fingerprints in this manifest. The original manuscript files are stored separately from the Lean package, so `paper_files_verified: false` is expected. See [Coverage](Coverage.md) for the SHA-256 digest of the PDF deposited on Zenodo.
+Keep only [SHA256SUMS](../reference/SHA256SUMS) in `reference/`. The verifier checks the three reference fingerprints in this manifest. The original reference files are stored separately from the Lean package, so `paper_files_verified: false` is expected. See [Coverage](Coverage.md) for the recorded digests of the Zenodo PDFs.

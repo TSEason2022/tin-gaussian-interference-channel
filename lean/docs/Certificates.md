@@ -1,6 +1,6 @@
 # Replaying the finite certificates
 
-The [certificate directory](../certificates/) contains the original verification files for the paper. [The replay driver](../scripts/replay.py) runs the ten original Python programs. Its report records a separate arithmetic check. It produces no Lean proof terms and requires no Lean installation.
+The [certificate directory](../certificates/) contains the original verification files for the supplemental material. [The replay driver](../scripts/replay.py) runs the ten original Python programs. Its report records a separate arithmetic check. It produces no Lean proof terms and requires no Lean installation.
 
 ## Reproduce the audit
 
@@ -38,7 +38,7 @@ The lower bound applies to the minimum of $\overline A(\xi)$ and $\overline A(\x
 | `scaled_indices.py` | Check endpoint scaling and transmitter indices on two unequal channels, including 16 sampled tail values. The samples serve as regression checks. |
 | `table.py` | Bracket four gain thresholds at six powers to check rounding to six decimal places. Check three additional signs and the asymmetric weight example. |
 | `separation.py` | Enclose the tangent values and slopes of $\Gamma$ at $s_*=1$ and $s_*=3/2$ for the respective corners in Appendix B. |
-| `fixedgain.py` | Verify eight scalar probes bounding the transition in Proposition 3. The manuscript supplies uniqueness and monotonicity. |
+| `fixedgain.py` | Verify eight scalar probes bounding the transition in Proposition 3. The supplemental material treats uniqueness and monotonicity separately. |
 | `extensions.py` | Recheck four asymmetric slacks, 24 rounded thresholds, the transition signs and the two exclusions using rational logarithm bounds. |
 | `twolevel.py` | Verify two strictly positive margins and a negative logarithmic margin at each of $(100,0.20970)$, $(1000,0.10655)$, $(10000,0.05192)$ and $(1230,0.1)$. |
 
