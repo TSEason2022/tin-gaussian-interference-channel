@@ -3,9 +3,9 @@
 > [!IMPORTANT]
 > **AI-generated supplemental material**
 >
-> **Curated by Shuo Tan and Syed A. Jafar** · Supplemental material for [arXiv:2612.33640](https://arxiv.org/abs/2612.33640)
+> **Curated by Shuo Tan and Syed A. Jafar** · Supplemental material for [arXiv:2612.33640](https://arxiv.org/abs/2612.33640v2)
 >
-> The authors established the universal quarter-disk criterion for TIN optimality in [\[6\]](https://arxiv.org/abs/2612.33640). To facilitate further investigation of possible extensions, they curated this AI-generated supplemental material from a series of guided exchanges with GPT-6.2 and GPT-6.3 Astra.
+> The authors established the universal quarter-disk criterion for TIN optimality in [\[6\]](https://arxiv.org/abs/2612.33640v2). To facilitate further investigation of possible extensions, they curated this AI-generated supplemental material from a series of guided exchanges with GPT-6.2 and GPT-6.3 Astra.
 >
 > The curators have not verified the proposed extensions, proof strategies or derivations in the [AI-generated supplemental material](Tan-Jafar-Beyond-the-Quarter-Disk.pdf).
 >
@@ -23,6 +23,6 @@ The revised disclaimer appears on page 26 of the GitHub PDF. The PDF attached to
 
 ## Original arXiv article
 
-[*An Exact Universal Noisy-Interference Region in Reduced Parameters for the Two-User Gaussian Interference Channel*](arxiv-2612.33640v1.pdf) · [arXiv:2612.33640v1](https://arxiv.org/abs/2612.33640v1)
+[*An Exact Universal Noisy-Interference Region in Reduced Parameters for the Two-User Gaussian Interference Channel*](arxiv-2612.33640v2.pdf) · [arXiv:2612.33640v2](https://arxiv.org/abs/2612.33640v2)
 
-The disclosure above applies only to the supplemental material. The arXiv PDF is the unmodified original download.
+The disclosure above applies only to the supplemental material. The 15-page PDF is the unmodified arXiv v2 download of 29 December 2026.
