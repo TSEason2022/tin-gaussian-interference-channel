@@ -1,10 +1,10 @@
 # Treating Interference as Noise Beyond the Quarter Disk in the Two-User Gaussian Interference Channel
 
-> **Note.** The authors established the universal quarter-disk criterion for TIN optimality in [\[6\]](https://arxiv.org/abs/2612.33640). To facilitate further investigation of possible extensions, they curated this AI-generated supplemental material from a series of guided exchanges with GPT-6.2 and GPT-6.3 Astra. The proposed extensions remain unverified by the curators. Lean checks the formal proofs under the definitions and assumptions encoded in the files.
+> **Note.** The authors established the universal quarter-disk criterion for TIN optimality in [\[6\]](https://arxiv.org/abs/2612.33640v2). To facilitate further investigation of possible extensions, they curated this AI-generated supplemental material from a series of guided exchanges with GPT-6.2 and GPT-6.3 Astra. The proposed extensions remain unverified by the curators. Lean checks the formal proofs under the definitions and assumptions encoded in the files.
 
 **Lean companion** · Curated by Shuo Tan and Syed A. Jafar · University of California, Irvine
 
-Lean 4.36.0 · [Supplemental material](https://github.com/TSEason2022/tin-gaussian-interference-channel/blob/main/papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf) · [Download the Lean package (v1.0.1 ZIP)](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/download/v1.0.1/TIN-Lean.zip)
+Lean 4.36.0 · [Supplemental material](https://github.com/TSEason2022/tin-gaussian-interference-channel/blob/main/papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf) · [Download the Lean package (v1.0.2 ZIP)](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/download/v1.0.2/TIN-Lean.zip)
 
 [Main results](docs/Results.md) · [Lean statements](TIN/Theorems.lean) · [Guide to Lean proofs](docs/Paper.md) · [Reproduce the checks](docs/Reproduce.md)
 
@@ -27,7 +27,7 @@ For positive powers, unit direct gains and unit noise variances, fix the cross-g
 
 <p align="center"><img width="410" src="regions.svg" alt="Every channel in the closed quarter disk, both outcomes in the light region, no channel in the hatched region or beyond either unit intercept on the axes. The point (1,1) lies in the light region."></p>
 
-* **Every** · The dark quarter disk $u_1^2+u_2^2\le 1$ includes its arc. [Tan and Jafar, reference 6](https://arxiv.org/abs/2612.33640v1) established this universal region.
+* **Every** · The dark quarter disk $u_1^2+u_2^2\le 1$ includes its arc. [Tan and Jafar, Theorem 1 in arXiv v2](https://arxiv.org/abs/2612.33640v2) established this universal region.
 * **Some** · In the light region, one can find both a TIN-optimal channel and a channel where time division improves the sum rate. The point $(1,1)$ gives the two examples above.
 * **None** · The hatched region includes its dashed boundary. On either axis the answer changes directly from every to none just beyond the unit intercept.
 
@@ -51,7 +51,7 @@ The four main results have proofs independent of Wydaeghe [10]. The [refined wea
 
 ## Read or reproduce the verification
 
-[Download the v1.0.1 proof archive](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/download/v1.0.1/TIN-Lean.zip) and extract it. Open `index.html` locally to explore the diagram, or `evidence/Index.html` to search theorem statements, source locations and axioms. Both pages work offline.
+[Download the v1.0.2 proof archive](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/download/v1.0.2/TIN-Lean.zip) and extract it. Open `index.html` locally to explore the diagram, or `evidence/Index.html` to search theorem statements, source locations and axioms. Both pages work offline.
 
 With Git, Elan and Python 3.12 available, run these commands from the project directory.
 

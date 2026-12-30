@@ -12,7 +12,7 @@ Copyright © 2026. All rights reserved by the respective rights holders.
 
 Both PDFs in `papers/`, their source files, and their text and figures are excluded from the software and documentation licenses. This includes the PDFs distributed with the GitHub release. Cite the source you use and obtain permission from the relevant rights holders for uses that require it. Existing permissions and statutory exceptions remain in effect.
 
-- [An Exact Universal Noisy-Interference Region in Reduced Parameters for the Two-User Gaussian Interference Channel](https://arxiv.org/abs/2612.33640v1) · arXiv:2612.33640v1. The [non-exclusive arXiv distribution license](https://arxiv.org/licenses/nonexclusive-distrib/1.0/) remains in effect.
+- [An Exact Universal Noisy-Interference Region in Reduced Parameters for the Two-User Gaussian Interference Channel](https://arxiv.org/abs/2612.33640v2) · arXiv:2612.33640v2. The [non-exclusive arXiv distribution license](https://arxiv.org/licenses/nonexclusive-distrib/1.0/) remains in effect.
 - [Treating Interference as Noise Beyond the Quarter Disk in the Two-User Gaussian Interference Channel](https://doi.org/10.5281/zenodo.25643817) · Zenodo 25643817.
 
 The arXiv PDF is unmodified. The AI-generated supplemental material identifies its archival record beneath the title. Public access to the repository and release does not grant additional rights in either document.

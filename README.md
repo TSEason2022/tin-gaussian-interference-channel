@@ -1,11 +1,11 @@
 # When is treating interference as noise optimal?
 
-[Original arXiv article](https://arxiv.org/abs/2612.33640) by Shuo Tan and Syed A. Jafar · University of California, Irvine
+[Original arXiv article · v2](https://arxiv.org/abs/2612.33640v2) by Shuo Tan and Syed A. Jafar · University of California, Irvine
 
 > [!NOTE]
 > **Provenance and disclaimer for the [AI-generated supplemental material](papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf)**
 >
-> The authors established the universal quarter-disk criterion for TIN optimality in [\[6\]](https://arxiv.org/abs/2612.33640). To facilitate further investigation of possible extensions, they curated this AI-generated supplemental material from a series of guided exchanges with GPT-6.2 and GPT-6.3 Astra.
+> The authors established the universal quarter-disk criterion for TIN optimality in [\[6\]](https://arxiv.org/abs/2612.33640v2). To facilitate further investigation of possible extensions, they curated this AI-generated supplemental material from a series of guided exchanges with GPT-6.2 and GPT-6.3 Astra.
 >
 > **The curators have not verified the proposed extensions, proof strategies or derivations.** AI-generated arguments may omit assumptions, overlook boundary cases or contain logical or algebraic errors. Please check the claims and citations independently.
 >
@@ -19,11 +19,11 @@ Two channels can have **the same reduced parameters and opposite answers**. The 
 
 | Work | Read or reproduce | Persistent identifier |
 |---|---|---|
-| The universal quarter disk | [Original arXiv PDF · 13 pages](papers/arxiv-2612.33640v1.pdf) | [arXiv:2612.33640v1](https://arxiv.org/abs/2612.33640v1) |
+| The universal quarter disk | [arXiv v2 PDF · 15 pages](papers/arxiv-2612.33640v2.pdf) | [arXiv:2612.33640v2](https://arxiv.org/abs/2612.33640v2) |
 | Beyond the quarter disk | [Supplemental material · 26 pages](papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf) · [Review status](docs/Verification.md) | [10.5281/zenodo.25643817](https://doi.org/10.5281/zenodo.25643817) |
-| Lean 4 formalization | [Browse](lean/) · [Download v1.0.1 ZIP](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/download/v1.0.1/TIN-Lean.zip) | [10.5281/zenodo.25643783](https://doi.org/10.5281/zenodo.25643783) |
+| Lean 4 formalization | [Browse](lean/) · [Download v1.0.2 ZIP](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/download/v1.0.2/TIN-Lean.zip) | [10.5281/zenodo.25643783](https://doi.org/10.5281/zenodo.25643783) |
 
-Use [v1.0.1](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/tag/v1.0.1) for the current supplemental PDF and Lean package. It corrects the attribution and verification notices in v1.0. The Lean sources and recorded checks are unchanged.
+[Release v1.0.2](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/tag/v1.0.2) includes the 29 December 2026 revision of the original article. Its reference [8] points to the supplemental material. The supplemental PDF, Lean proof sources and recorded checks are unchanged from v1.0.1.
 
 ## 1. What do two reduced parameters determine?
 
@@ -60,7 +60,7 @@ $$
 
 ![Symmetric thresholds in the reduced parameter u. The logarithmic sufficient threshold approaches square root of e, while the earlier sufficient threshold approaches one.](figures/thresholds.svg)
 
-*The shaded band shows the gain over the [earlier sufficient test](https://arxiv.org/abs/2612.33640v1) $u^2+gu\le1$. Both curves are sufficient thresholds. A point above them needs a separate argument. Open circles mark limits. The graph is [computed](figures/README.md). The [asymptotic result](lean/TIN/Theorems.lean#L90-L94) and the two marked examples have Lean proofs.*
+*The shaded band shows the gain over the [earlier sufficient test](https://arxiv.org/abs/2612.33640v2) $u^2+gu\le1$. Both curves are sufficient thresholds. A point above them needs a separate argument. Open circles mark limits. The graph is [computed](figures/README.md). The [asymptotic result](lean/TIN/Theorems.lean#L90-L94) and the two marked examples have Lean proofs.*
 
 ## 3. What can the entropy comparisons prove?
 
@@ -106,6 +106,6 @@ Open `lean/index.html` locally for the interactive diagram or `lean/evidence/Ind
 
 ## Citation and rights
 
-Use the identifier of the work you cite. [BibTeX](CITATION.bib) · [Citation metadata](CITATION.cff) · [Release v1.0.1](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/tag/v1.0.1) · [Archive and checksums](docs/Archive.md)
+Use the identifier of the work you cite. [BibTeX](CITATION.bib) · [Citation metadata](CITATION.cff) · [Release v1.0.2](https://github.com/TSEason2022/tin-gaussian-interference-channel/releases/tag/v1.0.2) · [Archive and checksums](docs/Archive.md)
 
 **The original article, the supplemental material and their figures remain under copyright. All rights reserved.** Original code is under [MIT](lean/LICENSE). Original project documentation and standalone diagrams are under [CC BY 4.0](lean/LICENSE-CC-BY-4.0.txt). See [license scope](LICENSE.md) and [third-party notices](lean/THIRD_PARTY.md).

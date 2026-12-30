@@ -1,10 +1,10 @@
-# Verification record for v1.0.1
+# Verification record for v1.0.2
 
 ## Supplemental material
 
 **Curated by Shuo Tan and Syed A. Jafar** · See the disclaimer on page 26 of the [GitHub PDF](../papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf).
 
-The authors established the universal quarter-disk criterion for TIN optimality in [\[6\]](https://arxiv.org/abs/2612.33640). To facilitate further investigation of possible extensions, they curated this AI-generated supplemental material from a series of guided exchanges with GPT-6.2 and GPT-6.3 Astra. The curators have not verified the proposed extensions, proof strategies or derivations.
+The authors established the universal quarter-disk criterion for TIN optimality in [\[6\]](https://arxiv.org/abs/2612.33640v2). To facilitate further investigation of possible extensions, they curated this AI-generated supplemental material from a series of guided exchanges with GPT-6.2 and GPT-6.3 Astra. The curators have not verified the proposed extensions, proof strategies or derivations.
 
 **What Lean checked.** Lean 4 checked the proofs of the [formal statements labeled Theorems 1–4](../lean/TIN/Theorems.lean#L24-L85) under the definitions and hypotheses encoded in the formalization. Some formal proofs use different intermediate arguments from those in the supplemental material.
 
@@ -14,7 +14,7 @@ The authors established the universal quarter-disk criterion for TIN optimality 
 
 ## Software and evidence
 
-The [Zenodo software archive](https://doi.org/10.5281/zenodo.25643783) preserves its recorded 21-step verification run. GitHub v1.0.1 corrects the documentation and includes the revised supplemental PDF. It preserves the Lean sources, certificates and recorded evidence from the GitHub project. This project uses [`TIN.Theorems`](../lean/TIN/Theorems.lean) as the main module and preserves the mathematical statements of the deposited formalization. The verification reports below refer to the project sources.
+The [Zenodo software archive](https://doi.org/10.5281/zenodo.25643783) preserves its recorded 21-step verification run. GitHub v1.0.2 updates the original arXiv article and its cross-references. The supplemental PDF, Lean sources, certificates and recorded evidence are unchanged from v1.0.1. The checks below concern the supplemental formalization only. This project uses [`TIN.Theorems`](../lean/TIN/Theorems.lean) as the main module and preserves the mathematical statements of the deposited formalization. The verification reports below refer to the project sources.
 
 ## Which statements were checked in Lean?
 
@@ -34,7 +34,7 @@ The four main theorems do not invoke Wydaeghe’s small-gain capacity theorem. T
 
 ## How to reproduce the checks
 
-Start at the root of a clean checkout of `v1.0.1` with Git, a POSIX shell, Elan and Python 3.12. Keep Python assertions enabled. The first run needs network access. Preserve the [Lake manifest](../lean/lake-manifest.json).
+Start at the root of a clean checkout of `v1.0.2` with Git, a POSIX shell, Elan and Python 3.12. Keep Python assertions enabled. The first run needs network access. Preserve the [Lake manifest](../lean/lake-manifest.json).
 
 ```sh
 cd lean

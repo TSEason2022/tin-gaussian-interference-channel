@@ -21,11 +21,11 @@ references:
         given-names: Syed A.
     title: "An Exact Universal Noisy-Interference Region in Reduced Parameters for the Two-User Gaussian Interference Channel"
     year: 2026
-    date-published: "2026-12-20"
-    version: "v1"
-    notes: "arXiv:2612.33640v1 [cs.IT]"
+    date-published: "2026-12-29"
+    version: "v2"
+    notes: "arXiv:2612.33640v2 [cs.IT]"
     doi: "10.48550/arXiv.2612.33640"
-    url: "https://arxiv.org/abs/2612.33640v1"
+    url: "https://arxiv.org/abs/2612.33640v2"
   - type: software
     authors:
       - family-names: Tan
