@@ -6,7 +6,7 @@
 
 ## Symmetric thresholds
 
-[The second diagram](thresholds.svg) plots two sufficient thresholds in $u=g(1+g^2P)$ for $0<g<1/\sqrt2$. The earlier test in the [original arXiv article](https://arxiv.org/abs/2612.33640v1) is equation (8) of the [supplemental material](../papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf). The logarithmic test is equation (9). The figure shows where the latter improves the sufficient region. It does not plot the unknown operational threshold at arbitrary gains.
+[The second diagram](thresholds.svg) plots two sufficient thresholds in $u=g(1+g^2P)$ for $0<g<1/\sqrt2$. The earlier test in the [original arXiv article](https://arxiv.org/abs/2612.33640v2) is equation (8) of the [supplemental material](../papers/Tan-Jafar-Beyond-the-Quarter-Disk.pdf). The logarithmic test is equation (9). The figure shows where the latter improves the sufficient region. It does not plot the unknown operational threshold at arbitrary gains.
 
 To reproduce the chart from the repository root with Python 3.12, run
 
