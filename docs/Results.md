@@ -1,6 +1,6 @@
 # When does treating interference as noise achieve sum capacity?
 
-Shuo Tan and Syed A. Jafar · [Original arXiv article](https://arxiv.org/abs/2612.33640v1) · [Supplemental material](https://doi.org/10.5281/zenodo.25643817) · [Lean archive](https://doi.org/10.5281/zenodo.25643783)
+Shuo Tan and Syed A. Jafar · [Original arXiv article](https://arxiv.org/abs/2612.33640v2) · [Supplemental material](https://doi.org/10.5281/zenodo.25643817) · [Lean archive](https://doi.org/10.5281/zenodo.25643783)
 
 [AI-generated supplemental material · Disclaimer and scope of the Lean checks](Verification.md#supplemental-material)
 
@@ -27,7 +27,7 @@ Fix the cross-gain signs and vary the powers and gain magnitudes while keeping $
 | Every compatible channel | $u_1^2+u_2^2\le 1$ |
 | At least one compatible channel | $\min(u_1,u_2)<1$ or $\max(u_1,u_2)<\sqrt e$ |
 
-The [earlier Theorem 1](https://arxiv.org/abs/2612.33640v1) established the closed quarter disk. The supplemental material proposes the second criterion. Where only the second test passes, TIN is optimal on one channel and time division strictly improves on TIN on another. Where both fail, TIN is optimal on none. On either axis, both answers are affirmative exactly up to and including the unit intercept. The two weighted comparisons of Theorem 3 recover the same regions when the weights may depend on the channel.
+[Theorem 1 of the original article](https://arxiv.org/abs/2612.33640v2) established the closed quarter disk. The supplemental material proposes the second criterion. Where only the second test passes, TIN is optimal on one channel and time division strictly improves on TIN on another. Where both fail, TIN is optimal on none. On either axis, both answers are affirmative exactly up to and including the unit intercept. The two weighted comparisons of Theorem 3 recover the same regions when the weights may depend on the channel.
 
 **Why the distinction matters.** Under symmetry, $P_i=P$ and $|h_{ij}|=g$. Both rows below have $u_1=u_2=g(1+g^2P)=1$.
 
